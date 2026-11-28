@@ -80,7 +80,7 @@ Or open https://paradigmthreat.net/chat
 | JSONL `/opt/relay/chat/logs` | Yes (web history / audit) |
 | Ergo SQLite `ergo_history.db` | Yes (IRC CHATHISTORY) |
 | Cleverchat comments SoT | Yes (SI panel + SI); bridge nick `clevertree-si` |
-| Daily tar + rsync → ord1/hkg1 | Cold mirrors |
+| Daily tar + rsync → mesh1/mesh2 | Cold mirrors |
 | Laptop pull | `ops/chat/scripts/pull-chat-backup-local.sh` in fan-edits |
 
 See **fan-edits** `ops/chat/README.md`. Cleverchat host docs: `clevertree-chat/docs/irc-backbone.md`.

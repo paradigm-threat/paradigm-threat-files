@@ -9,8 +9,8 @@ Canonical ops / install docs:
 
 | | |
 |--|--|
-| MX | `mail.paradigmthreat.net` → **iad1** `162.209.124.53` |
-| Catch-all | `@paradigmthreat.net` → Maildir user `arl` on iad1 |
-| Read | **relay-ops** UI → **Inbox** tab (standard); or SSH `ubuntu@iad1` |
-| Live mesh | `iad1` / `ord1` / `hkg1` — only iad1 accepts SMTP |
+| MX | `mail.paradigmthreat.net` → **pub1** `172.234.148.70` |
+| Catch-all | `@paradigmthreat.net` → Maildir user `arl` on pub1 |
+| Read | **relay-ops** UI → **Inbox** tab (standard); or SSH `root@pub1.relaygateway.net` |
+| Live mesh | `pub1` / `mesh1` / `mesh2` — `pub1` accepts SMTP |
 | Installer | Optional OpenSMTPD catcher on any new node; DNS MX remains a manual step |

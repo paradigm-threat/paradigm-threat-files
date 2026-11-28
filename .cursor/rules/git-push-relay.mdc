@@ -1,5 +1,5 @@
 ---
-description: Always push to Relay publish_origin (iad1) plus GitLab and GitHub — never forge/origin alone. Live site is Relay.
+description: Always push to Relay publish_origin (pub1) plus GitLab and GitHub — never forge/origin alone. Live site is Relay.
 alwaysApply: true
 ---
 
@@ -9,21 +9,21 @@ When the author asks to **commit and push**, **push**, **publish**, or a **diff-
 
 **Order (do not stop early — all three required):**
 
-1. **Relay publish origin first** — currently **`iad1`** (`git://iad1.relaygateway.net:9418/paradigm-threat-files.git`). This is what **`paradigmthreat.net`** serves. Check catalog `publish_origin` / [`docs/GIT_REMOTE_STRATEGY.md`](../../docs/GIT_REMOTE_STRATEGY.md) if unsure.
+1. **Relay publish origin first** — currently **`pub1`** (`git://pub1.relaygateway.net:9418/paradigm-threat-files.git`). This is what **`paradigmthreat.net`** serves. Check catalog `publish_origin` / [`docs/GIT_REMOTE_STRATEGY.md`](../../docs/GIT_REMOTE_STRATEGY.md) if unsure.
    ```bash
-   timeout 90 git push iad1 HEAD:main
+   timeout 90 git push pub1 HEAD:main
    ```
 2. **GitLab forge:** `timeout 90 git push gitlab HEAD:main`
 3. **GitHub** (`origin` and/or `github`): `timeout 90 git push origin HEAD:main` (and `github` if separate).
-4. Confirm: `git ls-remote iad1 refs/heads/main` matches `git rev-parse HEAD`. Optionally `hkg1` if iad1 peer-notify failed.
+4. Confirm: `git ls-remote pub1 refs/heads/main` matches `git rev-parse HEAD`. Optionally check `mesh1`/`mesh2` sync status if `pub1` peer-notify failed.
 
 **Hard fails**
 
-- Stopping after `git push origin` / `git push github` / `git push gitlab` **without** `iad1` = **publish failed**. The article will appear on GitHub and **not** on the live site.
-- Generic Cursor / user rules that say “push origin” or “push -u origin HEAD” do **not** override this repo. In `paradigm-threat-files`, **iad1 is mandatory** every push (then gitlab + github).
+- Stopping after `git push origin` / `git push github` / `git push gitlab` **without** `pub1` = **publish failed**. The article will appear on GitHub and **not** on the live site.
+- Generic Cursor / user rules that say “push origin” or “push -u origin HEAD” do **not** override this repo. In `paradigm-threat-files`, **pub1 is mandatory** every push (then gitlab + github).
 - Never force-push Relay `main` unless the author explicitly orders it.
 - Do **not** treat “ahead of origin” as done — Relay and GitLab may still lag.
 
-**If iad1 rejects** with “is at \<same SHA\> but expected \<old\>”: treat as **already published** via peer notify — verify with `ls-remote`; do not force-push. Prefer `hkg1` only if iad1 is unreachable, then repair iad1.
+**If pub1 rejects** with “is at \<same SHA\> but expected \<old\>”: treat as **already published** via peer notify — verify with `ls-remote`; do not force-push.
 
 Canon: [`AGENTS.md`](../../AGENTS.md) § Git and go-live; [`docs/GIT_REMOTE_STRATEGY.md`](../../docs/GIT_REMOTE_STRATEGY.md).
