@@ -36,6 +36,10 @@ That same room architecture is now what Paradigm Threat points at. It is also wh
 
 That is a real shift. The old mental model was closer to a ticket form that always minted a case. The new one starts with a public room, then turns a problem into a tracked object only when tracking helps. The stack around that room is now documented as **providers-only AI**: Groq, Bedrock, and peers; no batch GPU; publish the real cost of the calls; let donations and the optional private lane cover the infrastructure.
 
+![Networker at a desk coordinating community help](https://myproblem.app/networkers-guy-in-chair.jpg)
+
+![Networkers unify related community groups across social networks so one person can gather problems and organize help](https://myproblem.app/networkers-unify.jpg)
+
 For businesses, the promise stays the same: **free forever, zero obligation**. A shop should not be asked for a subscription just to appear in the system. The job of the product is to produce a real dossier before anyone has to meet. If the help was good, tipping is welcome. It is not required.
 
 Status and help page: [myproblem.app/dev](https://myproblem.app/dev). Public entry point: [myproblem.app](https://myproblem.app).
