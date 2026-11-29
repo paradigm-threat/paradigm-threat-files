@@ -1,6 +1,6 @@
 /**
  * Markdown <ChatRoom channel="…" /> → open shared Clevertree dock (#pt + [[t:N]]).
- * CleverScript-safe: loads CDN scripts at click time (no plain-.js import).
+ * CleverScript-safe: no String.split during SSR (throws "Array index must be number").
  */
 import React from 'react'
 import { propStr } from 'hooks/client/propOr.jsx'
@@ -16,25 +16,27 @@ const CT_SCRIPTS = [
   CT_BASE + '/fronts/room/clevertree-ces.js',
 ]
 
-function str(v) {
-  if (v === null) return ''
-  if (typeof v === 'undefined') return ''
-  if (typeof v === 'string') return v
-  return '' + v
+function replaceSlashesWithDash(s) {
+  let raw = s
+  while (raw.indexOf('/') >= 0) {
+    const i = raw.indexOf('/')
+    raw = raw.slice(0, i) + '-' + raw.slice(i + 1)
+  }
+  return raw
 }
 
-function topicSlugFromChannel(channelProp) {
-  let raw = str(channelProp).trim().toLowerCase()
-  if (raw.charAt(0) === '#') raw = raw.slice(1)
-  raw = raw.split('/').join('-')
-  if (!raw || raw === 'general' || raw === 'pt' || raw === 'pt-general') return 'general'
-  if (raw.indexOf('pt-') === 0) raw = raw.slice(3)
-  return raw || 'general'
-}
-
-/** @deprecated name kept for imports; now returns topic slug not pt-* IRC key */
 export function meshChannelFromChatRoom(channelProp) {
-  return topicSlugFromChannel(channelProp)
+  let raw = ''
+  if (typeof channelProp === 'string') raw = channelProp
+  raw = raw.trim().toLowerCase()
+  if (raw.charAt(0) === '#') raw = raw.slice(1)
+  raw = replaceSlashesWithDash(raw)
+  if (raw.length === 0 || raw === 'general' || raw === 'pt' || raw === 'pt-general') {
+    return 'general'
+  }
+  if (raw.indexOf('pt-') === 0) raw = raw.slice(3)
+  if (raw.length === 0) return 'general'
+  return raw
 }
 
 function loadScriptSeq(i, done, fail) {
@@ -68,11 +70,22 @@ function loadScriptSeq(i, done, fail) {
 }
 
 function topicIdFromSlug(slug, topics) {
-  const key = topicSlugFromChannel(slug)
-  const list = topics && topics.topics ? topics.topics : []
+  const key = meshChannelFromChatRoom(slug)
+  let listLen = 0
+  try {
+    if (topics && topics.topics && typeof topics.topics.length === 'number') {
+      listLen = topics.topics.length
+    }
+  } catch (e) {}
   let i = 0
-  while (i < list.length) {
-    if (list[i] && list[i].slug === key) return list[i].id
+  while (i < listLen) {
+    let item = null
+    try {
+      item = topics.topics[i]
+    } catch (e2) {
+      item = null
+    }
+    if (item && item.slug === key) return item.id
     i = i + 1
   }
   return 0
@@ -101,10 +114,13 @@ function openDock(topicId, topicSlug, title) {
 }
 
 export default function ChatRoomLive(props) {
-  const p = props || {}
-  const topicSlug = topicSlugFromChannel(propStr(p, 'channel', ''))
-  const title = propStr(p, 'title', '')
-  const label = title || 'Open chat · ' + topicSlug
+  const channel = propStr(props, 'channel', 'general')
+  const titleIn = propStr(props, 'title', '')
+  const topicSlug = meshChannelFromChatRoom(channel)
+  let roomChannel = 'pt-general'
+  if (topicSlug !== 'general') roomChannel = 'pt-' + topicSlug
+  let label = 'Open chat · ' + topicSlug
+  if (typeof titleIn === 'string' && titleIn.length > 0) label = titleIn
 
   function onOpen() {
     loadScriptSeq(
@@ -138,18 +154,27 @@ export default function ChatRoomLive(props) {
   }
 
   return (
-    <p className="pt-chatroom-open" data-pt-chatroom="1" data-topic={topicSlug}>
-      <button
-        type="button"
-        className="pt-chat-open-btn"
-        data-clevertree-chat-open="1"
-        data-channel="#pt"
-        data-topic-slug={topicSlug}
-        onClick={onOpen}
-      >
-        {label}
-      </button>
-      <span className="pt-chat-open-meta">{' · #pt · topic ' + topicSlug}</span>
-    </p>
+    <div className="pt-chatroom-live" data-pt-chatroom="1" data-topic={topicSlug}>
+      <div
+        className="fb-live-chat-host"
+        data-relay-park-native="fb-live-chat"
+        data-channel={roomChannel}
+        data-prefix="pt"
+        data-title={label}
+      />
+      <p className="pt-chatroom-open">
+        <button
+          type="button"
+          className="pt-chat-open-btn"
+          data-clevertree-chat-open="1"
+          data-channel="#pt"
+          data-topic={topicSlug}
+          onClick={onOpen}
+        >
+          {label}
+        </button>
+        <span className="pt-chat-open-meta">{' · #pt · topic ' + topicSlug}</span>
+      </p>
+    </div>
   )
 }
