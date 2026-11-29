@@ -109,12 +109,10 @@
         href: THEATER_BG_CSS,
         id: 'fb-theater-bg-css',
       });
-      addLink({ rel: 'icon', href: '/hooks/client/favicon.svg', type: 'image/svg+xml' });
+      addLink({ rel: 'icon', href: '/site/favicon.svg', type: 'image/svg+xml' });
       addLink({ rel: 'icon', href: '/favicon.ico', sizes: 'any' });
-      addLink({ rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' });
-      addLink({ rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' });
       addLink({ rel: 'apple-touch-icon', href: '/apple-touch-icon.png' });
-      addLink({ rel: 'manifest', href: '/site.webmanifest' });
+      addLink({ rel: 'manifest', href: '/manifest.json' });
       var theme = global.document.createElement('meta');
       theme.name = 'theme-color';
       theme.content = '#0D0505';
@@ -631,19 +629,30 @@
       if (!host) {
         host = document.createElement('div');
         host.id = HOST_ID;
-        host.className = 'pt-tts-dock pt-tts-dock-visible';
+        // Do NOT use .pt-tts-dock — theme.yaml compiles that to display:none in
+        // relay-ssr-theme and hides this host on park. Match Vercel: bare fixed host.
+        host.className = 'pt-park-bottom-chrome';
         host.setAttribute('data-pt-park-overlay', '1');
         host.style.cssText =
-          'position:fixed;z-index:2147483001;right:0;bottom:0;left:0;pointer-events:none;';
+          'position:fixed;z-index:2147483001;inset:auto 0 0 0;display:block;' +
+          'pointer-events:none;';
         document.body.appendChild(host);
+      } else {
+        // Migrate hosts that still carry the hidden theme class from older boots.
+        try {
+          host.classList.remove('pt-tts-dock', 'pt-tts-dock-visible');
+          host.classList.add('pt-park-bottom-chrome');
+          host.style.display = 'block';
+          host.style.pointerEvents = 'none';
+        } catch (_) {}
       }
       var el = host.querySelector('pt-bottom-overlay');
       if (!el) {
         el = document.createElement('pt-bottom-overlay');
+        // Same chrome as Vercel archive; AI + TTS not wired on park yet.
         el.setAttribute('show-ai', 'false');
         el.setAttribute('show-settings', 'false');
         el.style.pointerEvents = 'auto';
-        // Park-native has no CleverScript TTS yet — keep Chat + Top only.
         if (!document.getElementById('pt-park-overlay-hide-tts')) {
           var st = document.createElement('style');
           st.id = 'pt-park-overlay-hide-tts';
@@ -717,10 +726,126 @@
       } catch (_) {}
     }
 
+    var LAST_READ_KEY = 'pt-last-read-path';
+    var OFFLINE_SW_FLAG = '__ptOfflineSw';
+
+    function safeSameOriginPath(raw) {
+      if (typeof raw !== 'string') return '';
+      if (raw.charAt(0) !== '/') return '';
+      if (raw.indexOf('//') === 0) return '';
+      if (raw.indexOf('\\') >= 0) return '';
+      if (raw.indexOf('://') >= 0) return '';
+      if (raw.length > 2048) return '';
+      return raw;
+    }
+
+    function isArticlePath(pathname) {
+      if (!pathname || pathname === '/' || pathname === '/offline.html') return false;
+      if (pathname === '/sw.js' || pathname === '/manifest.json') return false;
+      if (pathname.indexOf('/api/') === 0 || pathname === '/api') return false;
+      if (pathname.indexOf('/hooks/') === 0) return false;
+      if (pathname === '/search' || pathname.indexOf('/search/') === 0) return false;
+      if (pathname === '/chat' || pathname.indexOf('/chat/') === 0) return false;
+      return true;
+    }
+
+    function rememberArticlePath(pathname, search, hash) {
+      try {
+        if (!global.localStorage) return;
+        if (!isArticlePath(pathname)) return;
+        var value = pathname + (search || '') + (hash || '');
+        if (!safeSameOriginPath(value)) return;
+        global.localStorage.setItem(LAST_READ_KEY, value);
+      } catch (_) {}
+    }
+
+    function rememberCurrentArticle() {
+      try {
+        if (!global.location) return;
+        rememberArticlePath(global.location.pathname, global.location.search, global.location.hash);
+      } catch (_) {}
+    }
+
+    function isStandaloneDisplay() {
+      try {
+        if (global.matchMedia && global.matchMedia('(display-mode: standalone)').matches) return true;
+        if (global.navigator && global.navigator.standalone === true) return true;
+      } catch (_) {}
+      return false;
+    }
+
+    function maybeResumeLastRead() {
+      try {
+        if (!isStandaloneDisplay()) return;
+        if (!global.location || !global.localStorage) return;
+        var path = global.location.pathname || '/';
+        if (path !== '/' && path !== '') return;
+        var last = safeSameOriginPath(global.localStorage.getItem(LAST_READ_KEY) || '');
+        if (!last || last === '/') return;
+        var pathOnly = last;
+        var cut = pathOnly.search(/[?#]/);
+        if (cut >= 0) pathOnly = pathOnly.slice(0, cut);
+        if (!isArticlePath(pathOnly)) return;
+        global.location.replace(last);
+      } catch (_) {}
+    }
+
+    function wireLastReadClicks() {
+      try {
+        document.addEventListener(
+          'click',
+          function (ev) {
+            var t = ev.target;
+            if (!t || !t.closest) return;
+            var a = t.closest('a[href]');
+            if (!a) return;
+            var href = a.getAttribute('href') || '';
+            if (!href || href.charAt(0) === '#') return;
+            try {
+              var u = new URL(href, global.location.href);
+              if (u.origin !== global.location.origin) return;
+              rememberArticlePath(u.pathname, u.search, u.hash);
+            } catch (_) {}
+          },
+          true
+        );
+        global.addEventListener('popstate', rememberCurrentArticle);
+      } catch (_) {}
+    }
+
+    function registerOfflineWorker() {
+      try {
+        if (global[OFFLINE_SW_FLAG]) return;
+        if (!global.navigator || !global.navigator.serviceWorker) return;
+        if (global.top && global.top !== global.self) return;
+        global[OFFLINE_SW_FLAG] = 1;
+        global.navigator.serviceWorker
+          .register('/sw.js', { scope: '/', updateViaCache: 'none' })
+          .catch(function () {});
+      } catch (_) {}
+    }
+
+    function ensureOfflineCorpusScript() {
+      try {
+        if (global.PtOfflineCorpus) return;
+        if (document.querySelector('script[data-pt-offline-corpus="1"]')) return;
+        var s = document.createElement('script');
+        s.src = '/hooks/client/native/offlineCorpus.js';
+        s.async = true;
+        s.setAttribute('data-pt-offline-corpus', '1');
+        (document.head || document.documentElement).appendChild(s);
+      } catch (_) {}
+    }
+
     function boot() {
       if (!document.querySelector('.pt-shell') && !document.querySelector('[data-site-navbar]')) {
         return;
       }
+      registerOfflineWorker();
+      ensureOfflineCorpusScript();
+      rememberCurrentArticle();
+      maybeResumeLastRead();
+      wireLastReadClicks();
       try {
         document.documentElement.setAttribute('data-pt-hydrated', '1');
       } catch (_) {}
