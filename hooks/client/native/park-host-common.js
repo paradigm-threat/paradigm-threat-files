@@ -527,14 +527,14 @@
       CT + '/fronts/room/stream-playback.js',
       CT + '/fronts/room/media-controller.js',
       CT + '/fronts/room/ct-builtins.js',
-      CT + '/fronts/room/clevertree-room.js?v=anim1',
-      CT + '/fronts/room/chat-launcher.js?v=anim1',
+      CT + '/fronts/room/clevertree-room.js?v=md1',
+      CT + '/fronts/room/chat-launcher.js?v=md1',
       CT + '/fronts/room/clevertree-ces.js',
       CT + '/fronts/site-chrome/pt-bottom-overlay.js',
     ];
     var STYLES = [
       CT + '/fronts/room/tokens.css',
-      CT + '/fronts/room/clevertree-room.css?v=anim1',
+      CT + '/fronts/room/clevertree-room.css?v=md1',
       CT + '/fronts/site-chrome/pt-bottom-overlay.css',
     ];
 
