@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0D0505">
+<title>Offline — Paradigm Threat</title>
+<style>
+  html, body { margin: 0; background: #0D0505; color: #f5e6be; font-family: Georgia, "Times New Roman", serif; }
+  main { max-width: 36rem; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1 { font-size: 1.6rem; font-weight: normal; }
+  a { color: #e8c872; }
+  .pt-offline-panel { margin: 1.5rem 0; padding: 1rem; border: 1px solid #3a2a1a; background: rgba(0,0,0,.28); }
+  .pt-offline-panel button {
+    display: block; width: 100%; margin: .5rem 0; padding: .7rem 1rem;
+    border: 1px solid #e8c872; background: linear-gradient(180deg,#5a2430,#2a1018);
+    color: #f5e6be; font: inherit; cursor: pointer;
+  }
+  .pt-offline-panel button:disabled { opacity: .45; cursor: default; }
+  .pt-offline-status { margin: .75rem 0 0; font-size: .95rem; color: #c4b49a; white-space: pre-wrap; }
+  .pt-offline-meta { margin-top: 1rem; font-size: .85rem; color: #a69788; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Offline library</h1>
+  <p>Pages you already opened are still available from this device's history.</p>
+  <p>Download the baked article pack from the mesh SSR cache for full navigation without photos. Photos are a separate optional download.</p>
+  <div class="pt-offline-panel" id="pt-offline-panel">
+    <button type="button" id="pt-dl-ssr">Download articles (~10 MB)</button>
+    <button type="button" id="pt-dl-md">Also download markdown (~7 MB)</button>
+    <button type="button" id="pt-dl-photos">Also download photos (~950 MB)</button>
+    <button type="button" id="pt-dl-timeline">Also download timeline text (~2 MB)</button>
+    <button type="button" id="pt-dl-clear">Clear offline corpus</button>
+    <p class="pt-offline-status" id="pt-offline-status"></p>
+    <p class="pt-offline-meta" id="pt-offline-meta"></p>
+  </div>
+  <p><a href="/">Home</a></p>
+</main>
+<script src="/hooks/client/native/offlineCorpus.js"></script>
+<script>
+(function () {
+  var statusEl = document.getElementById('pt-offline-status');
+  var metaEl = document.getElementById('pt-offline-meta');
+  var api = window.PtOfflineCorpus;
+  if (!api) {
+    statusEl.textContent = 'Offline installer missing.';
+    return;
+  }
+  function setStatus(t) { statusEl.textContent = t || ''; }
+  function refreshMeta() {
+    var m = api.readMeta();
+    var lines = [];
+    if (m.ssrInstalled) {
+      lines.push('Articles: ' + (m.ssrFileCount || '?') + ' files');
+      if (m.ssrCacheTip || m.contentTip) {
+        lines.push('SSR tip: ' + (m.ssrCacheTip || m.contentTip));
+      }
+    }
+    if (m.mdInstalled) lines.push('Markdown: ' + (m.mdFileCount || '?') + ' files');
+    if (m.photosInstalled) lines.push('Photos: ' + (m.photoCount || '?') + ' files');
+    if (m.timelineInstalled) lines.push('Timeline: ' + (m.timelineFileCount || '?') + ' files');
+    if (!lines.length) lines.push('No corpus installed yet.');
+    metaEl.textContent = lines.join('\n');
+  }
+  window.addEventListener('pt-offline-corpus', function (ev) {
+    var d = ev.detail || {};
+    if (d.type === 'progress') {
+      setStatus((d.kind || '') + ' ' + (d.phase || '') + ' ' + (d.pct != null ? d.pct + '%' : ''));
+    }
+    if (d.type === 'meta' || d.type === 'cleared') refreshMeta();
+  });
+  refreshMeta();
+
+  document.getElementById('pt-dl-ssr').onclick = function () {
+    setStatus('Fetching SSR pack…');
+    api.fetchManifest().then(function (man) {
+      var url = (man && man.packUrl) || '/offline/ssr-corpus.tar.gz';
+      return api.installSsrPack(url).then(function () {
+        if (man && (man.cacheTip || man.contentTip)) {
+          api.writeMeta({
+            ssrCacheTip: man.cacheTip || '',
+            contentTip: man.contentTip || '',
+          });
+        }
+      });
+    }).then(function () {
+      setStatus('Articles installed.');
+      refreshMeta();
+    }).catch(function (e) {
+      setStatus(String(e && e.message ? e.message : e));
+    });
+  };
+  document.getElementById('pt-dl-md').onclick = function () {
+    setStatus('Fetching markdown pack…');
+    api.fetchJson('/offline/md-pack-manifest.json').then(function (man) {
+      var url = (man && man.packUrl) || '/offline/corpus-md.tar.gz';
+      return api.installMdTar(url);
+    }).then(function () {
+      setStatus('Markdown installed.');
+      refreshMeta();
+    }).catch(function (e) {
+      setStatus(String(e && e.message ? e.message : e));
+    });
+  };
+  document.getElementById('pt-dl-photos').onclick = function () {
+    if (!window.confirm('Download about 950 MB of photos to this device?')) return;
+    setStatus('Fetching photo list…');
+    api.installPhotoManifest('/offline/photo-pack-manifest.json').then(function () {
+      setStatus('Photos installed.');
+      refreshMeta();
+    }).catch(function (e) {
+      setStatus(String(e && e.message ? e.message : e));
+    });
+  };
+  document.getElementById('pt-dl-timeline').onclick = function () {
+    setStatus('Fetching timeline pack…');
+    api.fetchJson('/offline/timeline-pack-manifest.json').then(function (man) {
+      var url = (man && man.packUrl) || '/offline/timeline-md.tar.gz';
+      return api.installTimelineMd(url);
+    }).then(function () {
+      setStatus('Timeline text installed.');
+      refreshMeta();
+    }).catch(function (e) {
+      setStatus(String(e && e.message ? e.message : e));
+    });
+  };
+  document.getElementById('pt-dl-clear').onclick = function () {
+    api.clearAll().then(function () {
+      setStatus('Cleared.');
+      refreshMeta();
+    });
+  };
+})();
+</script>
+</body>
+</html>

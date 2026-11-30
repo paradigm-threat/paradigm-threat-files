@@ -1,0 +1,10 @@
+{
+  "schema": "pt.offline-md-pack.v1",
+  "sourceRepo": "paradigm-threat-files",
+  "contentTip": "7fe7da114011de1cb6d3481709414b09bde9cd35",
+  "packUrl": "/offline/corpus-md.tar.gz",
+  "approxBytes": 6750405,
+  "fileCount": 790,
+  "generated": "2026-11-28",
+  "notes": "Optional soft-nav seed. Primary offline text pack is relay-ssr-cache SSR prefix."
+}

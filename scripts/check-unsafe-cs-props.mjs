@@ -23,6 +23,7 @@ const BARE_PROP_RE = /\b(?:props|p)\.([a-zA-Z_][a-zA-Z0-9_]*)\b/
 function isHostOrDomGlue(rel) {
   if (rel.endsWith('.host.js')) return true
   if (rel.includes('/native/park-host-common.js')) return true
+  if (rel.includes('/native/offlineCorpus.js')) return true
   if (rel.endsWith('/navMenu.js')) return true
   if (rel.endsWith('/searchFormNav.js')) return true
   if (rel.endsWith('/flashbackNowShowing.js')) return true

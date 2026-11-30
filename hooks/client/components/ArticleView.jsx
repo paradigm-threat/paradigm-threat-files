@@ -56,13 +56,15 @@ function EmptyMdStub() {
 }
 
 function renderChatRoom(p) {
-  return (
-    <ChatRoomLive
-      channel={propStr(p, 'channel', '')}
-      title={propStr(p, 'title', '')}
-      mode={propStr(p, 'mode', 'embed')}
-    />
-  )
+  let channel = ''
+  let title = ''
+  try {
+    if (p && typeof p.channel === 'string') channel = p.channel
+  } catch (e) {}
+  try {
+    if (p && typeof p.title === 'string') title = p.title
+  } catch (e2) {}
+  return <ChatRoomLive channel={channel} title={title} />
 }
 
 /** Module-level so override identity stays stable across parent re-renders (avoids remounting ChangeLog). */

@@ -1,0 +1,7 @@
+{
+  "schema": "pt.offline-ssr-pack.v1",
+  "cacheRepo": "relay-ssr-cache",
+  "prefix": "sites/paradigmthreat.net/",
+  "packUrl": "/offline/ssr-corpus.tar.gz",
+  "notes": "Live sizes and tips come from the publisher pack at packUrl after bake. This tip file is the same-origin fallback pointer for the PWA."
+}

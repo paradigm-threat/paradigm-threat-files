@@ -9,14 +9,14 @@ const SCRIPTS = [
   BASE + '/fronts/room/stream-playback.js',
   BASE + '/fronts/room/media-controller.js',
   BASE + '/fronts/room/ct-builtins.js',
-  BASE + '/fronts/room/clevertree-room.js',
-  BASE + '/fronts/room/chat-launcher.js',
+  BASE + '/fronts/room/clevertree-room.js?v=dock3',
+  BASE + '/fronts/room/chat-launcher.js?v=dock3',
   BASE + '/fronts/room/clevertree-ces.js',
   BASE + '/fronts/site-chrome/pt-bottom-overlay.js',
 ]
 const STYLES = [
   BASE + '/fronts/room/tokens.css',
-  BASE + '/fronts/room/clevertree-room.css',
+  BASE + '/fronts/room/clevertree-room.css?v=dock3',
   BASE + '/fronts/site-chrome/pt-bottom-overlay.css',
 ]
 

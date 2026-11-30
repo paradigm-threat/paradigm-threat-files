@@ -1,0 +1,10 @@
+{
+  "schema": "pt.offline-timeline-md-pack.v1",
+  "sourceRepo": "paradigm-threat-timeline",
+  "contentTip": "638346abeec07d02b986eb70caae19a6ffd86514",
+  "packUrl": "/offline/timeline-md.tar.gz",
+  "approxBytes": 631355,
+  "fileCount": 298,
+  "generated": "2026-11-28",
+  "notes": "Markdown pack until paradigm-threat-timeline gets catalog ssrCache under relay-ssr-cache."
+}

@@ -89,3 +89,8 @@ docs/sweep-plans/*
 
 # Dead-URL checker probe cache (confirmed list is hooks/dead-urls.json)
 hooks/dead-urls-state.json
+
+# Generated offline corpus archives (manifests stay tracked; see docs/OFFLINE_CORPUS.md)
+offline/corpus-md.tar.gz
+offline/timeline-md.tar.gz
+offline/ssr-corpus.tar.gz
