@@ -31,15 +31,18 @@
 | IRC | **One** channel `#pt` for the whole repo |
 | Topics | Human index [`chat/topics.json`](../chat/topics.json) — `0` = general; trailing `[[t:N]]` on messages |
 | Cleverchat | https://api.clevertree.chat — SI panel SoT; bridge nick `clevertree-si` |
-| History API | `GET https://paradigmthreat.net/chat/api/history?channel=pt&limit=50` |
+| History API | `GET https://paradigmthreat.net/chat/api/history?channel=pt&limit=50` (`before=<ts>` for older pages; `topic_id=N` for page filter) |
 | Durable store | JSONL on pub1 + Cleverchat comments git SoT |
+| Tip SI Browse | [`hooks/client/si/panel.md`](../hooks/client/si/panel.md) — thin index; assessments on Bunny |
 | IRC | `pub1.relaygateway.net:6697` (TLS) — same Ergo mesh |
+| Log merge ops | [`PT_CHAT_LOG_MERGE.md`](PT_CHAT_LOG_MERGE.md) |
+| Batch playbook | MyProblem [`cursor-batch-playbook.md`](../../myproblem/docs/cursor-batch-playbook.md) § Paradigm Threat |
 
 Markdown `<ChatRoom channel="nukes" />` is an **open-chat** control (not an in-article scrolled LiveChat). It opens `#pt` with that topic’s index attribution.
 
 ### Topic mapping
 
-See `chat/topics.json`. Slugs like `nukes` map to numeric ids; wire tag is `[[t:N]]`. Do **not** open `#pt-nukes`.
+See `chat/topics.json`. Slugs like `nukes` map to numeric ids; wire tag is `[[t:N]]`. Do **not** open `#pt-nukes`. Park Chat resolves the page path to the longest matching topic `href` and defaults the log filter to **This topic / page**.
 
 ---
 

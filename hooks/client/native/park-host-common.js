@@ -527,14 +527,14 @@
       CT + '/fronts/room/stream-playback.js',
       CT + '/fronts/room/media-controller.js',
       CT + '/fronts/room/ct-builtins.js',
-      CT + '/fronts/room/clevertree-room.js?v=dock3',
-      CT + '/fronts/room/chat-launcher.js?v=dock3',
+      CT + '/fronts/room/clevertree-room.js?v=anim1',
+      CT + '/fronts/room/chat-launcher.js?v=anim1',
       CT + '/fronts/room/clevertree-ces.js',
       CT + '/fronts/site-chrome/pt-bottom-overlay.js',
     ];
     var STYLES = [
       CT + '/fronts/room/tokens.css',
-      CT + '/fronts/room/clevertree-room.css?v=dock3',
+      CT + '/fronts/room/clevertree-room.css?v=anim1',
       CT + '/fronts/site-chrome/pt-bottom-overlay.css',
     ];
 
@@ -591,6 +591,74 @@
       return loadPromise;
     }
 
+    var topicsCache = null;
+
+    function normalizePath(pathname) {
+      var path = String(pathname || '/');
+      try {
+        path = decodeURIComponent(path);
+      } catch (_) {}
+      if (!path || path.charAt(0) !== '/') path = '/' + path;
+      if (path.length > 1 && path.charAt(path.length - 1) === '/') path = path.slice(0, -1);
+      return path;
+    }
+
+    /** Longest topics.json href prefix. No match → null (omit This topic / page). */
+    function topicIdFromPath(pathname, topics) {
+      var list = (topics && topics.topics) || [];
+      var path = normalizePath(pathname);
+      var bestId = null;
+      var bestLen = -1;
+      for (var i = 0; i < list.length; i++) {
+        var row = list[i];
+        if (!row || row.href == null) continue;
+        var href = String(row.href || '').trim();
+        if (!href) continue;
+        if (href.charAt(0) !== '/') href = '/' + href;
+        if (href.length > 1 && href.charAt(href.length - 1) === '/') href = href.slice(0, -1);
+        if (href === '/') continue;
+        if (path === href || path.indexOf(href + '/') === 0) {
+          if (href.length > bestLen) {
+            bestLen = href.length;
+            bestId = row.id;
+          }
+        }
+      }
+      return bestId;
+    }
+
+    function loadTopicsIndex() {
+      if (topicsCache) return Promise.resolve(topicsCache);
+      var urls = [
+        '/chat/topics.json',
+        CT + '/fronts/site-chrome/pt-topics.json',
+      ];
+      var chain = Promise.reject(new Error('start'));
+      for (var i = 0; i < urls.length; i++) {
+        ;(function (u) {
+          chain = chain.catch(function () {
+            return fetch(u, { credentials: 'omit' }).then(function (r) {
+              if (!r || !r.ok) throw new Error('topics');
+              return r.json();
+            });
+          });
+        })(urls[i]);
+      }
+      return chain
+        .then(function (j) {
+          topicsCache = j;
+          return j;
+        })
+        .catch(function () {
+          topicsCache = {
+            schema: 'clevertree.chat-topics.v1',
+            irc_channel: '#pt',
+            topics: [],
+          };
+          return topicsCache;
+        });
+    }
+
     function openOrToggleChat() {
       var L = global.ClevertreeChatLauncher;
       if (!L || typeof L.open !== 'function') return;
@@ -598,15 +666,37 @@
         L.close();
         return;
       }
-      L.open({
-        channel: '#pt',
-        title: 'Paradigm Threat',
-        topicId: 0,
-        siteOrigin: location.origin,
-        apiBase: API,
-        dock: 'fullscreen',
-        noFab: true,
-      });
+      ensureAssets()
+        .then(function () {
+          return loadTopicsIndex();
+        })
+        .then(function (index) {
+          var openOpts = {
+            channel: '#pt',
+            title: 'Paradigm Threat',
+            topics: (index && index.topics) || [],
+            siteOrigin: location.origin,
+            apiBase: API,
+            dock: 'fullscreen',
+            noFab: true,
+          };
+          var tid = topicIdFromPath(
+            (global.location && global.location.pathname) || '/',
+            index
+          );
+          if (tid != null && tid !== '') openOpts.topicId = Number(tid);
+          L.open(openOpts);
+        })
+        .catch(function () {
+          L.open({
+            channel: '#pt',
+            title: 'Paradigm Threat',
+            siteOrigin: location.origin,
+            apiBase: API,
+            dock: 'fullscreen',
+            noFab: true,
+          });
+        });
     }
 
     function syncChatOpenAttr(el) {
