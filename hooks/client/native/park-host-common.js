@@ -649,20 +649,25 @@
       var el = host.querySelector('pt-bottom-overlay');
       if (!el) {
         el = document.createElement('pt-bottom-overlay');
-        // Same chrome as Vercel archive; AI + TTS not wired on park yet.
-        el.setAttribute('show-ai', 'false');
-        el.setAttribute('show-settings', 'false');
+        // Same chrome as Vercel ArticleTTSOverlay (chat / AI / play / settings).
+        // AI + TTS backends are not wired on park yet — buttons show, actions no-op
+        // with a short error banner (chat + back-to-top work).
         el.style.pointerEvents = 'auto';
-        if (!document.getElementById('pt-park-overlay-hide-tts')) {
-          var st = document.createElement('style');
-          st.id = 'pt-park-overlay-hide-tts';
-          st.textContent =
-            '#pt-bottom-overlay-park-host .pt-bo-play,' +
-            '#pt-bottom-overlay-park-host .pt-bo-stop,' +
-            '#pt-bottom-overlay-park-host .pt-bo-seek{display:none!important}';
-          document.head.appendChild(st);
-        }
         host.appendChild(el);
+
+        var parkMsgTimer = null;
+        function parkUnavailable(msg) {
+          try {
+            el.setAttribute('error', msg || 'Not available on Relay yet');
+            if (parkMsgTimer) clearTimeout(parkMsgTimer);
+            parkMsgTimer = setTimeout(function () {
+              try {
+                el.removeAttribute('error');
+              } catch (_e) {}
+            }, 3200);
+          } catch (_e2) {}
+        }
+
         el.addEventListener('pt-overlay:chat', function () {
           openOrToggleChat();
           syncChatOpenAttr(el);
@@ -675,6 +680,32 @@
               global.scrollTo(0, 0);
             } catch (_2) {}
           }
+        });
+        el.addEventListener('pt-overlay:ai', function () {
+          parkUnavailable('Site AI is not wired on Relay yet');
+        });
+        el.addEventListener('pt-overlay:play', function () {
+          parkUnavailable('Article playback is not wired on Relay yet');
+        });
+        el.addEventListener('pt-overlay:pause', function () {});
+        el.addEventListener('pt-overlay:stop', function () {});
+        el.addEventListener('pt-overlay:seek', function () {});
+        el.addEventListener('pt-overlay:settings', function () {
+          // Keep the settings button for chrome parity; no TTS panel on park.
+          try {
+            el.removeAttribute('settings-open');
+          } catch (_e) {}
+          parkUnavailable('TTS settings are not wired on Relay yet');
+        });
+        el.addEventListener('pt-overlay:retry', function () {
+          try {
+            el.removeAttribute('error');
+          } catch (_e) {}
+        });
+        el.addEventListener('pt-overlay:dismiss-error', function () {
+          try {
+            el.removeAttribute('error');
+          } catch (_e) {}
         });
       }
       return el;
