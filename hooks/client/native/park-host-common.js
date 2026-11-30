@@ -528,7 +528,7 @@
       CT + '/fronts/room/media-controller.js',
       CT + '/fronts/room/ct-builtins.js',
       CT + '/fronts/room/clevertree-room.js',
-      CT + '/fronts/room/chat-launcher.js',
+      CT + '/fronts/room/chat-launcher.js?v=close1',
       CT + '/fronts/room/clevertree-ces.js',
       CT + '/fronts/site-chrome/pt-bottom-overlay.js',
     ];
