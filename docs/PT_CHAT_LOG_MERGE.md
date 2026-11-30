@@ -2,16 +2,31 @@
 
 *Last updated: 2026-11-30*
 
-## Pub1 inventory (2026-11-30)
+**SoT reminder:** live durability is Ergo **CHATHISTORY** on `#pt`. JSONL dirs and `history.sqlite` below are **caches / backfill inputs** for the merge into `#pt` + the search index — not a second write authority.
+
+## Pub1 inventory (2026-11-30, post-merge + noise purge)
 
 | Location | Notes |
 |----------|--------|
-| `/opt/relay/chat/logs/` | Per-channel dirs of dated `*.jsonl` |
-| `#pt` / `pt/` | ~134 lines (2026-11-27+ live cutover only) |
-| Legacy `pt-*` | **42** dirs; largest: `pt-general` 1407, `pt-vaccine-population-control` 770, `pt-war` 455, `pt-genocide` 362 |
-| Index | `/opt/relay/chat/logs/history.sqlite` (+ clevertree-live copy) |
+| `/opt/relay/chat/logs/` | Per-channel dirs of dated `*.jsonl` (cache / audit) |
+| `#pt` / `pt/` | **5407** tagged lines after merge + purge (was 5555; removed 148 SI-ask / E2E) |
+| Legacy `pt-*` | **42** dirs kept read-only as backup |
+| Index | `/opt/relay/chat/logs/history.sqlite` — reindexed for channel `pt` (5407 rows) |
+| History API | `GET https://pub1.relaygateway.net/chat/api/history?channel=pt` |
 
-Live joins already go to `#pt`. Historical merge had not been installed before this note.
+Live joins already go to `#pt` (`CLEVERTREE_IRC_CONSOLIDATE_PT=1`). Historical merge **is installed**. Batch SI-ask IRC announces into `#pt` are gated off (clevertree-chat `batch_hooks`).
+
+### Noise purge (2026-11-30)
+
+| Reason | Removed |
+|--------|--------:|
+| `si_ask` | 134 |
+| `e2e_nick` | 7 |
+| `cutover` | 7 |
+| **Total removed** | **148** |
+| **Remaining** | **5407** |
+
+Scripts: `clevertree-chat/scripts/purge_pt_noise.py`, `clevertree-chat/scripts/reindex_pt_history.mjs`.
 
 ## Slug → topic id
 
@@ -37,12 +52,12 @@ Canon: [`chat/topics.json`](../chat/topics.json). Legacy IRC slug is `pt-<slug>`
 | suppressed-tech | 15 | canonical |
 | 5g … zombies-vampires (remaining legacy) | 16–37 | new human index rows |
 
-Tooling: [`clevertree-chat/scripts/consolidate_pt_channels.py`](../../clevertree-chat/scripts/consolidate_pt_channels.py) + [`ops-pt-log-merge.md`](../../clevertree-chat/docs/ops-pt-log-merge.md). Reindex with `fan-edits/ops/chat/scripts/backfill-history-sqlite.mjs` after install (or upsert merged `#pt` only).
+Tooling: [`clevertree-chat/scripts/consolidate_pt_channels.py`](../../clevertree-chat/scripts/consolidate_pt_channels.py) + [`ops-pt-log-merge.md`](../../clevertree-chat/docs/ops-pt-log-merge.md). Reindex with `clevertree-chat/scripts/reindex_pt_history.mjs` (or fan-edits `backfill-history-sqlite.mjs`).
 
-## Ops sequence
+## Ops sequence (completed)
 
-1. Curate `chat/topics.json` (done for the map above).
-2. Dry-run consolidate on pub1; confirm **zero** unmapped slugs.
-3. `--write` + `--install-dir /opt/relay/chat/logs/pt`.
-4. Upsert into `history.sqlite` (channel `pt`).
-5. Leave legacy `pt-*` dirs read-only until validation.
+1. Curate `chat/topics.json` (done).
+2. Consolidate legacy `pt-*` → tagged `#pt` JSONL (done; 5555 lines).
+3. Upsert into `history.sqlite` (done).
+4. Purge SI-ask / E2E noise → **5407**; reindex (done).
+5. Leave legacy `pt-*` dirs read-only until cleanup is intentional.
