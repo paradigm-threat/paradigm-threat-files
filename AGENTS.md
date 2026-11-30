@@ -47,6 +47,7 @@ Hand-stamped dates and **`Last updated`** lines use **US Eastern** (`America/New
 | Prisca sapientia epistemic base | [`docs/PRISCA_SAPIENTIA.md`](docs/PRISCA_SAPIENTIA.md) |
 | Dead-URL probe (daily JSON list) | [`docs/LINKING_AND_SITE_PATHS.md`](docs/LINKING_AND_SITE_PATHS.md) |
 | Dead-URL replacement sweep (author-requested) | [`docs/DEAD_URL_REPLACEMENT_SWEEP.md`](docs/DEAD_URL_REPLACEMENT_SWEEP.md) |
+| Offline corpus / PWA packs (`relay-ssr-cache`) | [`docs/OFFLINE_CORPUS.md`](docs/OFFLINE_CORPUS.md) |
 
 **Before ship:** `npm run autogen` from repo root after substantive `.md` edits.
 
@@ -60,7 +61,7 @@ When editing **reader-facing articles** (not investigations): **`I`** only for p
 
 ## Site chat (summary)
 
-Guest asks on park **mesh IRC** (`#pt` / `#pt-<topic>` at https://paradigmthreat.net/chat): read [`docs/CHAT_REQUEST_RESPONSE.md`](docs/CHAT_REQUEST_RESPONSE.md), investigate, reply in-channel with live link. The same channels sync to Cleverchat durable boards (`https://api.clevertree.chat/chat/<topic>`) via the IRC bridge. Legacy `chat/public` and Vercel live chat are archive-only; MCP `submit_chat_comment` is retired.
+Guest asks on park **mesh IRC** (**one** channel `#pt` at https://paradigmthreat.net/chat; topics via `[[t:N]]` / [`chat/topics.json`](chat/topics.json)): read [`docs/CHAT_REQUEST_RESPONSE.md`](docs/CHAT_REQUEST_RESPONSE.md), investigate, reply in-channel with live link. Clevertree Chat SI panel / SoT via the IRC bridge. Prefer header Chat button (no in-article scrolled embeds). Legacy `chat/public` and Vercel live chat are archive-only; MCP `submit_chat_comment` is retired.
 
 ---
 
