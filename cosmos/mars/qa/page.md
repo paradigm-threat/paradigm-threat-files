@@ -32,6 +32,14 @@ Read this hub when the question is the Secret War, War of the Worlds as real / e
 - **Q4** — What about Edison / Serviss / the canals? → [below](#q4-edison-serviss-and-the-canals)
 - **Q5** — Mystery airships and no witnesses? → [below](#q5-mystery-airships-and-witnesses)
 - **Q6** — McKinley, Spain, Progressive revenge? → [below](#q6-mckinley-spain-and-revenge)
+- **Q7** — Opposition windows, stocks, CERN portal/supply? → [below](#q7-earthmars-opposition-stocks-cern)
+- **Q8** — Alien types / Icke lizards = Martians? → [below](#q8-one-species-icke-lizards)
+- **Q9** — Bipeds as food / cannibalism vs blood? → [below](#q9-bipeds-food-vs-blood)
+- **Q10** — Women on Mars / voluntary gate? → [below](#q10-women-on-mars-and-gates)
+- **Q11** — Fungus from Mars; moon / Swann? → [below](#q11-fungus-and-other-mars-imports)
+- **Q12** — Is WotW worth reading? Honest films? → [below](#q12-wotw-worth-reading-films)
+- **Q13** — What are space missions really doing? → [below](#q13-space-missions-real-job)
+- **Q14** — Jno Cook / Wal Thornhill? → [below](#q14-jno-cook-and-wal-thornhill)
 
 ---
 
@@ -97,8 +105,88 @@ Earth and Mars were never two sealed worlds that only meet in pulp — they are 
 
 ---
 
+## Q7: Earth–Mars opposition, stocks, CERN?
+
+**The argument:** Roughly every few years Mars and Earth oppose. Markets move. CERN goes quiet or “down.” Is that a portal / supply window?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war). Safe physical transit between planets is only during **opposition (~every 26 months)** when extended EM fields join — a temporary protective tunnel for craft and high-bandwidth contact. In that window: resources (human and otherwise) move, remote-viewing / control practice rises, and markets show elevated activity (Mars/Dow correlation; *Ares le Mandat* appendix). **Man-made quantum gates (CERN-class) only operate at opposition.** Soft “maintenance downtime” and public particle theater sit on top of that schedule. Do not round the period to “~36 months” against the corpus lock of **~26 months**.
+
+**Citations:** Q1 · [How humans travel to Mars](/cosmos/mars/page.md) · [CERN Dead Planet Protocol](/science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md) · [Mars/Dow correlation](/cosmos/mars/investigations/mars-stock-market-correlation.md)
+
+---
+
+## Q8: One species — Icke lizards = Martians?
+
+**The argument:** Are “alien types” gene-manipulated humans? Are David Icke’s reptilians just Martians in a costume?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war). Soft history’s alien costume is the last mercy — strip it and the cast is **humans of all shapes and sizes** on both worlds. **One species**, shared Golden Age sky-religion, then splinter (AU-062). IV human blood sustains WotW hosts ⇒ **human-stock / near-same species**, not a xenophylum. Corporate shills like **David Icke** who accuse an entire race or “alien species” are read here as **racist controlled opposition**, not as Deep State model. Do not promote “lizards = Martians” as a sealed gene-edit thesis; promote **human-stock Martians** and reject race/species conspiracy theater.
+
+**Citations:** Q1 · [Mars hub — Icke dismiss](/cosmos/mars/page.md) · [AU-062](/influence/occult/investigations/occult-icons-mountain-of-heaven-glitch-investigation.md) · [human-stock / IV antigen](/cosmos/mars/investigations/wotw-martian-analysis.md)
+
+---
+
+## Q9: Bipeds food vs blood — are Martians cannibals?
+
+**The argument:** The book calls bipeds “provisions.” Frazzledrip / flesh cannibal lore circulates. Do Martians eat people, or use blood?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war) and [Q2](#q2-was-war-of-the-worlds-true). **AU-084:** ~6 ft siliceous bipeds labeled “provisions” are **occupants / true form**, not eaten rations. Creatures with **no digestive system** (“entrails they had none”) cannot eat flesh. On Earth, sustenance is **fresh human blood by pipette into veins** — transfusion / antigen compatibility, not mouth-cannibalism. Lead with IV human-stock argument; do **not** use cannibalism taboo as the proof. Spielberg blood-bath is optional PP of the **suit bathing** in circulatory medium. Museum/Epilogue filing seals the cover for casual readers. Frazzledrip-style flesh theater is a separate soft-horror lane — not the Wells encode.
+
+**Citations:** Q1 · Q2 · [bipeds as occupants](/cosmos/mars/investigations/wotw-martian-analysis.md#bipeds-as-occupants--the-provisions-cover) · [Forbidden Blood](/cosmos/mars/investigations/wotw-forbidden-blood.md) · AU-084
+
+---
+
+## Q10: Women on Mars and gates?
+
+**The argument:** Did Mars need Earth women for reproduction? Is the gate voluntary? What about Dark Journalist “X-gender” talk?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war). After MFEE devastated the Mars ecosystem, birth rates would have plummeted — hence the flood of **“Mars needs women”** predictive programming. *Frankenstein Meets the Space Monster* (1965) states recent atomic war, “we have no women,” capture order — recent-cataclysm test pass. *Mars Needs Women* (1967) is the memorable title with genetic-shortage plot. Soft sacrifice-gateway YouTube is lid: women chosen for transit are moved as **valued resources**, not lobby sacrifices. Adjacent **voluntary gate** grammar (post-1666 WWW / commerce under Mars authority) is participation under power, not a romance of consent. Dark Journalist “X-gender” framing is **not** a sealed corpus lock here — stick to the women/gate PP dossier and human-stock continuity.
+
+**Citations:** Q1 · [Mars needs women investigation](/influence/predictive_programming/investigations/mars-needs-women-recent-cataclysm-investigation.md) · [Mars hub — women / CERN](/cosmos/mars/page.md)
+
+---
+
+## Q11: Fungus and other Mars imports?
+
+**The argument:** Was fungus from Mars? What else hitchhiked? Did Ingo Swann’s moon sessions conflict with the Mars story?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war). Wells’s **red weed** is the flare-and-fail vegetable; the American **chestnut blight** is framed in-repo as a **Martian fungus / cylinder hitchhiker** that persisted — ecological war, not garden metaphor. Other Mars→Earth imports in the encode stack include host tech, red weed seed-logic, and disease asymmetry (sterile Mars / Earth microbes kill riders). **Ingo Swann** appears as Scientology OT ↔ early remote-viewing **adjacency**; this repo does **not** lock a Swann “moon conflict” session as Mars falsifier. Closest moon-war encode in-corpus is Lewis (*Out of the Silent Planet* — bent Oyarsa smote the moon). Do not invent a Swann moon dossier; point at spore investigation + Lewis if moon war is the ask.
+
+**Citations:** Q1 · [Spore / chestnut blight](/history/mudflood/investigations/spore-ecological-disaster-martian-cylinders-investigation.md) · [Scientology OT III × Mars](/influence/religion/investigations/scientology-ot-iii-xenu-mars-catastrophe-investigation.md)
+
+---
+
+## Q12: Is War of the Worlds worth reading? Honest films?
+
+**The argument:** Should a new reader bother with Wells? Which screen versions stay honest?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war) and [Q2](#q2-was-war-of-the-worlds-true). **Yes — read the 1898 book closely.** Host vs occupant and the provisions cover resolve on a detailed read; the book text was **not** manuscript-redacted. Soft films almost never keep the Mars lock honest: Spielberg 2005 keeps blood-bath PP optional and **removes Mars** from the classic storyline. No major studio cut is a substitute for Wells + Serviss (*Edison’s Conquest*) as encode pair. Prefer the book; treat film as PP samples, not proof texts.
+
+**Citations:** Q1 · Q2 · [*The Secret War*](/cosmos/mars/the-secret-war.md) · [wotw-martian-analysis](/cosmos/mars/investigations/wotw-martian-analysis.md)
+
+---
+
+## Q13: What are space missions really doing?
+
+**The argument:** Are NASA/ESA probes exploration, or cover for something else?
+
+**Response:** Start from [Q1](#q1-what-was-the-secret-war) and [Q4](#q4-edison-serviss-and-the-canals). **Dead Planet Protocol:** surface cities/canals dismantled (~1918–1962); Mariner sealed public “dead Mars”; real traffic runs through **buried quantum gates** (CERN = Earth terminal). Robotic missions and endlessly delayed human landings (**~2040** as public earliest) keep the illusion. Opposition windows still move resources. Soft “we’re going to Mars in rockets” is the lid over portal-first travel already in use by the conquering camp.
+
+**Citations:** Q1 · Q4 · Q7 · [Dead Planet Protocol](/timeline/evt-mars-surface-dismantling-dead-planet-protocol) · [CERN dossier](/science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md) · [Mars hub — failure to reach Mars / 2040](/cosmos/mars/page.md)
+
+---
+
+## Q14: Who is Jno Cook / Wal Thornhill?
+
+**The argument:** Reading lists name Cook and “WAL.” Who are they?
+
+**Response:** **Jno Cook** — Saturnian / Electric Universe chronology synthesizer; *Recovering the Lost World* and the event-date pins (Golden Age **4077–3147 BCE**, Mars encounter band, etc.) used across this chronology hub. **Wal (Wallace) Thornhill** — Electric Universe / Thunderbolts physicist; plasma, electric Sun, and radiometric-critique interviews cited in history Q&A. Neither is “the Deep State”; both are public researchers this site cites. Primary portals: [saturniancosmology.org](https://saturniancosmology.org) (Cook lane) · Thunderbolts / Holoscience (Thornhill).
+
+**Citations:** [history/common-questions](/history/common-questions.md) · chronology hub · Thunderbolts Project interviews
+
+---
+
 ## Folder contents
 
 <AutoIndex sort="name-asc" />
 
-**Last updated:** 2026-11-03 (rulership / two-camp Deep State / canal hide crest)
+**Last updated:** 2026-12-05 (AC Substack FAQ pack: opposition/CERN, one-species, bipeds/blood, women/gate, fungus, films, missions, Cook/Thornhill)

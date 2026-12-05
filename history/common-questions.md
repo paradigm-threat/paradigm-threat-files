@@ -39,6 +39,14 @@ QUESTION REGISTRY (to prevent duplicates):
   - Q3: Do all indigenous civilizations share the same origin story?
   - Q4: Why did the Maya civilization collapse? Why was it advanced? Why does mainstream say they collapsed 1000+ years ago?
   - Q5: What was Atlantis physically — sky playground, ethereal realm, or a real city? Roads, travel, Golden Age stack?
+  - Q6: Mary as giant → ancestors from Mars / Tartaria?
+  - Q7: French Republican calendar after Napoleon?
+  - Q8: March 23 — approximate or how derived?
+  - Q9: Nine Mars attacks — man-made or natural?
+  - Q10: N vs S pole planets in the old stack?
+  - Q11: Salvage Mars failed → destroy Tartaria? How does Tartaria wipe hit Mars?
+  - Q12: Siberia + Tibetan peninsula destruction — theories?
+  - Q13: Iliad Sons of Ares; Troy=Crusades; portal stranding; census; Tolkien?
 
 When adding new questions, update this registry and use the next sequential
 number (Q4, Q5, …).
@@ -54,6 +62,14 @@ number (Q4, Q5, …).
 - [Q3 — Indigenous origin stories](#q3-do-all-indigenous-civilizations-really-share-the-same-origin-story-or-are-the-similarities-just-universal-human-patterns)
 - [Q4 — Maya civilization collapse](#q4-why-did-the-maya-civilization-collapse-why-was-it-advanced-why-does-the-mainstream-record-say-they-collapsed-over-1000-years-ago)
 - [Q5 — What was Atlantis physically](#q5-was-atlantis-a-playground-in-the-sky-did-it-have-roads-and-amenities-or-were-people-ethereal-back-then)
+- [Q6 — Mary giant and Mars / Tartaria ancestry](#q6-if-mary-was-a-giant-were-ancestors-from-mars)
+- [Q7 — French Republican calendar](#q7-what-happened-to-the-french-republican-calendar-after-napoleon)
+- [Q8 — March 23 date](#q8-is-march-23-approximate-or-how-is-it-derived)
+- [Q9 — Nine Mars attacks](#q9-were-the-nine-mars-attacks-man-made-or-natural)
+- [Q10 — N vs S pole stack](#q10-did-different-planets-face-north-vs-south-poles-in-the-old-stack)
+- [Q11 — Tartaria wipe and Mars](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars)
+- [Q12 — Siberia and Tibetan peninsula](#q12-what-destroyed-siberia-and-the-tibetan-peninsula)
+- [Q13 — Sons of Ares, census, portal stranding](#q13-iliad-sons-of-ares-troycrusades-portal-stranding-census-tolkien)
 
 ---
 
@@ -187,11 +203,11 @@ The paradigm-threat investigation treats the mainstream "Maya collapse 1000 year
 
 **Response:**
 
-Our position is that Atlantis was a **real city for flesh-and-blood humans**, not a ghost realm and not a Mario Kart rainbow track. The rainbow / yellow-brick / Bifrost image is the *path* — the plasma column and quantum bridge along the collinear planetary stack — not the destination. Atlantis itself sat at the **north pole of Mars**: the shiny city at the top of the human-habitable stack, directly under Venus and Saturn. Saturn was the immense creator-sun at the north celestial pole; everything above Mars on that world-tree (Yggdrasil / Tower of Babel / Ladder to Heaven) was remembered as **heaven** — places humans did not normally set foot. Mars was the highest rung a person could walk.
+Our position is that Atlantis was a **real city for flesh-and-blood humans**, not a ghost realm and not a Mario Kart rainbow track. The rainbow / yellow-brick / **Bifröst** image is the *path* — the plasma column and quantum bridge along the collinear planetary stack — **not** Atlantis itself. Do not collapse the bridge into the city. Atlantis sat at the **north pole of Mars**: the shiny city at the top of the human-habitable stack, directly under Venus and Saturn. Saturn was the immense creator-sun at the north celestial pole; everything above Mars on that world-tree (Yggdrasil / Tower of Babel / Ladder to Heaven) was remembered as **heaven** — places humans did not normally set foot. Mars was the highest rung a person could walk.
 
 In the Electric Universe / Saturnian Golden Age reconstruction, Earth, Mars, Venus, and Saturn hung in a **collinear polar configuration** (Birkeland-current “batteries” north-to-south). Natural gates and the plasma bridge made travel between Earth and Mars possible without ships — Plato’s *Critias* even says ships and voyages “were not yet,” which fits a place reached by the bridge rather than mid-Atlantic sailing. On the Martian polar surface itself, the testimony is of a **built city**: concentric rings, harbors, walls, mined metal (orichalcum), temples, and a capital remembered as Poseida / the emerald / Tree of Knowledge hub. That implies streets, plazas, and ordinary movement on foot (and whatever local conveyances they had) — amenities of a city, not a formless playground. There may have been a lesser “Atlantis” echo on Earth’s pole; Mars was the primary.
 
-People were not ethereal. They were the same human lineage under different sky conditions: no war, no scarcity, no nation-against-nation in the Golden Age memory — but still bodies that walked streets, built rings, traded technology for obedience at the priest temples, and later fled when the configuration broke (~3147 BCE) and Atlantis “fell” into Saturn’s plasma sheath (the “ocean” of myth). The Deep State / Pyramidal Empire inheritance is the survivor priest class, not ghosts. The Mario Kart rainbow is the scary sky *bridge*; the shiny city was Mars under Saturn.
+People were not ethereal. They were the same human lineage under different sky conditions: no war, no scarcity, no nation-against-nation in the Golden Age memory — but still bodies that walked streets, built rings, traded technology for obedience at the priest temples, and later fled when the configuration broke (~3147 BCE) and Atlantis “fell” into Saturn’s plasma sheath (the “ocean” of myth). The Deep State / Pyramidal Empire inheritance is the survivor priest class, not ghosts. The Mario Kart rainbow is the scary sky *bridge* (**Bifröst**); the shiny city was Mars under Saturn.
 
 **Citations:**
 - *Atlantis Mars Theory* — paradigm-threat-files/history/chronology/atlantis/theory.md
@@ -204,6 +220,145 @@ People were not ethereal. They were the same human lineage under different sky c
 - *Occult icons / Mountain of Heaven* (AU-062) — Vikings = Asgard / Atlantis / Mars working conclusion
 
 ---
+
+## Q6: If Mary was a giant, were ancestors from Mars?
+
+**The argument:** Art and alternate chronology treat Christ and his mother as hairy human giants. If Mary (Katya) came from Cathaya / Tartaria, does that mean the giant line came from Mars?
+
+**Response:**
+
+Our position separates three joins that often get smashed into one sentence. First: the site treats **Christ and his mother as hairy human giants** — Body-and-Soul / Hairy Mary art is evidence that the Church once admitted stature the later soft record erases. Second: Fomenko-lane chronology places Mary/Katya’s birth land in **Cathaya**, a far-eastern Tartaria region, not a passport “Palestine 4 BC” package. That is a **Tartaria / Rus-Horde giant** lane, not yet a Mars passport stamp.
+
+Third: Mars enters as the **same human species under a shared Golden Age sky-religion** (AU-062: Vikings / Asgard / Atlantis / Mars as one working conclusion; Atlantis as Mars north-pole city in [Q5](#q5-was-atlantis-a-playground-in-the-sky-did-it-have-roads-and-amenities-or-were-people-ethereal-back-then)). Giant survivors on Earth after portal stranding and Dark Age hunts are still that lineage — Earth surface after the stack broke, not a second species imported later. So: giant Mary → Tartaria/Cathaya ancestry is the documented chronological claim; **Mars** is the older shared home of the human line in the Golden Age reconstruction, not a separate alien gene for one painting of Mary.
+
+**Citations:**
+- *Hairy Mary / Christ giants* — paradigm-threat-files/history/chronology/page.md
+- *Cathaya / Tartaria* — chronology hub (Fomenko-lane Christ placement)
+- *AU-062 Mountain of Heaven* — Vikings = Asgard / Atlantis / Mars
+- [Q5 Atlantis = Mars N-pole](#q5-was-atlantis-a-playground-in-the-sky-did-it-have-roads-and-amenities-or-were-people-ethereal-back-then)
+
+---
+
+## Q7: What happened to the French Republican calendar after Napoleon?
+
+**The argument:** The Revolutionary calendar (Brumaire, etc.) was beautiful and temporary. What replaced it, and why does the site care?
+
+**Response:**
+
+The French Republican Calendar renamed months (Brumaire = fog month) and reset year-counting under the Revolution. Napoleon’s **Coup of 18 Brumaire (1799)** is dated in that system in the chronology hub. Soft history then restored the **Gregorian** calendar under the Empire / Restoration — the temporary beautiful calendar was shelved once the state no longer needed Revolutionary time as a break with Church chronology.
+
+This site does not treat the Republican calendar as a Golden Age recovery. It is a **late-18th-century political clock** that sat beside Mudflood / Pugachev / MFEE chronology, not a replacement for Saturnian event dates (Cook 4077–3147 BCE, March 23 686 BCE). Use it as a named month marker when reading Napoleon; do not promote it as restored natural time.
+
+**Citations:**
+- *Coup of 18 Brumaire* — paradigm-threat-files/history/chronology/page.md
+- *French Revolution investigation* — paradigm-threat-files/governance/war/investigations/french-revolution-investigation.md
+- *MFEE / 1774* — paradigm-threat-files/history/mudflood/
+
+---
+
+## Q8: Is March 23 approximate, or how is it derived?
+
+**The argument:** Alternate chronology quotes March 23 for a Mars catastrophe. Is that a rounded myth date or a pinned Cook / Talbott day?
+
+**Response:**
+
+**March 23, 686 BCE** in this corpus is the pin for **Priori-Mars losing its outer shell** — the close of the ~nine consecutive Mars encounter window, the start of the Iron Age gift of metallurgy from “Prometheus” (Mars), before Mars settles into the familiar red speck. It is **not** the Golden Age bookends. Jno Cook’s Golden Age pins are **4077–3147 BCE** (configuration intact → stack break / Dark Ages). Do not collapse March 23 into Cook’s Golden Age start.
+
+Treat March 23 as a **Saturnian / Ackerman / Cook-lane encounter end-date** for the Prometheus scarring cycle, not as “approximate folklore” and not as a modern DEW strike date. Later man-made Mars↔Earth strikes (MFEE ~1774, Secret War 1890s) are a different era.
+
+**Citations:**
+- *686 BCE March 23 — Priori-Mars outer shell* — paradigm-threat-files/history/chronology/page.md
+- *Golden Age event dates (Cook 4077 / 3147)* — paradigm-threat-files/history/chronology/investigations/golden-age-event-dates.md
+- *Prometheus / nine scars* — chronology hub + Stonehenge portal essay
+
+---
+
+## Q9: Were the nine Mars attacks man-made or natural?
+
+**The argument:** Myth remembers Mars punished nine times. Were those directed-energy strikes by humans, or interplanetary electrical encounters?
+
+**Response:**
+
+The **nine consecutive close encounters** (~806–687 BCE band) are framed as **interplanetary electrical / natural catastrophe** — Jupiter/Zeus thunderbolts tearing Mars’s (Prometheus’s) inner shell, watched from Earth as flesh torn and sewn. Lightning scars on Mars are the physical rhyme. That is **not** modern DEW and not the 1774 MFEE cannon story.
+
+Later eras **do** use man-made discharge: Mars-side DEW into Pugachev / Tartaria (~1774) with secondary return that devastated Mars; then the late-19th-century Secret War. FAQ answer: **nine Prometheus encounters = natural planetary electricity**; **MFEE / Secret War = man-made** in a later neighborhood war. Keep the eras separate.
+
+**Citations:**
+- *Prometheus punished / nine scars* — paradigm-threat-files/history/chronology/page.md
+- *MFEE secondary discharge* — paradigm-threat-files/cosmos/mars/page.md · history/mudflood/
+- *Secret War* — cosmos/mars/qa/page.md Q1
+
+---
+
+## Q10: Did different planets face north vs south poles in the old stack?
+
+**The argument:** In the Saturnian configuration, did northern and southern hemisphere viewers see different planets?
+
+**Response:**
+
+Yes. Looking **north** along the collinear stack: Mars → Venus → Saturn → (Jupiter in later episodes) → the remote Sun — the star-and-crescent / world-tree view that most northern myths encode. Looking **south**: Muspelheim / Peratt-style plasmoids and the Absu / firmament layers — Mercury, Neptune, Uranus in the lower conjunction reading — a high-energy southern light (Hurakan in Maya memory) that northern viewers barely saw.
+
+People were not ethereal travelers swapping hemispheres by thought. They stood on Earth (and Mars) under one stack and saw **different sky faces** by latitude. Darker-skinned southern lineages in the reconstruction inherit the high-energy southern realm memory; that is sky geography, not a separate species. Pair with [Q3](#q3-do-all-indigenous-civilizations-really-share-the-same-origin-story-or-are-the-similarities-just-universal-human-patterns) (polar sun) and [Q5](#q5-was-atlantis-a-playground-in-the-sky-did-it-have-roads-and-amenities-or-were-people-ethereal-back-then) (Atlantis on Mars north pole).
+
+**Citations:**
+- *Northern / Southern Hemisphere Configuration* — paradigm-threat-files/history/chronology/page.md
+- *The Saturn Myth* — David Talbott
+- *saturniancosmology.org* — Absu / firmament notes
+
+---
+
+## Q11: Did a failed Mars salvage lead to destroying Tartaria? How does that hit Mars?
+
+**The argument:** If Mars was dying, did Earth powers wipe Tartaria so Martians could live here — and did that wipe rebound onto Mars?
+
+**Response:**
+
+Our position does not use the phrase “salvage Mars failed → wipe Tartaria” as a sealed slogan. The linked event is sharper: during the **Pugachev war (~1774)**, Mars-side **DEW / energetic discharge** was fired at Horde-loyal / Tartarian targets on Earth. Cities melted or buried; Siberia was left a wasteland; the **Mud Flood Energetic Event (MFEE)** is the Earth-side reset. Because Mars was in **opposition**, return current / secondary discharge **devastated Mars** as well — melted ruins on Mars rhyme with that rebound, not with a separate “natural” Mars-only storm.
+
+So Tartaria’s destruction and Mars’s further biosphere collapse are **one linked energetic war**, not two unrelated catastrophes. Later “Dead Planet” optics and canal kill are still later chapters (Secret War / Mariner). Read MFEE first, then Secret War — do not reverse them.
+
+**Citations:**
+- *MFEE / Pugachev / secondary discharge* — history/mudflood/page.md · cosmos/mars/page.md
+- *timeline: 1774 Mars catastrophe* — timeline/evt-1774-ce-the-mars-catastrophe
+- *wotw-mfee-mars-catastrophe* — cosmos/mars/investigations/
+
+---
+
+## Q12: What destroyed Siberia and the Tibetan peninsula?
+
+**The argument:** Pre-mudflood maps show flourishing Siberia and no Himalayas / Tibetan plateau. Was that natural mountain-building or directed destruction?
+
+**Response:**
+
+Pre-MFEE map work in this project shows **Siberia as flourishing Tartary** and **India/China without the modern Himalayan / Tibetan plateau stack**. After the energetic event, Siberia reads as wasteland; Cook / saturniancosmology notes treat the Himalayas as a ~1600-mile **compression-shock arc**, not slow uniformitarian uplift over deep time. Trans-Pacific landmass carve/sink and America/Siberia targeting appear in the same mudflood notes lane.
+
+Our position: this is **catastrophe + war discharge**, not millions of years of gentle tectonics. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars) (Mars DEW → Earth targets → rebound). Soft geology’s “orogeny over deep time” is the lid that hides recent energetic scarring.
+
+**Citations:**
+- *Mudflood notes — India and China (Tibetan Peninsula)* — history/mudflood/notes/page.md
+- *MFEE investigation* — history/mudflood/investigations/mfee-investigation.md
+- *Tartarian maps* — history/mudflood/investigations/tartarian-maps-investigation.md
+
+---
+
+## Q13: Iliad Sons of Ares; Troy=Crusades; portal stranding; census; Tolkien?
+
+**The argument:** How do Homeric “sons of Ares,” crusade Troy, stranded giants, census genocide, and Tolkien’s orcs fit one reading?
+
+**Response:**
+
+**AU-002** package: *Iliad* 2.511–516 names Ascalaphus and Ialmenus as mortal **“sons of Ares”** — Mars-branded commanders, not a separate god-race. Troy in New Chronology compression is the **Crusades** war remembered under Homeric names. Golden Age **portal** travel stranded giant lineages on Earth when the stack amplitude fell; Dark Age hunt followed. Latin *census* / *censere* is **worth-judgment** — count-and-proclaim who may live — used as the administrative face of giant wipe campaigns, not a neutral headcount. Soft literature that paints stature-lines as evil (Tolkien’s East / orcs among other encodes) **recovers war memory under that valuation**: the frame that giants/orcs are evil is the conqueror’s filing, not proof they were a second species.
+
+Short pointers: [giants-infantry dossier](/history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md) · [Hidden History of Words — census](/history/chronology/the-hidden-history-of-words.md) · [Stonehenge / portal stranding](/history/chronology/stonehenge-quantum-portal-golden-age-and-dark-ages.md).
+
+**Citations:**
+- *AU-002 giants-infantry guerrilla etymology* — paradigm-threat-files
+- *Hidden History of Words* — census / *censere*
+- *Stonehenge quantum portal* — Golden Age stranding bridge
+
+---
+
+**Last updated:** 2026-12-05
 
 Keywords: #Common #Questions #Alternate
 
