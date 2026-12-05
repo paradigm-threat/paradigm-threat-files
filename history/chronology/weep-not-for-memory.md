@@ -44,7 +44,7 @@ Putin's short slogan is the older Third Rome teaching, compressed. At the end of
 
 That stretch was not an honest clerical slip. It was the path of least resistance for Protestant chronology-builders who needed a foundation from which to dismiss the true history of Europe and Asia. The bias ran against a map whose center ran through Russia. Italy, Palestine, London, and Egypt had to be the source. Russia could not be. On that map, Fomenko's claim that those same events run back to Russia is blasphemy.
 
-That is why the word "spiritual" in Putin's explanation is not ornament. If he embraced New Chronology in public, the West would heap a caravan of debunkability on every statement — Russia claiming the center of a rewritten order, the map charge ready-made. He has spent his life staying out of that danger zone. The Third Rome line he can say. The phantom thousand years he will not.
+That is why the word "spiritual" in Putin's explanation is not ornament. If he embraced New Chronology in public, the West would heap a caravan of debunkability on every statement — Russia claiming the center of a rewritten order, the map charge ready-made. He has spent his life staying out of that danger zone. The Third Rome line he can say. The phantom thousand years he will not. For the short FAQ on why schools (America or Russia) still omit New Chronology, and why that omission is not the establishment’s “because it is not true,” see [Common Questions Q14](https://paradigmthreat.net/history/common-questions#q14-why-isnt-new-chronology-taught-in-school-why-doesnt-putin-mention-it).
 
 ## Lesser known phrases
 
