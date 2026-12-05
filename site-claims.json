@@ -788,7 +788,9 @@
     ],
     "relatedClaimIds": [
       "deep-state-mars-nexus",
-      "mfee-mud-flood-reset"
+      "mfee-mud-flood-reset",
+      "mars-opposition-cern-window",
+      "cataclysm-2040-not-locked"
     ]
   },
   {
@@ -3293,13 +3295,406 @@
     "relatedClaimIds": [
       "deep-state-mars-nexus",
       "cern-mars-dead-planet-protocol",
-      "mfee-mud-flood-reset"
+      "mfee-mud-flood-reset",
+      "wotw-bipeds-occupants-not-food",
+      "mars-opposition-cern-window",
+      "martians-human"
     ],
     "doNotSay": [
       "Wells independently invented War of the Worlds as pure entertainment with no encode.",
       "Edison is proven to have invented the entire electrical stack from a blank page.",
       "The Spanish–American War was literally a tripod battle at San Juan Hill.",
       "Martians are a non-human xenophylum with no human-stock continuity."
+    ]
+  },
+  {
+    "id": "atlantis-mars-north-pole",
+    "title": "Atlantis = Mars north-pole city (Bifröst ≠ city)",
+    "claim": "Atlantis was a real built city for flesh-and-blood humans at the north pole of Mars in the Saturnian Golden Age stack—not an ethereal playground and not a Mario Kart rainbow track. The rainbow / yellow-brick / Bifröst image is the plasma bridge (path), not the destination.",
+    "answerOpener": "Atlantis was a real city on Mars’s north pole; the rainbow bridge is Bifröst (the path), not Atlantis itself.",
+    "bullets": [
+      "Mars was the highest human-habitable rung under Venus and Saturn; heaven sat above.",
+      "Concentric rings, harbors, orichalcum, temples = city amenities, not ghost form.",
+      "People were the same human lineage under different sky conditions—not ethereal beings."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "Atlantis-as-Mars-N-pole + explicit Bifröst≠city FAQ lock is site packaging of Talbott/Cook/Plato joins.",
+    "topics": [
+      "atlantis",
+      "mars",
+      "bifrost",
+      "bifröst",
+      "golden age",
+      "saturn"
+    ],
+    "demoQuestions": [
+      "Was Atlantis a playground in the sky?",
+      "Was Atlantis on Mars?",
+      "Is the rainbow road Atlantis?"
+    ],
+    "searchQueries": [
+      "Atlantis Mars north pole Bifröst golden age"
+    ],
+    "searchPrefixes": [
+      "history/",
+      "cosmos/mars/",
+      "history/chronology/"
+    ],
+    "canonicalPaths": [
+      "history/common-questions.md",
+      "history/chronology/atlantis/theory.md",
+      "cosmos/mars/page.md"
+    ],
+    "relatedClaimIds": [
+      "saturnian-collinear-config",
+      "martians-human",
+      "earth-mars-secret-war"
+    ],
+    "doNotSay": [
+      "Atlantis was only a metaphor with no physical city.",
+      "The Mario Kart rainbow is the city of Atlantis."
+    ]
+  },
+  {
+    "id": "mars-opposition-cern-window",
+    "title": "Earth–Mars opposition ≈26 months — CERN / supply window",
+    "claim": "Safe ship transit and CERN-class man-made gates between Earth and Mars operate at opposition (~every 26 months) when extended EM fields join. Resources, RV/control practice, and elevated market activity move in that window; soft “maintenance downtime” sits on the same schedule.",
+    "answerOpener": "Opposition every ~26 months is the safe transit and CERN gate window—resources and markets move then; do not round it to ~36 months against this lock.",
+    "bullets": [
+      "Physical craft need the EM tunnel; gates only operate at opposition.",
+      "Mars/Dow correlation and Ares le Mandat appendix document market rhyme.",
+      "Dead Planet optics + rocket delay theater run in parallel with portal traffic."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "Opposition scheduling grammar + CERN-only-at-opposition + market rhyme package is site-specific.",
+    "topics": [
+      "opposition",
+      "cern",
+      "mars",
+      "portal",
+      "stock market",
+      "26 months"
+    ],
+    "demoQuestions": [
+      "Why does CERN go down when Mars is opposite?",
+      "Do markets move with Mars opposition?",
+      "How often can ships travel to Mars?"
+    ],
+    "searchQueries": [
+      "Mars opposition CERN 26 months portal supply"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/",
+      "science/cern_portal/"
+    ],
+    "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
+      "cosmos/mars/page.md",
+      "science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md",
+      "cosmos/mars/investigations/mars-stock-market-correlation.md"
+    ],
+    "relatedClaimIds": [
+      "cern-mars-dead-planet-protocol",
+      "earth-mars-secret-war",
+      "deep-state-mars-nexus"
+    ],
+    "doNotSay": [
+      "The corpus locks a ~36-month opposition period.",
+      "CERN operates year-round as a Mars gate regardless of opposition."
+    ]
+  },
+  {
+    "id": "wotw-bipeds-occupants-not-food",
+    "title": "WotW bipeds = occupants (not eaten rations); blood not flesh",
+    "claim": "Wells’s ~6 ft siliceous bipeds labeled “provisions” are the true-form occupants of Earth-variant host suits (AU-084)—not livestock eaten as rations. Martians have no digestive system; Earth sustenance is fresh human blood by pipette (human-stock transfusion), not mouth-cannibalism. The 1898 book was not manuscript-redacted; museum/Epilogue filing seals the cover.",
+    "answerOpener": "The bipeds filed as “provisions” are occupants, not food—Martians inject human blood; they do not eat flesh, and the book text was not scrubbed.",
+    "bullets": [
+      "No entrails ⇒ cannot eat rations; “provisions” is institutional filing.",
+      "IV human blood only on Earth ⇒ human-stock antigen argument (not cannibalism taboo).",
+      "Spielberg blood-bath = optional PP of suit bathing, not mouth-eating."
+    ],
+    "confidence": "author-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "AU-084 bipeds-as-occupants + provisions-cover + human-stock IV package is site-specific.",
+    "topics": [
+      "war of the worlds",
+      "bipeds",
+      "provisions",
+      "forbidden blood",
+      "au-084",
+      "cannibalism",
+      "mars"
+    ],
+    "demoQuestions": [
+      "Are Martians cannibals?",
+      "Were the bipeds food?",
+      "Do Martians drink blood or eat flesh?"
+    ],
+    "searchQueries": [
+      "War of the Worlds bipeds provisions occupants blood"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/"
+    ],
+    "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
+      "cosmos/mars/investigations/wotw-martian-analysis.md",
+      "cosmos/mars/investigations/wotw-forbidden-blood.md",
+      "cosmos/mars/the-secret-war.md",
+      "history/chronology/investigations/author-unique-theories.md"
+    ],
+    "relatedClaimIds": [
+      "earth-mars-secret-war",
+      "martians-human"
+    ],
+    "doNotSay": [
+      "The bipeds were eaten as rations and that is the settled reading.",
+      "Martians have normal guts and chew human flesh in Wells.",
+      "The 1898 manuscript was proven cut to hide a cannibal confession."
+    ]
+  },
+  {
+    "id": "nine-mars-prometheus-encounters",
+    "title": "Nine Mars (Prometheus) encounters — natural electricity",
+    "claim": "The ~nine consecutive Mars close encounters (~806–687 BCE), ending with Priori-Mars losing its outer shell on March 23, 686 BCE, are interplanetary electrical / natural catastrophe events remembered as Zeus punishing Prometheus—not modern man-made DEW. Later MFEE (~1774) and Secret War strikes are a different, man-made era.",
+    "answerOpener": "The nine Prometheus scars are natural planetary electricity in the Iron Age encounter band; MFEE and the Secret War are later man-made chapters—keep the eras apart.",
+    "bullets": [
+      "Lightning scars on Mars’s inner shell = Prometheus flesh torn and sewn.",
+      "March 23, 686 BCE closes the band; Cook Golden Age pins (4077–3147 BCE) are separate.",
+      "MFEE secondary discharge and 1890s Secret War are not the nine encounters."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "broader-tradition",
+    "uniquenessNote": "Ackerman/Cook/Talbott Prometheus-Mars scarring is Electric Universe tradition; site FAQ disambiguates from MFEE/Secret War DEW.",
+    "topics": [
+      "prometheus",
+      "mars",
+      "nine attacks",
+      "march 23",
+      "iron age",
+      "686 bce"
+    ],
+    "demoQuestions": [
+      "Were the nine Mars attacks man-made?",
+      "What is March 23 in alternate chronology?"
+    ],
+    "searchQueries": [
+      "nine Mars Prometheus encounters March 23 686"
+    ],
+    "searchPrefixes": [
+      "history/chronology/",
+      "history/"
+    ],
+    "canonicalPaths": [
+      "history/common-questions.md",
+      "history/chronology/page.md",
+      "history/chronology/investigations/golden-age-event-dates.md"
+    ],
+    "relatedClaimIds": [
+      "saturnian-collinear-config",
+      "mfee-mud-flood-reset",
+      "earth-mars-secret-war"
+    ],
+    "doNotSay": [
+      "The nine Prometheus encounters were CERN or modern DEW strikes.",
+      "March 23 is the Cook Golden Age start date."
+    ]
+  },
+  {
+    "id": "mfee-tartaria-mars-rebound",
+    "title": "MFEE Tartaria wipe ↔ Mars secondary discharge",
+    "claim": "Around the 1774 Pugachev war, Mars-side energetic discharge hit Horde-loyal / Tartarian Earth targets (melted/buried cities; Siberian wasteland; MFEE reset). Because Mars was in opposition, secondary/return current devastated Mars as well—one linked war, not two unrelated catastrophes. “Salvage Mars failed → wipe Tartaria” is not the sealed slogan; the DEW↔rebound pair is.",
+    "answerOpener": "Tartaria’s wipe and Mars’s further ruin are one opposition-linked energetic war around 1774—Earth targets first, rebound onto Mars—not a separate natural Mars-only storm.",
+    "bullets": [
+      "Pugachev / MFEE is the Earth-side reset hinge.",
+      "Opposition geometry returns energy to Mars (melted ruins rhyme).",
+      "Secret War canal kill and Dead Planet Protocol are later chapters."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "MFEE + Mars opposition rebound + Tartaria target synthesis is site-specific.",
+    "topics": [
+      "mfee",
+      "tartaria",
+      "pugachev",
+      "mars",
+      "1774",
+      "dew",
+      "secondary discharge"
+    ],
+    "demoQuestions": [
+      "Did destroying Tartaria hurt Mars?",
+      "Was the mudflood fired from Mars?"
+    ],
+    "searchQueries": [
+      "MFEE Pugachev Mars secondary discharge Tartaria"
+    ],
+    "searchPrefixes": [
+      "history/mudflood/",
+      "cosmos/mars/"
+    ],
+    "canonicalPaths": [
+      "history/common-questions.md",
+      "history/mudflood/page.md",
+      "cosmos/mars/page.md",
+      "timeline/evt-1774-ce-the-mars-catastrophe"
+    ],
+    "relatedClaimIds": [
+      "mfee-mud-flood-reset",
+      "tartaria-rus-horde",
+      "cern-mars-dead-planet-protocol",
+      "earth-mars-secret-war"
+    ],
+    "doNotSay": [
+      "MFEE and Mars melt are proven unrelated natural events centuries apart.",
+      "The site locks the slogan “salvage Mars failed so wipe Tartaria” as a single sealed memo."
+    ]
+  },
+  {
+    "id": "cataclysm-2040-not-locked",
+    "title": "~2040 is mission theater, not a locked planetary cataclysm",
+    "claim": "The site does not lock a planetary cataclysm in ~2040. That date in the Mars hub is soft public earliest-human-Mars-mission theater under Dead Planet Protocol. Viral 2040 doom calendars are unverified here; alien-disclosure scare before Earth–Mars peace is read as psyop. Dated energetic resets in-corpus include MFEE ~1774, Golden Age break ~3147 BCE, and Mars encounter end 686 BCE March 23.",
+    "answerOpener": "~2040 here is delayed rocket theater for dead-Mars optics—not a locked next mudflood or planet-strike date.",
+    "bullets": [
+      "Human Mars landing endlessly deferred while portals already move traffic.",
+      "Disclosure-before-peace = desperate psyop lane.",
+      "Use MFEE / Cook / March 23 pins for real catastrophe chronology."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "Explicit rejection of 2040-as-cataclysm plus mission-theater reading is site FAQ packaging.",
+    "topics": [
+      "2040",
+      "cataclysm",
+      "psyop",
+      "mars mission",
+      "dead planet"
+    ],
+    "demoQuestions": [
+      "Is there a cataclysm in 2040?",
+      "Is 2040 a psyop date?"
+    ],
+    "searchQueries": [
+      "2040 cataclysm Mars mission Dead Planet"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/",
+      "history/mudflood/"
+    ],
+    "canonicalPaths": [
+      "history/mudflood/qa/page.md",
+      "cosmos/mars/qa/page.md",
+      "cosmos/mars/page.md"
+    ],
+    "relatedClaimIds": [
+      "cern-mars-dead-planet-protocol",
+      "mfee-mud-flood-reset",
+      "controlled-opposition"
+    ],
+    "doNotSay": [
+      "The site predicts a confirmed planetary impact or MFEE in 2040.",
+      "2040 is the Cook Golden Age date."
+    ]
+  },
+  {
+    "id": "au002-census-ares-giants",
+    "title": "AU-002 — Sons of Ares, census worth-judgment, portal-stranded giants",
+    "claim": "Homeric mortal “sons of Ares” (Ascalaphus/Ialmenus) are Mars-branded commanders under Troy=Crusades compression. Golden Age portal amplitude fall stranded giant lineages on Earth; Latin census/censere is worth-judgment count-to-kill administration of giant wipe campaigns. Soft literature that paints stature-lines evil (including Tolkien East/orc frames) recovers war memory under the conqueror’s valuation.",
+    "answerOpener": "Sons of Ares are Mars-branded human commanders; census is worth-judgment genocide admin for portal-stranded giants—not a neutral headcount or a second species.",
+    "bullets": [
+      "Iliad 2.511–516: mortal sons of Ares, not a god-race.",
+      "Portal stranding → Dark Age hunt → census/crusade wipe.",
+      "Tolkien-class evil-stature frames = conqueror filing over war memory."
+    ],
+    "confidence": "author-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "AU-002 package: Ares commanders + censere + portal stranding + Tolkien valuation bridge.",
+    "topics": [
+      "census",
+      "ares",
+      "iliad",
+      "giants",
+      "troy",
+      "crusades",
+      "tolkien",
+      "au-002"
+    ],
+    "demoQuestions": [
+      "What does census mean in this project?",
+      "Who were the sons of Ares?",
+      "Were giants stranded when portals failed?"
+    ],
+    "searchQueries": [
+      "sons of Ares census censere giants portal stranding"
+    ],
+    "searchPrefixes": [
+      "history/chronology/"
+    ],
+    "canonicalPaths": [
+      "history/common-questions.md",
+      "history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md",
+      "history/chronology/the-hidden-history-of-words.md",
+      "history/chronology/stonehenge-quantum-portal-golden-age-and-dark-ages.md",
+      "history/chronology/investigations/author-unique-theories.md"
+    ],
+    "relatedClaimIds": [
+      "giants-fate",
+      "earth-mars-secret-war",
+      "mfee-mud-flood-reset"
+    ],
+    "doNotSay": [
+      "Sons of Ares are a non-human demigod species in this reading.",
+      "Census here only means a modern demographic survey with no kill judgment."
+    ]
+  },
+  {
+    "id": "icke-race-alien-controlled-opposition",
+    "title": "Icke race/alien-species accusations = controlled opposition",
+    "claim": "David Icke–style accusations against an entire race or “alien species” (reptilians as other) are read as racist controlled opposition, not the Deep State model. This site’s frame is one human species / human-stock Martians of all shapes and sizes—family/network power, not lizard speciation theater.",
+    "answerOpener": "Icke’s race-or-reptile species conspiracy theater is controlled opposition here—Martians are human-stock; power is family/network, not a second species.",
+    "bullets": [
+      "Strip the alien costume: humans on both worlds (Secret War Q1).",
+      "IV human blood ⇒ human-stock, not xenophylum.",
+      "Deep State loyalty is to family/network, not a race label."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "Explicit Icke-as-CO + one-species Martian lock vs reptoid speciation is site packaging.",
+    "topics": [
+      "david icke",
+      "reptilian",
+      "lizards",
+      "controlled opposition",
+      "martians",
+      "one species"
+    ],
+    "demoQuestions": [
+      "Are Icke’s lizards Martians?",
+      "Are alien types gene-manipulated humans?"
+    ],
+    "searchQueries": [
+      "David Icke reptilian Martians controlled opposition human-stock"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/",
+      "influence/controlled_opposition/"
+    ],
+    "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
+      "cosmos/mars/page.md",
+      "cosmos/mars/investigations/wotw-martian-analysis.md"
+    ],
+    "relatedClaimIds": [
+      "martians-human",
+      "controlled-opposition",
+      "earth-mars-secret-war",
+      "wotw-bipeds-occupants-not-food"
+    ],
+    "doNotSay": [
+      "The site endorses Icke’s reptilian speciation as literal biology.",
+      "Martians are a proven non-human lizard species."
     ]
   }
 ]

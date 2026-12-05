@@ -2,7 +2,7 @@
 alleged cover-up while attempting to answer
 the [Journalistic Six](https://www.sessionlab.com/methods/the-journalistic-six)
 
-> **TL;DR:** Frames a worldwide “mud flood” in the late 18th century as a buried energetic reset—buried first floors, map discontinuities, empire collapse, and a long cover story—wired to Tartary/Rus-Horde history, possible directed-energy or off-world actors, and Exodus-scale repopulation narratives.
+> **TL;DR:** Frames a worldwide “mud flood” in the late 18th century as a buried energetic reset—buried first floors, map discontinuities, empire collapse, and a long cover story—wired to Tartary/Rus-Horde history, possible directed-energy or off-world actors, and Exodus-scale repopulation narratives. **FAQ:** [Mudflood Q&A](/history/mudflood/qa/page.md) · [Common Questions Q11–Q12](/history/common-questions.md).
 
 :
 **Who** it happened to, **what** happened, **when, where, why,** and **how** did it happen?
