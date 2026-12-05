@@ -47,6 +47,7 @@ QUESTION REGISTRY (to prevent duplicates):
   - Q11: Salvage Mars failed → destroy Tartaria? How does Tartaria wipe hit Mars?
   - Q12: Siberia + Tibetan peninsula destruction — theories?
   - Q13: Iliad Sons of Ares; Troy=Crusades; portal stranding; census; Tolkien?
+  - Q14: Why isn’t New Chronology taught in school (US/Russia)? Why doesn’t Putin mention it — aside from “because it’s not true”?
 
 When adding new questions, update this registry and use the next sequential
 number (Q4, Q5, …).
@@ -70,6 +71,7 @@ number (Q4, Q5, …).
 - [Q11 — Tartaria wipe and Mars](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars)
 - [Q12 — Siberia and Tibetan peninsula](#q12-what-destroyed-siberia-and-the-tibetan-peninsula)
 - [Q13 — Sons of Ares, census, portal stranding](#q13-iliad-sons-of-ares-troycrusades-portal-stranding-census-tolkien)
+- [Q14 — New Chronology not taught / Putin silence](#q14-why-isnt-new-chronology-taught-in-school-why-doesnt-putin-mention-it)
 
 ---
 
@@ -355,6 +357,29 @@ Short pointers: [giants-infantry dossier](/history/chronology/investigations/gia
 - *AU-002 giants-infantry guerrilla etymology* — paradigm-threat-files
 - *Hidden History of Words* — census / *censere*
 - *Stonehenge quantum portal* — Golden Age stranding bridge
+
+---
+
+## Q14: Why isn’t New Chronology taught in school? Why doesn’t Putin mention it?
+
+**The argument:** If Fomenko’s New Chronology is “pro-Russia,” Russian schools should teach it and Putin should name it. He never does. American schools ignore it too. Soft history’s answer is that the theory is false. What does this project say instead?
+
+**Response:**
+
+Absence from classrooms is **not** proof the chronology is false. Soft history’s middle door is the fiction schools already teach — blindness that drops the lessons and prepares the next war. The left door (full corrected truth in public school) is unavailable in this lifetime: it is labeled blasphemy, and saying it brings fierce reaction from peers and governments. That is the load-bearing answer in [*Weep Not for Memory*](/history/chronology/weep-not-for-memory.md) — not “because it is not true.”
+
+In Russia the dual track is Documented and Author together. On **20 November 2026** Putin told Emir Kusturica that Moscow is the **Third Rome** — Filofei’s spiritual succession (Rome → Byzantium → Moscow). He did **not** name Fomenko or New Chronology. Open NC endorsement would be heard as a rewritten map and a claim on Europe; he stays out of that danger zone. The year-number he withholds; the sequence of events from the eleventh century forward he can still hold. **Documented:** Dmitry Medvedev (Veliky Novgorod, September 2009) allowed innovative history and barred it from **textbooks**. Sergey Glazyev (September 2020) is the rare officeholder yes — not school canon. Russian audiences already know house-succession order; the stamp of centuries is not what carries the lesson once that order is known.
+
+In America the same method appears as maximal patriotic history with the correction withheld. Rus-Horde / Tartaria / New Chronology is not a laugh-track topic like Mars or hollow Earth. It is a loyalty topic. Under the wrong administration a Russian narrative of world history can get a person called a traitor. Red-versus-blue hearing turns the dates into a party charge. Truth in this lifetime costs jobs, friendships, and the family table; good people stay quiet to avoid that damage, and that quiet keeps NC out of the room as effectively as bad actors do.
+
+The right door is knowing the corrected order while operating under shared-fiction guidelines so peace talks and civil life hold — sequence first, year-numbers left aside at the table until the cost drops. Pair with [Q1](#q1-does-modern-chronology-rest-on-independent-science-or-does-it-ultimately-depend-on-the-framework-created-by-scaliger-and-the-church) on Scaliger’s frame, and [AU-088](/history/chronology/investigations/political-leaders-new-chronology-third-rome-sin-eater-investigation.md) for the Putin / Medvedev / Glazyev grid.
+
+**Citations:**
+- [*Weep Not for Memory*](/history/chronology/weep-not-for-memory.md) — three doors; Putin’s sacrifice of year-numbers; classroom war curriculum
+- [Political leaders and New Chronology (AU-088)](/history/chronology/investigations/political-leaders-new-chronology-third-rome-sin-eater-investigation.md) — Filofei ≠ Fomenko; Medvedev textbooks; Glazyev 2020
+- [Q1 — Scaliger](#q1-does-modern-chronology-rest-on-independent-science-or-does-it-ultimately-depend-on-the-framework-created-by-scaliger-and-the-church)
+- Kremlin transcript — Putin / Kusturica, 20 Nov 2026 (Third Rome)
+- chronologia.org — Fomenko New Chronology (verification lives in the NC dossiers, not this FAQ’s closer)
 
 ---
 
