@@ -11,8 +11,8 @@ const TOPICS_URL = CT_BASE + '/fronts/site-chrome/pt-topics.json'
 const CT_SCRIPTS = [
   CT_BASE + '/fronts/room/context-tags.js',
   CT_BASE + '/fronts/room/channel-route.js',
-  CT_BASE + '/fronts/room/clevertree-room.js',
-  CT_BASE + '/fronts/room/chat-launcher.js',
+  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif1',
+  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif1',
   CT_BASE + '/fronts/room/clevertree-ces.js',
 ]
 
