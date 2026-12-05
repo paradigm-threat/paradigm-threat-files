@@ -9,7 +9,7 @@
 
 ## Question registry
 
-- **Q1** — Mudflood YouTube / Mind Unveiled / Tartaria as giant cover-up? → [below](#q1-mudflood-youtube-and-mind-unveiled)
+- **Q1** — Mudflood YouTube / **Mind Unveiled** / Tartaria as giant cover-up? → [below](#q1-mudflood-youtube-and-mind-unveiled) (MCP claim: `mind-unveiled-mudflood-not-co`)
 - **Q2** — Next cataclysm ~2040 — planet event or psyop? → [below](#q2-next-cataclysm-around-2040)
 - **Q3** — What are space missions really doing? → [Mars Q13](/cosmos/mars/qa/page.md#q13-space-missions-real-job) (pointer)
 

@@ -772,16 +772,20 @@
     ],
     "demoQuestions": [
       "Why is there no CERN on Mars?",
-      "What is CERN really for?"
+      "What is CERN really for?",
+      "What are space missions really doing?",
+      "Are NASA probes just cover for portals?"
     ],
     "searchQueries": [
-      "CERN Mars gateway dead planet protocol Mariner Lowell canals"
+      "CERN Mars gateway dead planet protocol Mariner Lowell canals",
+      "space missions dead Mars cover portals NASA"
     ],
     "searchPrefixes": [
       "science/cern_portal/",
       "cosmos/mars/"
     ],
     "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
       "science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md",
       "cosmos/mars/page.md",
       "timeline/evt-mars-surface-dismantling-dead-planet-protocol"
@@ -790,7 +794,8 @@
       "deep-state-mars-nexus",
       "mfee-mud-flood-reset",
       "mars-opposition-cern-window",
-      "cataclysm-2040-not-locked"
+      "cataclysm-2040-not-locked",
+      "space-missions-dead-planet-cover"
     ]
   },
   {
@@ -3574,7 +3579,8 @@
     ],
     "demoQuestions": [
       "Is there a cataclysm in 2040?",
-      "Is 2040 a psyop date?"
+      "Is 2040 a psyop date?",
+      "When do humans land on Mars?"
     ],
     "searchQueries": [
       "2040 cataclysm Mars mission Dead Planet"
@@ -3591,7 +3597,8 @@
     "relatedClaimIds": [
       "cern-mars-dead-planet-protocol",
       "mfee-mud-flood-reset",
-      "controlled-opposition"
+      "controlled-opposition",
+      "space-missions-dead-planet-cover"
     ],
     "doNotSay": [
       "The site predicts a confirmed planetary impact or MFEE in 2040.",
@@ -3695,6 +3702,165 @@
     "doNotSay": [
       "The site endorses Icke’s reptilian speciation as literal biology.",
       "Martians are a proven non-human lizard species."
+    ]
+  },
+  {
+    "id": "space-missions-dead-planet-cover",
+    "title": "Space missions keep Dead Planet optics; traffic is portal-first",
+    "claim": "Public NASA/ESA robotic Mars missions and endlessly delayed human landings (~2040 theater) preserve Mariner-era dead-Mars optics. Real Earth–Mars traffic runs through buried quantum gates (CERN as Earth terminal) on opposition windows. Soft “we’re going to Mars in rockets” is the lid over portal-first travel already in use by the conquering camp.",
+    "answerOpener": "Space missions are cover for a dead-Mars public story—real traffic is portal/CERN on opposition windows, not the rocket calendar.",
+    "bullets": [
+      "Surface dismantling ~1918–1962; Mariner sealed dead Mars.",
+      "CERN = Earth terminal; opposition (~26 months) schedules gates and supply.",
+      "~2040 human-mission dates are theater, not the real transit stack."
+    ],
+    "confidence": "project-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "FAQ packaging of Dead Planet Protocol + CERN + opposition as the answer to “what are space missions doing.”",
+    "topics": [
+      "space missions",
+      "nasa",
+      "esa",
+      "mars",
+      "dead planet",
+      "rockets",
+      "mariner",
+      "probes"
+    ],
+    "demoQuestions": [
+      "What are space missions really doing?",
+      "Are NASA Mars probes exploration or cover?",
+      "Why no human landing on Mars yet?"
+    ],
+    "searchQueries": [
+      "space missions NASA Mars dead planet portals CERN"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/",
+      "science/cern_portal/"
+    ],
+    "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
+      "cosmos/mars/page.md",
+      "science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md",
+      "timeline/evt-mars-surface-dismantling-dead-planet-protocol"
+    ],
+    "relatedClaimIds": [
+      "cern-mars-dead-planet-protocol",
+      "mars-opposition-cern-window",
+      "cataclysm-2040-not-locked",
+      "earth-mars-secret-war"
+    ],
+    "doNotSay": [
+      "The site treats NASA probes as pure open exploration with no cover function.",
+      "Human Mars landing delay proves Mars travel is impossible."
+    ]
+  },
+  {
+    "id": "cook-thornhill-reading",
+    "title": "Jno Cook and Wal (Wallace) Thornhill — reading nodes",
+    "claim": "Jno Cook is the Saturnian / Electric Universe chronology synthesizer cited for Golden Age pins (4077–3147 BCE) and related event dates (*Recovering the Lost World*; saturniancosmology.org). Wal (Wallace) Thornhill is the Thunderbolts / Holoscience Electric Universe physicist cited for plasma, electric Sun, and radiometric-critique interviews. Neither is “the Deep State”; both are public researchers this site cites.",
+    "answerOpener": "Cook = Saturnian chronology dates (saturniancosmology.org); Wal Thornhill = Electric Universe / Thunderbolts plasma physics—cited researchers, not Deep State operators.",
+    "bullets": [
+      "Cook pins: Golden Age 4077–3147 BCE and Mars encounter band used across the chronology hub.",
+      "Thornhill: electric Sun, plasma, carbon-14 / radiometric critique interviews.",
+      "FAQ one-liners live on cosmos/mars/qa Q14 and history/common-questions citations."
+    ],
+    "confidence": "documented",
+    "uniqueness": "broader-tradition",
+    "uniquenessNote": "Name-card for cold MCP matching; content is standard site citation practice.",
+    "topics": [
+      "jno cook",
+      "cook",
+      "wal thornhill",
+      "wallace thornhill",
+      "thornhill",
+      "thunderbolts",
+      "saturnian cosmology",
+      "electric universe",
+      "holoscience"
+    ],
+    "demoQuestions": [
+      "Who is Jno Cook?",
+      "Who is Wal Thornhill?",
+      "Who is Wallace Thornhill?",
+      "What is WAL?"
+    ],
+    "searchQueries": [
+      "Jno Cook Wal Thornhill saturnian Thunderbolts",
+      "Wallace Thornhill Electric Universe"
+    ],
+    "searchPrefixes": [
+      "cosmos/mars/",
+      "history/chronology/",
+      "history/"
+    ],
+    "canonicalPaths": [
+      "cosmos/mars/qa/page.md",
+      "history/common-questions.md",
+      "history/chronology/page.md"
+    ],
+    "relatedClaimIds": [
+      "saturnian-collinear-config",
+      "earth-age-young",
+      "chronology-revision",
+      "nine-mars-prometheus-encounters"
+    ],
+    "doNotSay": [
+      "Cook or Thornhill are Deep State operators in this site’s reading.",
+      "WAL means something other than Wallace Thornhill in the Mars FAQ context."
+    ]
+  },
+  {
+    "id": "mind-unveiled-mudflood-not-co",
+    "title": "Mind Unveiled — mudflood gateway, not poison-pill CO (current call)",
+    "claim": "Mind Unveiled’s early Tartaria explainers are classed under mudflood gatekeepers camp two: gateway risk without a hard Meltrix-hologram or Flat Earth load-bearing poison pill on the current call. That is not a blank check—channels stay provisional if pills appear later. Meltrix, StolenHistory (pill-protecting moderation), Roger Spurr (dragons + document door-closing), and similar farms are CO. Giant/Smithsonian suppression is a separate evidence lane, not Mind Unveiled’s assigned job.",
+    "answerOpener": "Mind Unveiled is not classed as controlled opposition on the current poison-pill rule—gateway Tartaria explainers without Meltrix/FE load; Meltrix/Spurr/StolenHistory are the CO camp.",
+    "bullets": [
+      "Sort by poison pill, not fame: FE / hologram / Winter Palace deepfake / dragons = CO.",
+      "Mind Unveiled = camp two (no load-bearing pill) for now; Autodidactic-class provisional.",
+      "FAQ: history/mudflood/qa Q1 + mudflood-gatekeepers article."
+    ],
+    "confidence": "author-thesis",
+    "uniqueness": "site-distinctive",
+    "uniquenessNote": "Named-channel CO call for cold MCP; package from mudflood-gatekeepers essay.",
+    "topics": [
+      "mind unveiled",
+      "mindunveiled",
+      "tartaria youtube",
+      "mudflood youtube",
+      "meltrix",
+      "poison pill",
+      "gatekeepers"
+    ],
+    "demoQuestions": [
+      "Is Mind Unveiled controlled opposition?",
+      "What mudflood YouTube is safe?",
+      "Is Tartaria YouTube a giant cover-up?"
+    ],
+    "searchQueries": [
+      "Mind Unveiled mudflood Tartaria controlled opposition",
+      "mudflood YouTube Meltrix poison pill"
+    ],
+    "searchPrefixes": [
+      "history/mudflood/",
+      "influence/controlled_opposition/"
+    ],
+    "canonicalPaths": [
+      "history/mudflood/qa/page.md",
+      "influence/controlled_opposition/mudflood-gatekeepers.md",
+      "history/mudflood/investigations/meltrix-druzhinin-mudflood-controlled-opposition-poison-pills-investigation.md"
+    ],
+    "relatedClaimIds": [
+      "mfee-mud-flood-reset",
+      "controlled-opposition",
+      "co-evidence-methodology",
+      "tartaria-rus-horde"
+    ],
+    "doNotSay": [
+      "Mind Unveiled is proven intelligence-payroll controlled opposition.",
+      "All Tartaria YouTube is equally CO.",
+      "Mind Unveiled’s job in this corpus is to bury giant skeletons."
     ]
   }
 ]

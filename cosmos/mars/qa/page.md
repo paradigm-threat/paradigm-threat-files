@@ -38,8 +38,8 @@ Read this hub when the question is the Secret War, War of the Worlds as real / e
 - **Q10** — Women on Mars / voluntary gate? → [below](#q10-women-on-mars-and-gates)
 - **Q11** — Fungus from Mars; moon / Swann? → [below](#q11-fungus-and-other-mars-imports)
 - **Q12** — Is WotW worth reading? Honest films? → [below](#q12-wotw-worth-reading-films)
-- **Q13** — What are space missions really doing? → [below](#q13-space-missions-real-job)
-- **Q14** — Jno Cook / Wal Thornhill? → [below](#q14-jno-cook-and-wal-thornhill)
+- **Q13** — What are space missions really doing? → [below](#q13-space-missions-real-job) (MCP: `space-missions-dead-planet-cover`)
+- **Q14** — Jno Cook / Wal (Wallace) Thornhill? → [below](#q14-jno-cook-and-wal-thornhill) (MCP: `cook-thornhill-reading`)
 
 ---
 
@@ -177,9 +177,9 @@ Earth and Mars were never two sealed worlds that only meet in pulp — they are 
 
 ## Q14: Who is Jno Cook / Wal Thornhill?
 
-**The argument:** Reading lists name Cook and “WAL.” Who are they?
+**The argument:** Reading lists name **Jno Cook** and **Wal** / **Wallace Thornhill** (“WAL”). Who are they?
 
-**Response:** **Jno Cook** — Saturnian / Electric Universe chronology synthesizer; *Recovering the Lost World* and the event-date pins (Golden Age **4077–3147 BCE**, Mars encounter band, etc.) used across this chronology hub. **Wal (Wallace) Thornhill** — Electric Universe / Thunderbolts physicist; plasma, electric Sun, and radiometric-critique interviews cited in history Q&A. Neither is “the Deep State”; both are public researchers this site cites. Primary portals: [saturniancosmology.org](https://saturniancosmology.org) (Cook lane) · Thunderbolts / Holoscience (Thornhill).
+**Response:** **Jno Cook** — Saturnian / Electric Universe chronology synthesizer; *Recovering the Lost World* and the event-date pins (Golden Age **4077–3147 BCE**, Mars encounter band, etc.) used across this chronology hub. **Wal (Wallace) Thornhill** — Electric Universe / Thunderbolts / Holoscience physicist; plasma, electric Sun, and radiometric-critique interviews cited in history Q&A. Neither is “the Deep State”; both are public researchers this site cites. Primary portals: [saturniancosmology.org](https://saturniancosmology.org) (Cook lane) · Thunderbolts / Holoscience (Thornhill).
 
 **Citations:** [history/common-questions](/history/common-questions.md) · chronology hub · Thunderbolts Project interviews
 
