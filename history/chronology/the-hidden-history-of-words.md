@@ -174,6 +174,10 @@ The candidate event large enough to **re-point** the word is the **[1492 Apocaly
 
 *Crusade* grows from **cross** — Latin *crux*; a crusader is literally **one marked with the cross**. That etymology is a lexical giveaway on corrected time: the **crusading** wars belong **immediately after crucifixion**, when the cross was still the fresh mark of the Passion, not a phantom **eleventh-century** campaign a millennium removed. Handbooks park the First Crusade in **1096**; the word itself argues for **revenge** in the same generation as the trial vocabulary (**Jew**, **judge**, **martyr**) — [First Crusade / Trojan War](https://timeline.paradigmthreat.net/timeline/evt-the-first-crusade-trojan-war) anchor; [chronology — revenge crusade](https://paradigmthreat.net/history/chronology/page.md).
 
+#### Census / Censor
+
+Latin ***censere*** means **to assess, estimate, judge**; ***census*** is the register; ***censor*** is the officer who speaks the assessment. Handbooks already sit the cluster in **worth and rank**. Author layer: an older memory of **walking the ground and making solemn proclamations** hardened under monotheistic / Latin church practice into **official judgment of worth**. Once giants were valued as evil in that register, the Christ-era [Deep State census](https://timeline.paradigmthreat.net/timeline/evt-deep-state-the-census-naming) was a **count-to-kill**, not Bethlehem travel paperwork — [AU-002 dossier](https://paradigmthreat.net/history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md). Later rhyme (different century): Depression-era census as population control ([AU-047](https://paradigmthreat.net/governance/genocide/investigations/great-depression-planned-genocide-fed-census-consolidation-investigation.md)).
+
 #### Nightmare
 
 **Nightmare** is a **cryptic compound** in plain sight: **night** + **mare**. Handbooks split the lanes — Old English **mare** as a **night-demon** that presses on the sleeper, versus folk **night** + **mare** (horse). Philology often prefers the **goblin** and treats the equine image as later naïveté.
@@ -197,6 +201,10 @@ The [Mars hub](https://paradigmthreat.net/cosmos/mars/page.md) lists **Mar-** co
 **George** began as an important name of **Mars**. Its modern “earth-worker” or farmer gloss is the later demotion: a planetary warrior reduced to an agricultural occupation. The name then remained alive in separate regional mouths. English **George** becomes Spanish **Jorge**, pronounced roughly *Hor-heh*, which makes the George/Horus connection audible. **Horus / Horos / Heru** sits beside **Maurus / Mauros**, **Moor**, archaic Latin **Mavors**, and **Mars**.
 
 The chain is **George → Jorge (“Hor-heh”) → Horus / Horos / Heru → Maurus / Mauros / Moors → Mavors → Mars**. It records deliberate drift across successor cultures, not a tidy handbook stemma. Each culture kept, softened, supplied, or dropped sounds according to its own speech. After the imperial pronunciation was lost, translators fixed the branches as separate dictionary words while common people continued their local versions. The [Georgia naming investigation](https://paradigmthreat.net/history/chronology/investigations/georgia-mirror-naming-rus-horde-mars-investigation.md) carries the Fomenko sound-flexion citations and the St. George/Horus/Mars warrior-slot demonstration.
+
+#### Sons of Ares / Mars commanders
+
+In Homer’s *Iliad* (Catalogue of Ships, **2.511–516**), **Ascalaphus** and **Ialmenus** command the Orchomenian contingent as **mortal Greek field leaders**, yet are called **sons of Ares**. Handbook myth files them as demi-gods. On this chronology the title is **Mars martial branding** inside the same compressed war as **Troy = First Crusade** — [First Crusade & Trojan War](https://timeline.paradigmthreat.net/timeline/evt-the-first-crusade-trojan-war); dossier [Giants, Infantry, Guerrilla — AU-002](https://paradigmthreat.net/history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md).
 
 #### Martial / March / Marshal
 
@@ -254,7 +262,7 @@ Western **Tartar** polemic versus Turkic **Tatar** — developed under **#### Ba
 
 #### Horde / Hoard
 
-Imperial **horde** (host, *rat’* / рать memory in Fomenko lane) phonetically buried beside **hoard** (treasure pile) — contempt and confusion in one syllable shift. Modern fantasy **re-publishes** the slur: ***Warcraft*** names the savage coalition **the Horde**; Tolkien’s ***Lord of the Rings*** already mapped the **east** as **Orc** country. Mass publication taught generations that **Horde = alien enemy swarm**, not the remembered **imperial host**. Vocabulary fixed through **popular media**, not etymology class.
+Imperial **horde** (host, *rat’* / рать memory in Fomenko lane) phonetically buried beside **hoard** (treasure pile) — contempt and confusion in one syllable shift. Modern fantasy **re-publishes** the slur: ***Warcraft*** names the savage coalition **the Horde**; Tolkien’s ***Lord of the Rings*** already mapped the **east** as **Orc** country. Mass publication taught generations that **Horde = alien enemy swarm**, not the remembered **imperial host**. Vocabulary fixed through **popular media**, not etymology class. After the census **worth-judgment** and crusade wipe, surviving literature teaches the stature-host as **enemy** — children’s tales make **giants** monsters; Tolkien recovers war memory under that valuation (East / Orcs / Horde), not neutral folklore ([Tolkien redacted fact](https://paradigmthreat.net/influence/predictive_programming/fiction_encoding/tolkien/INVESTIGATION-tolkien-redacted-fact.md); [AU-002](https://paradigmthreat.net/history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md)).
 
 ### Place Names
 
@@ -420,11 +428,11 @@ If memory survives this stubbornly in **dictionaries** and **families**, the aut
 
 ---
 
-Keywords: #LexicalRedaction #HiddenHistory #Latin #Nicaea #RusHorde #Etymology #WordRedaction #PronunciationDrift #George #Jorge #Horus #Maurus #Mavors #Moors #Mars #Martyr #French #English #ParadigmThreatFiles
+Keywords: #LexicalRedaction #HiddenHistory #Latin #Nicaea #RusHorde #Etymology #WordRedaction #PronunciationDrift #George #Jorge #Horus #Maurus #Mavors #Moors #Mars #Martyr #Census #Censor #Ares #French #English #ParadigmThreatFiles
 
 **Substack:** [paradigmthreat2.substack.com/p/the-hidden-history-of-words](https://paradigmthreat2.substack.com/p/the-hidden-history-of-words)
 
-**Last updated:** 2026-10-24 (final Latin is the late textbook standard, not an ancient stratum; vulgar Latin is the spoken language; family name as the default under that filing). 2026-07-15 (post-imperial pronunciation-loss mechanism; George/Jorge/Horus/Maurus/Mavors/Mars drift).
+**Last updated:** 2026-12-05 (Census / censor worth-judgment; Sons of Ares mortal commanders; Tolkien / Horde evil-frame bridge). 2026-10-24 (final Latin is the late textbook standard, not an ancient stratum; vulgar Latin is the spoken language; family name as the default under that filing). 2026-07-15 (post-imperial pronunciation-loss mechanism; George/Jorge/Horus/Maurus/Mavors/Mars drift).
 
 ---
 
