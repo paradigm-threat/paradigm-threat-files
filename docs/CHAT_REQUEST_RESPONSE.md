@@ -27,14 +27,12 @@
 
 | Item | Value |
 |------|--------|
-| UI | Bottom overlay **Chat** button (Top → Chat → AI → Play → Settings) → Clevertree fullscreen dock or extension side panel; `/chat` is a placeholder only |
-| IRC | **One** channel `#pt` for the whole repo |
+| UI | Bottom overlay **Chat** button → Clevertree fullscreen dock or extension side panel; `/chat` is a placeholder only |
+| Live SoT | **Ergo IRC** channel **`#pt`** — CHATHISTORY on `pub1:6697` (TLS + CertFP) |
 | Topics | Human index [`chat/topics.json`](../chat/topics.json) — `0` = general; trailing `[[t:N]]` on messages |
-| Cleverchat | https://api.clevertree.chat — SI panel SoT; bridge nick `clevertree-si` |
-| History API | `GET https://paradigmthreat.net/chat/api/history?channel=pt&limit=50` (`before=<ts>` for older pages; `topic_id=N` for page filter) |
-| Durable store | JSONL on pub1 + Cleverchat comments git SoT |
+| Cleverchat room host | https://api.clevertree.chat — SI panel / debate SoT; bridge nick `clevertree-si` |
+| History **read model** | `GET https://paradigmthreat.net/chat/api/history?channel=pt&limit=50` — chat-edge SQLite cache over Ergo (search/hydrate convenience, **not** a second write path) |
 | Tip SI Browse | [`hooks/client/si/panel.md`](../hooks/client/si/panel.md) — thin index; assessments on Bunny |
-| IRC | `pub1.relaygateway.net:6697` (TLS) — same Ergo mesh |
 | Log merge ops | [`PT_CHAT_LOG_MERGE.md`](PT_CHAT_LOG_MERGE.md) |
 | Batch playbook | MyProblem [`cursor-batch-playbook.md`](../../myproblem/docs/cursor-batch-playbook.md) § Paradigm Threat |
 
@@ -47,6 +45,10 @@ See `chat/topics.json`. Slugs like `nukes` map to numeric ids; wire tag is `[[t:
 ---
 
 ## 3. Finding leads
+
+**Preferred:** open the Clevertree dock / a normal IRC client on `pub1.relaygateway.net:6697` and `JOIN #pt` (CHATHISTORY / scrollback).
+
+**Convenience search API** (edge cache of the same channel):
 
 ```bash
 curl -fsS 'https://paradigmthreat.net/chat/api/history?channel=pt&limit=50'
