@@ -24,15 +24,15 @@ const CT_SCRIPTS = [
   CT_BASE + '/fronts/room/stream-playback.js',
   CT_BASE + '/fronts/room/media-controller.js',
   CT_BASE + '/fronts/room/ct-builtins.js',
-  CT_BASE + '/fronts/room/clevertree-room.js',
-  CT_BASE + '/fronts/room/chat-launcher.js',
+  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif1',
+  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif1',
   CT_BASE + '/fronts/room/clevertree-ces.js',
   CT_BASE + '/fronts/site-chrome/pt-bottom-overlay.js',
 ]
 
 const CT_STYLES = [
   CT_BASE + '/fronts/room/tokens.css',
-  CT_BASE + '/fronts/room/clevertree-room.css',
+  CT_BASE + '/fronts/room/clevertree-room.css?v=chatif1',
   CT_BASE + '/fronts/site-chrome/pt-bottom-overlay.css',
 ]
 
