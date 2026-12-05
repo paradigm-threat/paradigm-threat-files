@@ -74,6 +74,8 @@ My read: Stonehenge’s **original** layout was a **plan-view spiral** of **rais
 
 The **[Dark Ages](https://timeline.paradigmthreat.net/timeline/evt-3147-bce-the-dark-ages)** (**3147 BCE** forward) are the long **degraded-amplitude** epoch: Mars and Venus episodes, mud-flood pulses, and — by the **cataclysm's end** — **lightning** so routine that open ground kills. Portal travel **does not vanish**; it **changes class**. **Shelter** becomes **compulsory**.
 
+**Author bridge — stranded stature lines:** When Golden Age ports still ran on high amplitude, oversized lineages could **traverse planetary planes** — scheduled bio-EM transit between worlds, not airplanes. When Dark Age amplitude closed or degraded those windows, travelers who were on Earth **stayed on Earth**. Centuries later those stranded hosts met Latin **census** worth-judgment, the First Crusade / Trojan War, and cannon — then fairy-tale cover ([Deep State census](https://timeline.paradigmthreat.net/timeline/evt-deep-state-the-census-naming); [Giants of the Rus-Horde](https://timeline.paradigmthreat.net/timeline/evt-the-giants-of-the-rus-horde); [AU-002 dossier](https://paradigmthreat.net/history/chronology/investigations/giants-infantry-guerrilla-etymology-investigation.md)).
+
 Between **2624 and 2427 BCE**, the **[pyramid wave](https://paradigmthreat.net/history/chronology/history-qa/page.md)** lands on **ley nodes** — **Artificial Bifröst**, **quantum tunnels** engineered when the collinear battery is gone. Pyramids are **not** tombs in this reading; they are **Faraday-like shells** at the **safest** EM focal points — **stores, personnel, continuity** inside volume that **channels** rather than **invites** raw discharge ([pyramid energy investigation](https://paradigmthreat.net/history/chronology/investigations/pyramid-energy-kerrell-goggin-1977-investigation.md)). Regions that **built** them **lived**; regions that **did not** **did not**.
 
 ![Pyramids as functioning star gates during the Dark Ages — timeline chapter](https://timeline.paradigmthreat.net/media/03.the-dark-ages/history_pyramid_gates1.jpg)
@@ -197,7 +199,7 @@ Keywords: #Stonehenge #QuantumPortal #GoldenAge #DarkAges #Birkeland #LeyLines #
 
 **Substack:** [paradigmthreat2.substack.com/p/stonehenge-quantum-portal-of-the](https://paradigmthreat2.substack.com/p/stonehenge-quantum-portal-of-the) — **Title** and hook **Subtitle** live in Substack editor fields only; body paste starts at hero / `TL;DR`.
 
-**Last updated:** 2026-08-24
+**Last updated:** 2026-12-05
 
 ---
 
