@@ -517,7 +517,7 @@
    * Chat button toggles ClevertreeChatLauncher dock=fullscreen on #pt.
    */
   ;(function bootPtBottomOverlayChat() {
-    var CT = 'https://clevertree.chat';
+    var CT = 'https://api.clevertree.chat';
     var API = 'https://api.clevertree.chat';
     var HOST_ID = 'pt-bottom-overlay-park-host';
     var loadPromise = null;
@@ -527,14 +527,14 @@
       CT + '/fronts/room/stream-playback.js',
       CT + '/fronts/room/media-controller.js',
       CT + '/fronts/room/ct-builtins.js',
-      CT + '/fronts/room/clevertree-room.js?v=chatif1',
-      CT + '/fronts/room/chat-launcher.js?v=chatif1',
+      CT + '/fronts/room/clevertree-room.js?v=chatif2',
+      CT + '/fronts/room/chat-launcher.js?v=chatif2',
       CT + '/fronts/room/clevertree-ces.js',
       CT + '/fronts/site-chrome/pt-bottom-overlay.js',
     ];
     var STYLES = [
       CT + '/fronts/room/tokens.css',
-      CT + '/fronts/room/clevertree-room.css?v=chatif1',
+      CT + '/fronts/room/clevertree-room.css?v=chatif2',
       CT + '/fronts/site-chrome/pt-bottom-overlay.css',
     ];
 
