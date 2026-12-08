@@ -9,7 +9,7 @@ import { AudioPlayer, synthesize } from '@relay/tts'
 import { splitSentences as hostSplitSentences, takeSentenceChunk } from '@relay/util'
 
 const DEFAULT_VOICE = 'en_US-lessac-medium'
-const CT_BASE = 'https://clevertree.chat'
+const CT_BASE = 'https://api.clevertree.chat'
 
 const PIPER_VOICES = [
   { id: 'en_US-lessac-medium', label: 'Lessac (US)' },
@@ -24,15 +24,15 @@ const CT_SCRIPTS = [
   CT_BASE + '/fronts/room/stream-playback.js',
   CT_BASE + '/fronts/room/media-controller.js',
   CT_BASE + '/fronts/room/ct-builtins.js',
-  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif1',
-  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif1',
+  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif2',
+  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif2',
   CT_BASE + '/fronts/room/clevertree-ces.js',
   CT_BASE + '/fronts/site-chrome/pt-bottom-overlay.js',
 ]
 
 const CT_STYLES = [
   CT_BASE + '/fronts/room/tokens.css',
-  CT_BASE + '/fronts/room/clevertree-room.css?v=chatif1',
+  CT_BASE + '/fronts/room/clevertree-room.css?v=chatif2',
   CT_BASE + '/fronts/site-chrome/pt-bottom-overlay.css',
 ]
 

@@ -5,14 +5,14 @@
 import React from 'react'
 import { propStr } from 'hooks/client/propOr.jsx'
 
-const CT_BASE = 'https://clevertree.chat'
+const CT_BASE = 'https://api.clevertree.chat'
 const TOPICS_URL = CT_BASE + '/fronts/site-chrome/pt-topics.json'
 
 const CT_SCRIPTS = [
   CT_BASE + '/fronts/room/context-tags.js',
   CT_BASE + '/fronts/room/channel-route.js',
-  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif1',
-  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif1',
+  CT_BASE + '/fronts/room/clevertree-room.js?v=chatif2',
+  CT_BASE + '/fronts/room/chat-launcher.js?v=chatif2',
   CT_BASE + '/fronts/room/clevertree-ces.js',
 ]
 
