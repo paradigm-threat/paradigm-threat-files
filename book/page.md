@@ -16,14 +16,18 @@ Tap the button above for fullscreen slideshow plus **audio (TTS)**.
 
 ## Download exports
 
-Built from the [paradigm-threat-timeline](https://github.com/clevertree/paradigm-threat-timeline) repo (paths may update with each release):
+Built from the [paradigm-threat-timeline](https://github.com/paradigm-threat/paradigm-threat-timeline) repo (Relay is canonical; GitHub Pages mirrors `export/`):
 
-- [Book (PDF)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-book.pdf)
-- [Appendix (PDF)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-appendix.pdf)
-- [Book (DOCX)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-book.docx)
-- [Appendix (DOCX)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-appendix.docx)
-- [Book (Russian DOCX)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-book-ru.docx)
-- [Appendix (Russian DOCX)](https://clevertree.github.io/paradigm-threat-timeline/export/timeline-appendix-ru.docx)
+- [Book (PDF)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-book.pdf)
+- [Appendix (PDF)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-appendix.pdf)
+- [Book (DOCX)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-book.docx)
+- [Appendix (DOCX)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-appendix.docx)
+- [Book (Russian PDF)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-book-ru.pdf)
+- [Appendix (Russian PDF)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-appendix-ru.pdf)
+- [Book (Russian DOCX)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-book-ru.docx)
+- [Appendix (Russian DOCX)](https://paradigm-threat-timeline.pub1.relaygateway.net/export/timeline-appendix-ru.docx)
+
+Mirror (GitHub Pages): [book PDF](https://paradigm-threat.github.io/paradigm-threat-timeline/export/timeline-book.pdf) · [appendix PDF](https://paradigm-threat.github.io/paradigm-threat-timeline/export/timeline-appendix.pdf)
 
 ## Editable sources (Google Docs)
 
