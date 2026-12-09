@@ -674,6 +674,8 @@ Companion to essay [§VI](/science/computing/the-internet-that-should-have-been.
 | [Responsibility investigation](/history/chronology/investigations/responsibility-to-the-next-generation-investigation.md) | Education dossier (moved) |
 | [WebMCP integration (site)](/paradigm-threat-site/docs/WEBMCP_INTEGRATION.md) | Pragmatic adoption case study |
 | [Relay network shift](/blog/2026-04-05-relay-network-shift-github-crates-lockout-and-updates.md) | Mesh escape hatch |
+| [Why Open-Internet IP Multicast Never Happened](/science/computing/why-open-internet-ip-multicast-never-happened.md) | Copy-once between ISPs, the unbilled fan-out, and the federal lock-down (**AU-092**) |
+| [Open-internet IP multicast investigation](/science/computing/investigations/open-internet-ip-multicast-investigation.md) | RFC dates, camp sort, Israel wholesale notes |
 | [May 2026 site roundup](/blog/2026-05-26-may-late-roundup-ghost-war-napoleon-prisca-relay-migration-substack.md) | Vercel→Relay migration |
 | [Predictive programming hub](/influence/predictive_programming/page.md) | Terminator / AI PP |
 | [Censorship hub](/influence/censorship/) | Information gatekeeping |
