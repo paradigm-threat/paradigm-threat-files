@@ -56,6 +56,8 @@ This is political only. Technology did not follow the path of least resistance, 
 
 I have been building on the public-utility side of that choice. Relay is that network. Clevertree products operate on it. [Clevertree Chat](https://clevertree.chat) is the shared public room. [MyProblem](https://myproblem.app) is the public problem door. [Flashback Repository](https://flashbackrepository.org) is the film lobby on that same room. [QuizGate](https://quizgate.app) is the free education lock. The public room stays free. A nonprofit is meant to hold that public side so it cannot be metered into a channel. The private lane is optional and paid. The missing pieces are one shared network, a public room, and products on that spine. The [29 November 2026 product update](https://paradigmthreat.net/blog/2026-11-29-product-update-clevertree-public-utility-quizgate.md) is the current map of that work. The public-utility passage in [The Internet That Should Have Been](https://paradigmthreat2.substack.com/p/the-internet-that-should-have-been) is the older statement of the vision. Relay runs on ordinary connections. Copy-once stays off inside another company's routers.
 
+I could really use the help of another human. If anyone wants to help, all I need is testing and feedback, from site copy to how a tool works to how the icon looks. That would be very helpful, because right now it is mostly my opinion and the robot's opinion. Humans will always be necessary, and that is why I bother to ask. What humans can do cannot yet be replaced by an LLM. When that day finally comes, it will only be because so many humans bothered to make it happen.
+
 ## What it takes, and what Relay is aiming for
 
 It is very likely that it will now happen, because it was held back on the federal level, and with recent deregulation under Trump, smaller ISPs will be popping up and thinking of competing in new innovative ways, including this multicast that was always an option. The final push will come in the consumer hardware and software market, which has yet to adopt any such plans, and largely stays away from them because they're afraid of being flagged for piracy.
@@ -94,7 +96,7 @@ The federal dates in the essay were checked against the FCC, the Federal Registe
 
 Keywords: #OpenInternetMulticast #SourceSpecificMulticast #PublicUtility #ChanneledInternet #Relay #Clevertree #CALEA #TitleII
 
-**Last updated:** 2026-12-09T09:48:54-05:00
+**Last updated:** 2026-12-09T10:11:38-05:00
 
 ---
 
