@@ -94,6 +94,7 @@ These familiar terms of conquest are named after the planet of conquest: Mars.
 
 * [Get Ready for Trumpcare](/science/health/get-ready-for-trumpcare.md) — Where the money goes; Obamacare naming sin; El-Sayed window.
 * [Crichton's Prophecy](/science/computing/crichtons-prophecy.md) — *Disclosure* and leadership vs process containment (**AU-057**).
+* [Why Open-Internet IP Multicast Never Happened](/science/computing/why-open-internet-ip-multicast-never-happened.md) — Full trust, essentially, leadership in the ISP industry was locked down, and that lock-down abandoned the plan for a very different internet.
 * [PURSUE Release 01 - *What Am I Asking U FO?*](/influence/controlled_opposition/pursue-release-01-what-am-i-asking-u-fo.md) — May 2026 UAP drop audit.
 * [None of Them Survived](/history/chronology/none-of-them-survived.md) — Peaceful bands erased; gold by redaction (**AU-044**).
 * [The Incorrectly Scaled Universe](/cosmos/cosmology/the-incorrectly-scaled-universe.md) — Curved-light aether and scale-inference risk.

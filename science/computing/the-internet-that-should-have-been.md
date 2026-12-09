@@ -140,6 +140,7 @@ This file is the narrative spine. Citations, tier labels, and dissenting voices 
 
 - [Exact-Change Wallet — §I inventor containment](https://paradigmthreat2.substack.com/p/exact-change-wallet-invention-and#i_inventor_containment__how_the_third_act_gets_scripted) — McAfee, Swartz, Kildall, Murdock, Tucker/DeLorean casebook; mental suppression of garage builders
 - [Investigation dossier — citations & tiers](/science/computing/investigations/internet-that-should-have-been-investigation.md)
+- [Why Open-Internet IP Multicast Never Happened](https://paradigmthreat.net/science/computing/why-open-internet-ip-multicast-never-happened.md) — one stream into the ISP, a fan-out nobody billed, and the lock-down that abandoned a different internet
 - [Google Don't Be Evil enclosure investigation](/science/computing/investigations/google-dont-be-evil-enclosure-investigation.md) — pocket-computer gatekeeping; [keepandroidopen.org](https://keepandroidopen.org/) campaign
 - [Quantum Leap (of faith)](/science/computing/quantum-leap-of-faith.md) — vector, analog, Wintel essay  
 - [AI control investigation](/science/ai/ai-control-investigation.md) — hijack and broken software
