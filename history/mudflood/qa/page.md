@@ -1,8 +1,8 @@
 # Mudflood / MFEE — Q&A
 
-> Short answers for Mud Flood Energetic Event (MFEE), Tartaria wipe, YouTube gatekeepers, and “next cataclysm” asks. Overview: [Mudflood hub](/history/mudflood/page.md). Chronology joins: [Common Questions Q11–Q12](/history/common-questions.md). Mars travel / missions: [Mars Q&A Q7 / Q13](/cosmos/mars/qa/page.md).
+> Short answers for Mud Flood Energetic Event (MFEE), Tartaria wipe, YouTube gatekeepers, “what device,” and “next cataclysm” asks. Overview: [Mudflood hub](/history/mudflood/page.md). Chronology joins: [Common Questions Q11–Q12 / Q15](/history/common-questions.md). Mars travel / missions: [Mars Q&A Q7 / Q13](/cosmos/mars/qa/page.md).
 
-**Status:** Living — opened 2026-12-05 from AC Substack FAQ mining.  
+**Status:** Living — opened 2026-12-05 from AC Substack FAQ mining; device Q added 2026-12-14.  
 **Workflow:** [Common Questions](/history/common-questions.md) · [Mudflood gatekeepers](/influence/controlled_opposition/mudflood-gatekeepers.md)
 
 ---
@@ -12,6 +12,7 @@
 - **Q1** — Mudflood YouTube / **Mind Unveiled** / Tartaria as giant cover-up? → [below](#q1-mudflood-youtube-and-mind-unveiled) (MCP claim: `mind-unveiled-mudflood-not-co`)
 - **Q2** — Next cataclysm ~2040 — planet event or psyop? → [below](#q2-next-cataclysm-around-2040)
 - **Q3** — What are space missions really doing? → [Mars Q13](/cosmos/mars/qa/page.md#q13-space-missions-real-job) (pointer)
+- **Q4** — What device caused the MFEE? Space laser? → [below](#q4-what-device-caused-the-mfee) (MCP: `mfee-quantum-weapon-device`)
 
 ---
 
@@ -57,10 +58,30 @@ See [Mars Q&A Q13](/cosmos/mars/qa/page.md#q13-space-missions-real-job): Dead Pl
 
 ---
 
+## Q4: What device caused the MFEE?
+
+**The argument:** Was the Mud Flood a space laser / DEW beam from Mars? What machine actually did it?
+
+**Response:**
+
+**We do not know** a sealed inventory name for the gun. Soft history’s Hollywood space laser / DEW beam is the wrong picture. What we have is **predictive programming** (Simpsons slave-built planet-killer; Marvel *Thor* Bifrost as portal **and** planet-killer) plus **deductive** reading of the scar: mountains pulled, canyons carved, Tartaria buried, Mars biosphere ruined in the same window.
+
+That package **leans hard** toward a **single max-magnitude portal ferry** — one full-power artificial-portal / Bifrost-class discharge, not a movie laser — of a **CERN-style** underground accelerator class: mostly **invisible** in transit; Earth shows **surface coupling**. One such shot is enough, on this read, for **regional** melt/burial **and** **planet-wide** instability (Ring of Fire, canyon belts, empire wipe).
+
+**Working two-stroke model (thesis, not sealed proof):** surge Mars → Earth (~1774 Pugachev); hollow Earth charges like a planet-sized CERN; **reverse quantum portal** returns largely the same effect to Mars. Slave-build under masters is the PP clue; tip **who ordered** stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md)). Public CERN is a later **transit** cousin of the same *class* — not a named 1774 part number. Golden Age Artificial Bifröst stays travel infrastructure unless used as a kill tool.
+
+**Citations:**
+- [Mudflood hub — quantum weapon](/history/mudflood/page.md)
+- [Common Questions Q11 / Q15](/history/common-questions.md)
+- [1774 Mars catastrophe](/timeline/evt-1774-ce-the-mars-catastrophe)
+- [CERN portal essay](/science/cern_portal/out-of-this-door-might-come-something.md)
+
+---
+
 ## Folder contents
 
 <AutoIndex sort="name-asc" />
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-14
 
-Keywords: #Mudflood #MFEE #FAQ #Tartaria #ControlledOpposition
+Keywords: #Mudflood #MFEE #FAQ #Tartaria #ControlledOpposition #QuantumWeapon

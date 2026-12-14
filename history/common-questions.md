@@ -383,6 +383,21 @@ The right door is knowing the corrected order while operating under shared-ficti
 
 ---
 
+## Q15: What device exactly caused the MFEE? Was it a space laser?
+
+**The argument:** Soft talk says Mars fired a death ray or DEW. What does this project say the machine was?
+
+**Response:**
+
+Same lock as [Mudflood Q4](/history/mudflood/qa/page.md#q4-what-device-caused-the-mfee): **we do not know** a sealed device name. Hollywood space laser / DEW optics are rejected. **PP + deduction** lean heavily toward a **single max-magnitude portal ferry** (CERN-style underground accelerator / artificial Bifrost-class discharge) — one full-power shot able to drive **regional** and **planet-wide** instability (mountains, canyons, Tartaria burial) with a reverse dump that ruins Mars. Tip agency open; public CERN ≠ named 1774 gun. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars).
+
+**Citations:**
+- [Mudflood Q4 — device](/history/mudflood/qa/page.md#q4-what-device-caused-the-mfee)
+- [Mudflood hub](/history/mudflood/page.md)
+- [timeline: 1774 Mars catastrophe](/timeline/evt-1774-ce-the-mars-catastrophe)
+
+---
+
 **Last updated:** 2026-12-14
 
 Keywords: #Common #Questions #Alternate
