@@ -281,9 +281,9 @@ Treat March 23 as a **Saturnian / Ackerman / Cook-lane encounter end-date** for 
 
 **Response:**
 
-The **nine consecutive close encounters** (~806–687 BCE band) are framed as **interplanetary electrical / natural catastrophe** — Jupiter/Zeus thunderbolts tearing Mars’s (Prometheus’s) inner shell, watched from Earth as flesh torn and sewn. Lightning scars on Mars are the physical rhyme. That is **not** modern DEW and not the 1774 MFEE cannon story.
+The **nine consecutive close encounters** (~806–687 BCE band) are framed as **interplanetary electrical / natural catastrophe** — Jupiter/Zeus thunderbolts tearing Mars’s (Prometheus’s) inner shell, watched from Earth as flesh torn and sewn. Lightning scars on Mars are the physical rhyme. That is **not** a modern directed-energy strike and not the 1774 MFEE quantum-weapon story.
 
-Later eras **do** use man-made discharge: Mars-side DEW into Pugachev / Tartaria (~1774) with secondary return that devastated Mars; then the late-19th-century Secret War. FAQ answer: **nine Prometheus encounters = natural planetary electricity**; **MFEE / Secret War = man-made** in a later neighborhood war. Keep the eras separate.
+Later eras **do** use man-made discharge: a secretive underground **CERN-style quantum weapon** into Pugachev / Tartaria (~1774), with hollow-Earth charge and **reverse quantum portal** dump that devastated the Mars biosphere; then the late-19th-century Secret War. FAQ answer: **nine Prometheus encounters = natural planetary electricity**; **MFEE / Secret War = man-made** in a later neighborhood war. Keep the eras separate. Soft “space laser” / DEW labels for MFEE miss the apparatus.
 
 **Citations:**
 - *Prometheus punished / nine scars* — paradigm-threat-files/history/chronology/page.md
@@ -315,9 +315,9 @@ People were not ethereal travelers swapping hemispheres by thought. They stood o
 
 **Response:**
 
-Our position does not use the phrase “salvage Mars failed → wipe Tartaria” as a sealed slogan. The linked event is sharper: during the **Pugachev war (~1774)**, Mars-side **DEW / energetic discharge** was fired at Horde-loyal / Tartarian targets on Earth. Cities melted or buried; Siberia was left a wasteland; the **Mud Flood Energetic Event (MFEE)** is the Earth-side reset. Because Mars was in **opposition**, return current / secondary discharge **devastated Mars** as well — melted ruins on Mars rhyme with that rebound, not with a separate “natural” Mars-only storm.
+Our position does not use the phrase “salvage Mars failed → wipe Tartaria” as a sealed slogan. The linked event is sharper: during the **Pugachev war (~1774)**, a Mars-hosted underground **CERN-style quantum weapon** (slave-built under masters; tip agency open) pushed a quantum surge at Horde-loyal / Tartarian targets on Earth. Cities melted or buried; Siberia was left a wasteland; the **Mud Flood Energetic Event (MFEE)** is the Earth-side reset. The surge built in the **hollow Earth** like a planet-sized CERN, opened a **reverse quantum portal**, and dumped largely the **same effect** back to Mars during **opposition** — melted ruins rhyme with that reverse stroke, not with a separate “natural” Mars-only storm. Broader Martian life did not build the gun and did not foresee the biosphere kill.
 
-So Tartaria’s destruction and Mars’s further biosphere collapse are **one linked energetic war**, not two unrelated catastrophes. Later “Dead Planet” optics and canal kill are still later chapters (Secret War / Mariner). Read MFEE first, then Secret War — do not reverse them.
+So Tartaria’s destruction and Mars’s further biosphere collapse are **one linked energetic war**, not two unrelated catastrophes. Later “Dead Planet” optics and canal kill are still later chapters (Secret War / Mariner). Public CERN is a later transit cousin of the same *class* of machine — not the 1774 gun. Read MFEE first, then Secret War — do not reverse them.
 
 **Citations:**
 - *MFEE / Pugachev / secondary discharge* — history/mudflood/page.md · cosmos/mars/page.md
@@ -334,7 +334,7 @@ So Tartaria’s destruction and Mars’s further biosphere collapse are **one li
 
 Pre-MFEE map work in this project shows **Siberia as flourishing Tartary** and **India/China without the modern Himalayan / Tibetan plateau stack**. After the energetic event, Siberia reads as wasteland; Cook / saturniancosmology notes treat the Himalayas as a ~1600-mile **compression-shock arc**, not slow uniformitarian uplift over deep time. Trans-Pacific landmass carve/sink and America/Siberia targeting appear in the same mudflood notes lane.
 
-Our position: this is **catastrophe + war discharge**, not millions of years of gentle tectonics. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars) (Mars DEW → Earth targets → rebound). Soft geology’s “orogeny over deep time” is the lid that hides recent energetic scarring.
+Our position: this is **catastrophe + war discharge**, not millions of years of gentle tectonics. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars) (quantum weapon → Earth targets → reverse-portal dump). Soft geology’s “orogeny over deep time” is the lid that hides recent energetic scarring.
 
 **Citations:**
 - *Mudflood notes — India and China (Tibetan Peninsula)* — history/mudflood/notes/page.md
@@ -383,7 +383,7 @@ The right door is knowing the corrected order while operating under shared-ficti
 
 ---
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-14
 
 Keywords: #Common #Questions #Alternate
 

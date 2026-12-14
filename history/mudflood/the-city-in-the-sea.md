@@ -62,7 +62,7 @@ In 1965 the film [*City Under the Sea*](https://en.wikipedia.org/wiki/War-Gods_o
 
 The credits disagree about the sources. [One names Poe’s poem and Lovecraft’s *The Shadow over Innsmouth*](https://en.wikipedia.org/wiki/War-Gods_of_the_Deep). [Another names the 1831 poem and “A Descent into the Maelstrom.”](https://catalog.afi.com/Catalog/moviedetails/22802) The poem is spoken at the start and again at the end. On screen, a city that stood above ground sank and became that volcano. The holy rays were the weapon that started the wider event. The energy that took this city came out of the ground.
 
-Mars fired more than once. The weapons heated the surface, and the energy built up inside the hollow Earth. Inside the continents that heat converted into volcanic energy and broke out there. All of the mud-flood energy had to be released, and volcanoes were the natural pressure valve. That release is the [secondary discharge](https://paradigmthreat.net/history/mudflood/page.md), and it left the volcanic belt called the Ring of Fire. Mars was in opposition, so the same energy went back and struck Mars, and the catastrophe there was worse.
+A Mars-hosted underground CERN-style quantum weapon pushed more than one surge. Soft history called it a laser. The quantum load coupled at Earth’s surface and built up inside the hollow Earth like a planet-sized CERN. Inside the continents that charge converted into volcanic energy and broke out there. All of the mud-flood energy had to be released, and volcanoes were the natural pressure valve. That release is the [reverse-portal secondary dump](https://paradigmthreat.net/history/mudflood/page.md) — largely the same effect in the opposite direction — and it left the volcanic belt called the Ring of Fire. Mars was in opposition, so the reverse quantum portal dumped the surge back to Mars, and the biosphere catastrophe there was worse.
 
 ![The Ring of Fire as the scar of a secondary discharge out of the Earth](https://paradigmthreat.net/history/mudflood/secondary_negative_discharge.jpg)
 
@@ -131,7 +131,7 @@ A poem can also be the only public copy. On 24 October 2026 the family-name read
 - [Family names and the word poet](https://paradigmthreat.net/history/chronology/investigations/eponym-words-forgotten-people-investigation.md) — the surname, the office of influence, and the list of names that became words.
 - [Poe, Byron, Innsmouth, and the mud flood](https://paradigmthreat.net/history/mudflood/investigations/poe-city-in-the-sea-mudflood-investigation.md) — the printings, the film credits, the letter, and the two gill accounts.
 - [Gill humans](https://paradigmthreat.net/history/mudflood/investigations/gill-humans-investigation.md) — the water-breathing figure across the stories.
-- [Mud flood](https://paradigmthreat.net/history/mudflood/page.md) — the Mars weapons, the hollow Earth, the secondary discharge, and the return stroke to Mars.
+- [Mud flood](https://paradigmthreat.net/history/mudflood/page.md) — the CERN-style quantum weapon, the hollow Earth, the reverse quantum portal, and the return stroke to Mars.
 - [The Great Depression Was Planned](https://paradigmthreat2.substack.com/p/the-great-depression-was-planned) — the condition of 1936 and 1937.
 - [The Martian body in *The War of the Worlds*](https://paradigmthreat.net/cosmos/mars/investigations/wotw-martian-analysis.md) — the host, and the suit of clothes.
 
@@ -149,7 +149,7 @@ Keywords: #CityInTheSea #Poe #Byron #Darkness #MudFlood #Volcano #Innsmouth #Lov
 
 **Substack:** [The city in the sea](https://paradigmthreat2.substack.com/p/the-city-in-the-sea)
 
-**Last updated:** 2026-10-26
+**Last updated:** 2026-12-14
 
 ---
 

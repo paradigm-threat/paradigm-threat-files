@@ -5,7 +5,7 @@
 **Status:** Open (**AU-085**) — **working lock** as unifying frame (§0.1); not closed proof.  
 **Reader essay:** [*The Secret War*](/cosmos/mars/the-secret-war.md)  
 **Q&A hub (foundational Q1):** [What was the Secret War?](/cosmos/mars/qa/page.md#q1-what-was-the-secret-war) — lead with Q1 for related WotW-as-truth questions.  
-**Last updated:** 2026-11-03 (rulership Earth-or-Mars open; two-camp Deep State; MFEE tip unknown).
+**Last updated:** 2026-12-14 (MFEE apparatus → CERN-style quantum weapon / reverse portal; tip agency still open).
 
 ### 0.0 Major locks (Author — highlight)
 
@@ -64,7 +64,7 @@ One political graph, not two isolated planets:
 
 Keep dating discipline (MFEE ≠ late-19th-c. strike). Keep falsifiers (§7). Breakthrough = **unification**, not exemption from evidence.
 
-**Classification:** Distinguish **Documented** (published text, dated public events) from **Author** (counterstrike-as-real / lost-tech package). Do **not** collapse this into the ~1774 MFEE DEW-backfire alone — that is a prior catastrophe; this dossier asks whether Earth later **hit back at Mars** after an **Earth-surface incursion**.
+**Classification:** Distinguish **Documented** (published text, dated public events) from **Author** (counterstrike-as-real / lost-tech package). Do **not** collapse this into the ~1774 MFEE quantum-weapon / reverse-portal dump alone — that is a prior catastrophe; this dossier asks whether Earth later **hit back at Mars** after an **Earth-surface incursion**.
 
 ---
 
@@ -74,7 +74,7 @@ Keep dating discipline (MFEE ≠ late-19th-c. strike). Keep falsifiers (§7). Br
 |-----|------|
 | [`wotw.md`](wotw.md) / [`wotw-martian-analysis.md`](wotw-martian-analysis.md) | Incursion physiology; host/occupant (**AU-084**) |
 | [`wotw-timeline.md`](wotw-timeline.md) | Story chronology of the Wells invasion |
-| [`wotw-mfee-mars-catastrophe.md`](wotw-mfee-mars-catastrophe.md) | MFEE / DEW backfire (~1774) — **prior** layer |
+| [`wotw-mfee-mars-catastrophe.md`](wotw-mfee-mars-catastrophe.md) | MFEE / quantum-weapon reverse-portal dump (~1774) — **prior** layer |
 | [`mars-fiction-survey.md`](mars-fiction-survey.md) | Serviss among Mars literature |
 | [`barsoom-pre-mfee-mythic-memory-investigation.md`](barsoom-pre-mfee-mythic-memory-investigation.md) | Pre-catastrophe Mars memory |
 | Local text | `~/dev/wget/wells/edisons-conquest-of-mars-serviss.txt` (Gutenberg #19141) + AA mobi |
@@ -103,7 +103,7 @@ Keep dating discipline (MFEE ≠ late-19th-c. strike). Keep falsifiers (§7). Br
 
 ### 1.2 What this is *not*
 
-- Not a substitute for the **MFEE** (~1774 Pugachev-window DEW backfire). MFEE devastated Mars first; survivors later hit Earth; **counterstrike** is a candidate **third** beat.
+- Not a substitute for the **MFEE** (~1774 Pugachev-window CERN-style quantum weapon → reverse-portal dump). MFEE devastated Mars first; survivors later hit Earth; **counterstrike** is a candidate **third** beat.
 - Not a claim that Serviss’s plot beats (flooding Thaumasia, Aina wedding, Edison personally) are literal telemetry.
 - Not closed. Prefer **falsifiers** (§7) over confirmation bias.
 
@@ -351,22 +351,22 @@ Examples (motif family, not a claim each title knows AU-085): *Starship Troopers
 
 **Author:** the “entire planet run like a base” trope is less random pulp laziness than **leak of post–secret-war governance** — Earth still looks like a base because the people who won (or inherited) the Mars-reach war **never demobilized the command**.
 
-### 1.10 MFEE secondary discharge — overlooked if **ordered from Earth** (Author)
+### 1.10 MFEE reverse-portal dump — overlooked if **ordered from Earth** (Author)
 
-**Standard AU framing (prior docs):** Martian DEW platforms fire at Earth (~1774 Pugachev window) → **secondary discharge** backfires to Mars → biosphere kill. Easy to read as Mars’s own war going wrong.
+**Standard AU framing:** a secretive underground **CERN-style quantum weapon** (slave-built under masters; not species-wide) pushes a quantum surge at Earth (~1774 Pugachev window) → hollow Earth charges like a planet-sized CERN → **reverse quantum portal** dumps largely the same effect back to Mars → biosphere kill. Soft history said DEW/laser. Easy to read as Mars’s own war going wrong.
 
-**New perspective (Author — open):** If the shot was **ordered from Earth** (Earth-side command / breakaway faction with Mars-reach already in the loop), then the “2nd discharge” on Mars is easily **misfiled as natural consequence / tragic accident / Mars attacking itself**, when it is the **predictable return path of an Earth-initiated energy war**. Analysts looking for “Mars fired first” miss the **political** trigger: Earth ordered the engagement; Mars surface paid the blowback bill.
+**New perspective (Author — open):** If the shot was **ordered from Earth** (Earth-side command / breakaway faction with Mars-reach already in the loop), then the reverse dump on Mars is easily **misfiled as natural consequence / tragic accident / Mars attacking itself**, when it is the **predictable return path of an Earth-initiated energy war**. Analysts looking for “Mars fired first” miss the **political** trigger: Earth ordered the engagement; Mars surface paid the blowback bill.
 
-**Child / incomplete-operator lock (Author — open):** the encode that fits the unknown tip is *Ender’s Game* grammar — a **child** (or incomplete operator) left owning a weapon-class trigger without understanding the full board. Until sealed history is known, **we do not know who was behind MFEE or what family/political influences led to that moment**. Do not force a single Mars-HQ or Earth-HQ culprit. Agency stays open: Earth-ordered, Mars-fired, child-held, intrigue mix.
+**Child / incomplete-operator lock (Author — open):** the encode that fits the unknown tip is *Ender’s Game* grammar — a **child** (or incomplete operator) left owning a weapon-class trigger without understanding the full board. Until sealed history is known, **we do not know who was behind MFEE or what family/political influences led to that moment**. Do not force a single Mars-HQ or Earth-HQ culprit. Agency stays open: Earth-ordered, Mars-fired, child-held, intrigue mix. Broader Martian life did not build the gun and did not foresee the biosphere kill.
 
 | Misread | AU-085 preferred read |
 |---------|----------------------|
-| Mars attacked Earth; karma fried Mars | **Earth-ordered option** open; secondary discharge = consequence of that order |
+| Mars attacked Earth; karma fried Mars | **Earth-ordered option** open; reverse-portal dump = consequence of that order |
 | Two isolated worlds colliding | Same political graph; weapons and command already linked |
 | MFEE “proves” Martian agency alone | Proves **shared infrastructure + Earth command option** |
 | Named adult war cabinet on the record | **Unknown tip** — child/incomplete operator encode; wait for actual history |
 
-This does **not** delete the physical secondary-discharge model in [`wotw-mfee-mars-catastrophe.md`](wotw-mfee-mars-catastrophe.md). It relocates **agency**: the overlooked question is **who gave the order**, not only what the beam did — and that answer is **not yet known**.
+This does **not** delete the physical reverse-portal model in [`wotw-mfee-mars-catastrophe.md`](wotw-mfee-mars-catastrophe.md) / the mudflood hub. It relocates **agency**: the overlooked question is **who gave the order**, not only what the quantum surge did — and that answer is **not yet known**.
 
 ### 1.11 Breakaway civilizations — **never imply isolation** (Author lock)
 
@@ -675,7 +675,7 @@ This asymmetry makes a successful Earth counterstrike **more plausible**, not le
 
 ```
 always  1° political link   Earth↔Mars command caste; publics dark both ends (§1.11)
-~1774  MFEE               DEW event — Author open: ordered from Earth; 2nd discharge
+~1774  MFEE               CERN-style quantum weapon — Author open tip; reverse-portal dump
                           on Mars overlooked as “consequence” (§1.10)
   …    Remnant            Technocratic / host-body program; canals still runnable
 1877+  Schiaparelli       Telescopes see canali / irrigation signature
@@ -698,7 +698,7 @@ Keep **dating** distinct (MFEE ≠ late-19th-c. counterstrike). Do **not** imply
 4. Was “lost tech” destroyed, **locked in black programs**, or erased by **enemy mop-up** after suppression hollowed Earth’s memory (§1.5)?
 5. Do tall Serviss Martians = **Mars-variant hosts** (Wells 1908 height class) rather than a separate species invention?
 6. **Canal disappearance:** Schiaparelli→Lowell→“illusion”→Mariner — date against a real waterworks kill (§1.6), or does illusion-only win?
-7. Was the ~1774 DEW engagement **ordered from Earth** (§1.10), with Mars 2nd discharge misread as Mars’s own blunder?
+7. Was the ~1774 quantum-weapon engagement **ordered from Earth** (§1.10), with the reverse-portal dump misread as Mars’s own blunder?
 8. How does CERN / portal traffic (**Dead Planet Protocol**) relate — later **quiet** public face of a link that was always **1° political** (§1.11)?
 
 ---

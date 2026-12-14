@@ -82,18 +82,22 @@ This was the final war between the *Royal* Christian giants who descended direct
 and the smaller humans representing 'Apostolic' Christianity (ruled by the Romanov dynasty).
 In the war to stop Pugachev, nearly all the human giants of the earth were eliminated.
 
-## Hypothesis: The MudFlood was caused by Energy Weapons on Mars
+## Hypothesis: The MudFlood was caused by a CERN-style quantum weapon on Mars
 
 The collection of memories known as the “MudFlood” may have come from a series of catastrophic events that occurred
-after the Pugachev Rebellion of 1773 when strategic positions on the Earth were targeted by
-large-scale [Directed Energy Weapons](https://en.wikipedia.org/wiki/Laser_weapon)
-built by humans inhabiting the planet Mars. This assault
-targeted [Pugachev's Army](https://blogs.bu.edu/guidedhistory/files/2012/09/Pugachevs-Rebellion.pdf)
-as well as remaining locations still loyal to the memory of the [Rus-Tartarian Empire](https://chronologia.org/en/how_it_was/08.html).
+after the Pugachev Rebellion of 1773 when strategic positions on the Earth were targeted by a secretive underground
+**CERN-style quantum weapon** — an LHC-class accelerator driving an artificial portal — on Mars.
+Soft history once filed this as a visible “space laser” or [directed-energy](https://en.wikipedia.org/wiki/Directed-energy_weapon) beam.
+That picture is wrong for how the shot worked: most of the surge was invisible in transit; Earth showed coupling at the surface.
+[Pugachev's Army](https://blogs.bu.edu/guidedhistory/files/2012/09/Pugachevs-Rebellion.pdf)
+and remaining locations still loyal to the memory of the [Rus-Tartarian Empire](https://chronologia.org/en/how_it_was/08.html)
+were the targets.
 This attack resulted in a significant genocide of life on Earth
-and allowed the humans on Mars to identify 'chosen people' who they would 'deliver' to various 'promised lands'
+and allowed the faction that ordered the shot to identify 'chosen people' who they would 'deliver' to various 'promised lands'
 essentially repopulating Earth cities, redacting all Earth history, religion, science, and language, and impose a
 system of control on the survivors that lasts to this day.
+Who gave the order stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md));
+“the Martians fired” over-attributes.
 
 ![MudFlood Evidence: Bloodrain Paintings](/history/mudflood/blood_rain2.jpg?w=360 '{"className":"rounded-md sm:float-left clear-left m-auto sm:m-1 sm:mr-4"}')
   The 'Comet' as a carrier of disease and deformity in the Lucerne Chronicle, Luzerner Schilling 61v.
@@ -494,24 +498,34 @@ Helens in 1980 erupted releasing 24 megatons of thermal energy resulting in 3 mi
 known as “lahars” being transported over 27 km. So,
 
 ![In *The Simpsons* Season 8 Episode 1 "Treehouse of Horror VII",
-  a short called "Citizen Kang" is predictive programming featuring part of a planet's population being
-  enslaved by an alien race in order to build a giant 'death' ray pointed at another planet.](../../influence/predictive_programming/simpsons_space_laser.jpg?w=360)
+  a short called "Citizen Kang" is predictive programming: slaves are forced to build a planet-killer aimed at another world.
+  Keep the slave-labor clue; the visible “death ray” look is soft optics for an underground CERN-style quantum weapon / portal.](../../influence/predictive_programming/simpsons_space_laser.jpg?w=360)
 
 ## How did the MudFlood Event Happen?
 
-The Mud Flood Energetic Event was caused by an interplanetary assault upon the Earth by humans who inhabit the planet
-Mars. The method used to achieve this event was the construction of large-scale Directed Energy Weapons (D.E.W.) on Mars
-fired at Earth during opposition (a planetary alignment). These precision instruments of war devastating sovereign
-kingdoms, wiping out entire continents and islands. Locations that were not pre-selected for destruction
-instead experienced heavy MudRains composed of the debris from the targeted regions.
+The Mud Flood Energetic Event was an interplanetary assault on Earth from a Mars-hosted command graph.
+The gun was not a Hollywood space laser. It was a **secretive underground CERN-style quantum weapon** —
+an LHC-class ring driving an artificial portal (the same *class* of machine as Golden Age Artificial Bifröst travel
+tunnels and the later public [CERN](/science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md) transit lid,
+used here as a kill tool). Soft history said “DEW” or “laser”; most of the quantum surge was invisible in transit.
+Surface coupling is what survivors saw: fire, burial, mud rain, “divine wrath.”
 
-As the Mars weapons heated the Earth’s surface, the energy built up within the Hollow Earth and eventually expelled back
-through the surface as a *secondary* negative discharge. This second discharge flowed out of the earth at points of
-the least resistance creating the volcanic regions known as the Ring of Fire,
-arcing across America and Asia carving out canyons and melting rock.
-This secondary discharge may have been unintentional as it added
-a significant volume of material to the MudFlood Event that covered Eastern America and Western Europe.
-It also left behind clues too big to be covered up.
+**Who built it:** slaves under masters — the same dependent physiology class Wells later encoded in
+[*War of the Worlds*](/cosmos/mars/investigations/wotw-martian-analysis.md) (machine-dependent life that cannot refuse
+without dying). *The Simpsons* “Citizen Kang” keeps that slave-build clue. Broader free Martian life did not dig the ring
+and did not foresee that the reverse dump would kill the Mars biosphere. Masters who ordered the build knew they *could*
+fire it; tip agency for *who* ordered stays open.
+
+**Forward stroke (Mars → Earth), during opposition:** the quantum surge is pushed toward Earth through the portal path.
+It devastates selected kingdoms and continents; unselected regions take MudRain from the debris.
+
+**Charge and reverse stroke (same effect, opposite direction):** the surge builds in the **hollow Earth**.
+The planet behaves like a **planet-sized CERN**, storing and organizing the load until conditions open a
+**reverse quantum portal**. The secondary discharge is not a leftover spark — it is largely the same quantum effect
+running back to Mars. On Earth that return also vents at least-resistance points (Ring of Fire, canyon carving, melt)
+and adds volume to the MudFlood over Eastern America and Western Europe. On Mars the dump devastates the ecosystem
+and destroys the biosphere. Marvel *Thor* encodes the Bifrost as an artificial portal that is also a planet-killer;
+that PP fits the weapon class better than a visible laser beam.
 
 ![The [The Extraordinary Black Book](https://oll.libertyfund.org/title/wade-extraordinary-black-book-an-exposition-of-abuses-in-church-and-state-1832)
   published in 1831 is an exposé of the corruption and abuses of power in various British institutions,
@@ -719,13 +733,12 @@ The only demographic they could not consolidate were the human giants, partially
 to defeat in battle, and partially because they historically rejected Monotheism.
 
 The entity known as the Deep State is as old as humanity itself and is located in all the secret places of the Earth, as
-well as places we were told humans cannot live, like on planet Mars. In their desperation to stop Pugachev, they
-employed the use of large-scale directed energy weapons on Mars that would become the instrument that reversed
+well as places we were told humans cannot live, like on planet Mars. In their desperation to stop Pugachev, a faction
+in that graph ordered the underground CERN-style quantum weapon on Mars — the instrument that reversed
 the victories of the rebellion,
 annihilating his army along with the infrastructure of the Russian Hordian Empire and its allies. Starting in 1774,
-the Mars weapons eliminated all threats to the Deep State on Earth and set the stage for a reset of history. By doing it
-this way, the Deep State covered up its own involvement while striking the fear of God into the survivors who had
-little choice but to accept the Church’s conclusion -
+that shot eliminated threats to the Deep State on Earth and set the stage for a reset of history. By doing it
+this way, the operators covered up their involvement while survivors took the Church’s conclusion —
 that Pugachev’s defeat was Divine Retribution by God for insubordination.
 
 ![Ehrenberg's 1844 paper discusses his findings on atmospheric dust and its connection to blood rain](/history/mudflood/1844_blood_rain.jpg?w=360)
@@ -845,21 +858,25 @@ turns out to be *'wrong'*.
 ## Conclusion
 
 The MudFlood Energetic Event (MFEE) Hypothesis posits that a
-large-scale interplanetary energy attack triggered a catastrophic mud flood
-and planetary surface reshaping on Earth in the late 18th century, starting around 1774,
-culminating in a complete historical and societal reset.
+secretive underground CERN-style quantum weapon — slave-built under masters, not a species-wide Martian project —
+drove an artificial portal shot at Earth in the late 18th century, starting around 1774.
+The forward surge coupled at Earth’s surface as mud flood and planetary reshaping; the hollow Earth charged like a
+planet-sized CERN and opened a reverse quantum portal; the same effect dumped back to Mars and destroyed that biosphere.
+The reset of history followed. Soft “space laser” / DEW labels miss the apparatus.
 The hypothesis attempts to solve such 20th century mysteries as;
 the excavation of buried, melted, or mud-flooded cities;
 the unexplained changes of world maps;
 our inability to reach Mars;
-strange CERN rituals;
-repeating predictive programming themes in science fiction;
+strange CERN rituals (later public cousin of the same *class* of machine — transit, not the 1774 gun);
+repeating predictive programming themes in science fiction (Simpsons slave-build; *Thor* Bifrost-as-weapon);
 the creation of the Deep State;
 the disappearance of the Human Giants;
 and many others.
 The [Earth History Timeline Reconstruction](/history/chronology) provides a geopolitical foundation for explaining why the
 Pugachev Rebellion of 1773 may have been so significant to world affairs, and why it may have triggered an apocalyptic
 interplanetary genocide.
+
+*Last updated: 2026-12-14*
 
 ## MudFlood Chatroom
 
