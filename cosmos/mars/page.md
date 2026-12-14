@@ -257,20 +257,20 @@ over time. How could one faction wield so much influence?
 
 ## The Martian Catastrophe
 
-It appears that in the late 18th century, humans on Mars were forced to intervene physically in Earthly affairs in order
-to prevent the rebellion of Pugachev (1773) from spreading across the planet and destroying the authority of the
-religious orders on Earth that Martians controlled
+It appears that in the late 18th century, a faction in the Mars-reach command graph intervened to stop Pugachev (1773)
+from spreading and destroying the authority of the religious orders on Earth that that graph controlled
 ([Rex Bellator Plan](https://es.m.wikipedia.org/wiki/Rex_Bellator)).
-The Martians fired large-scale
-[Directed Energy Weapons](https://armscontrolcenter.org/fact-sheet-directed-energy-weapons/)
-at earth to reverse the accomplishments of the rebellion.
-However, it appears that whoever decided to fire the cannons at Earth either did not fully understand the risks involved,
-or did not care.
-Either way, in a desperate bid to defeat Pugachev, the cannons may have been fired **too rapidly** resulting in a
-**secondary discharge** as the energy passed through the Earth at the target point, and exited the Earth from a secondary
-point elsewhere. Mars was in opposition at the time, and thus the energy fired at the Earth would largely return to
-Mars and cause further damage. This is potentially the reason why
+Soft history says “the Martians fired” [directed-energy](https://armscontrolcenter.org/fact-sheet-directed-energy-weapons/)
+cannons. The apparatus was a **secretive underground CERN-style quantum weapon** —
+slave-built under masters (Simpsons PP; same dependent class as Wells later encoded), not a species-wide Martian project.
+Most of the quantum surge was invisible; Earth showed surface coupling.
+Who ordered the shot stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md)).
+
+**Two strokes:** the surge is pushed Mars → Earth through an artificial portal path. It builds in the **hollow Earth**
+like a **planet-sized CERN**, opens a **reverse quantum portal**, and dumps largely the **same effect** back to Mars
+during opposition. That return devastated the Mars ecosystem and biosphere — the reason
 [melted city ruins](https://www.unariunwisdom.com/ancient-city-ruins-on-cosmos/cosmos/mars/) tend to be found on Mars.
+Broader free Martian life did not build the gun and did not foresee that reverse dump.
 
 [Read: MudFlood Energetic Event](/history/mudflood)
 
@@ -313,10 +313,10 @@ I have never before witnessed a mass telepathic execution, but today, the remnan
 displayed their disheartenment and desperation. - Jeff Wayne's War of the Worlds PC (1998)
 
 If this interpretation is correct, a question arises:
-Did the technocrats who fired the cannons at Earth know that a *secondary discharge* would backfire and devastate
-their own planet, essentially wiping out their *spiritual* rivals on Mars?
-This answer may be why we see so many plots in science 'fiction' media that involve intelligent machines taking over
-rulership of humanity; Terminator, Matrix, Wall-e, I Robot, Age of Ultron, Mitchells vs. Machines etc.
+Did the technocrat faction that ordered the quantum-weapon shot know the reverse portal dump would devastate
+their own planet and wipe out telepath rivals on Mars — while broader Martian life did not?
+Faction foresight is not species-wide consent. That split may be why so many plots involve machines and masters
+over dependent labor; Terminator, Matrix, Wall-e, I Robot, Age of Ultron, Mitchells vs. Machines etc.
 
 ![The artwork by Woodrow Edgar Nichols, Jr. shows an Atmosphere Factory,
   a city with canals, and a sunset over a Martian landscape](/cosmos/mars/mars_canals.jpg?w=360)
