@@ -82,13 +82,14 @@ This was the final war between the *Royal* Christian giants who descended direct
 and the smaller humans representing 'Apostolic' Christianity (ruled by the Romanov dynasty).
 In the war to stop Pugachev, nearly all the human giants of the earth were eliminated.
 
-## Hypothesis: The MudFlood was caused by a CERN-style quantum weapon on Mars
+## Hypothesis: The MudFlood was caused by a CERN-style DEW / quantum weapon on Mars
 
 The collection of memories known as the “MudFlood” may have come from a series of catastrophic events that occurred
 after the Pugachev Rebellion of 1773 when strategic positions on the Earth were targeted by a secretive underground
-**CERN-style quantum weapon** — an LHC-class accelerator driving an artificial portal — on Mars.
-Soft history once filed this as a visible “space laser” or [directed-energy](https://en.wikipedia.org/wiki/Directed-energy_weapon) beam.
-That picture is wrong for how the shot worked: most of the surge was invisible in transit; Earth showed coupling at the surface.
+**CERN-style DEW / quantum weapon** — an LHC-class accelerator driving an artificial portal — on Mars.
+Soft history often files a visible “space laser.” That optics picture is wrong.
+A **quantum weapon** and a [**DEW**](https://en.wikipedia.org/wiki/Directed-energy_weapon) are the same directed-energy family under quantum rules — Wells’s **Heat-Ray** is the model: no visible laser; energy at the target, building **from within**.
+Most of the surge was invisible in transit; Earth showed coupling and internal build-up at the surface / hollow shells.
 [Pugachev's Army](https://blogs.bu.edu/guidedhistory/files/2012/09/Pugachevs-Rebellion.pdf)
 and remaining locations still loyal to the memory of the [Rus-Tartarian Empire](https://chronologia.org/en/how_it_was/08.html)
 were the targets.
@@ -499,16 +500,16 @@ known as “lahars” being transported over 27 km. So,
 
 ![In *The Simpsons* Season 8 Episode 1 "Treehouse of Horror VII",
   a short called "Citizen Kang" is predictive programming: slaves are forced to build a planet-killer aimed at another world.
-  Keep the slave-labor clue; the visible “death ray” look is soft optics for an underground CERN-style quantum weapon / portal.](../../influence/predictive_programming/simpsons_space_laser.jpg?w=360)
+  Keep the slave-labor clue; the visible “death ray” look is soft optics for an underground CERN-style DEW / quantum weapon / portal (same directed-energy family; Heat-Ray grammar).](../../influence/predictive_programming/simpsons_space_laser.jpg?w=360)
 
 ## How did the MudFlood Event Happen?
 
 The Mud Flood Energetic Event was an interplanetary assault on Earth from a Mars-hosted command graph.
-The gun was not a Hollywood space laser. It was a **secretive underground CERN-style quantum weapon** —
+The gun was not a Hollywood visible space laser. It was a **secretive underground CERN-style directed-energy / quantum weapon** —
 an LHC-class ring driving an artificial portal (the same *class* of machine as Golden Age Artificial Bifröst travel
 tunnels and the later public [CERN](/science/cern_portal/investigations/cern-mars-quantum-gateway-investigation.md) transit lid,
-used here as a kill tool). Soft history said “DEW” or “laser”; most of the quantum surge was invisible in transit.
-Surface coupling is what survivors saw: fire, burial, mud rain, “divine wrath.”
+used here as a kill tool). “Quantum” and “DEW” are not opposite labels; Wells’s Heat-Ray shows the right behavior —
+invisible ferry, energy building **from within**. Surface coupling is what survivors saw: fire, burial, mud rain, “divine wrath.”
 
 **Who built it:** slaves under masters — the same dependent physiology class Wells later encoded in
 [*War of the Worlds*](/cosmos/mars/investigations/wotw-martian-analysis.md) (machine-dependent life that cannot refuse
@@ -734,7 +735,7 @@ to defeat in battle, and partially because they historically rejected Monotheism
 
 The entity known as the Deep State is as old as humanity itself and is located in all the secret places of the Earth, as
 well as places we were told humans cannot live, like on planet Mars. In their desperation to stop Pugachev, a faction
-in that graph ordered the underground CERN-style quantum weapon on Mars — the instrument that reversed
+in that graph ordered the underground CERN-style DEW / quantum weapon on Mars — the instrument that reversed
 the victories of the rebellion,
 annihilating his army along with the infrastructure of the Russian Hordian Empire and its allies. Starting in 1774,
 that shot eliminated threats to the Deep State on Earth and set the stage for a reset of history. By doing it
@@ -858,11 +859,11 @@ turns out to be *'wrong'*.
 ## Conclusion
 
 The MudFlood Energetic Event (MFEE) Hypothesis posits that a
-secretive underground CERN-style quantum weapon — slave-built under masters, not a species-wide Martian project —
+secretive underground CERN-style DEW / quantum weapon (same directed-energy family) — slave-built under masters, not a species-wide Martian project —
 drove an artificial portal shot at Earth in the late 18th century, starting around 1774.
 The forward surge coupled at Earth’s surface as mud flood and planetary reshaping; the hollow Earth charged like a
 planet-sized CERN and opened a reverse quantum portal; the same effect dumped back to Mars and destroyed that biosphere.
-The reset of history followed. Soft “space laser” / DEW labels miss the apparatus.
+The reset of history followed. Soft **visible laser** optics miss the apparatus; DEW / quantum directed energy with Heat-Ray-style internal coupling does not.
 The hypothesis attempts to solve such 20th century mysteries as;
 the excavation of buried, melted, or mud-flooded cities;
 the unexplained changes of world maps;

@@ -60,15 +60,17 @@ See [Mars Q&A Q13](/cosmos/mars/qa/page.md#q13-space-missions-real-job): Dead Pl
 
 ## Q4: What device caused the MFEE?
 
-**The argument:** Was the Mud Flood a space laser / DEW beam from Mars? What machine actually did it?
+**The argument:** Was the Mud Flood a glowing space laser from Mars? Are “DEW” and “quantum weapon” different machines?
 
 **Response:**
 
-**We do not know** a sealed inventory name for the gun. Soft history’s Hollywood space laser / DEW beam is the wrong picture. What we have is **predictive programming** (Simpsons slave-built planet-killer; Marvel *Thor* Bifrost as portal **and** planet-killer) plus **deductive** reading of the scar: mountains pulled, canyons carved, Tartaria buried, Mars biosphere ruined in the same window.
+**We do not know** a sealed inventory name for the gun. A **quantum weapon** and a **DEW** are not two different physics here — both are **directed energy** under quantum rules. The wrong picture is only the **Hollywood visible laser** (a glowing beam in space). Wells’s **Heat-Ray** is the clean example of both names at once: **no visible laser**, energy arrives at the target and **builds from within**.
 
-That package **leans hard** toward a **single max-magnitude portal ferry** — one full-power artificial-portal / Bifrost-class discharge, not a movie laser — of a **CERN-style** underground accelerator class: mostly **invisible** in transit; Earth shows **surface coupling**. One such shot is enough, on this read, for **regional** melt/burial **and** **planet-wide** instability (Ring of Fire, canyon belts, empire wipe).
+What we have is **predictive programming** (Simpsons slave-built planet-killer; Marvel *Thor* Bifrost as portal **and** planet-killer; Wells Heat-Ray) plus **deductive** reading of the scar: mountains pulled, canyons carved, Tartaria buried, Mars biosphere ruined in the same window.
 
-**Working two-stroke model (thesis, not sealed proof):** surge Mars → Earth (~1774 Pugachev); hollow Earth charges like a planet-sized CERN; **reverse quantum portal** returns largely the same effect to Mars. Slave-build under masters is the PP clue; tip **who ordered** stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md)). Public CERN is a later **transit** cousin of the same *class* — not a named 1774 part number. Golden Age Artificial Bifröst stays travel infrastructure unless used as a kill tool.
+That package **leans hard** toward a **single max-magnitude portal ferry** — one full-power artificial-portal / Bifrost-class **DEW / quantum** discharge of a **CERN-style** underground accelerator class: mostly **invisible** in transit; Earth shows **coupling and build-up from within** (hollow Earth / surface melt and mud). One such shot is enough, on this read, for **regional** melt/burial **and** **planet-wide** instability (Ring of Fire, canyon belts, empire wipe).
+
+**Working two-stroke model (thesis, not sealed proof):** surge Mars → Earth (~1774 Pugachev); hollow Earth charges like a planet-sized CERN; **reverse quantum portal** returns largely the same effect to Mars. Slave-build under masters is the PP clue; tip **who ordered** stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md)). Public CERN is a later **transit** cousin of the same *class* — not a named 1774 part number. Do **not** collapse this into Judy Wood **9/11 DEW** (rejected poison-the-well lane).
 
 **Citations:**
 - [Mudflood hub — quantum weapon](/history/mudflood/page.md)
