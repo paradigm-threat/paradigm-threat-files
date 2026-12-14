@@ -260,10 +260,10 @@ over time. How could one faction wield so much influence?
 It appears that in the late 18th century, a faction in the Mars-reach command graph intervened to stop Pugachev (1773)
 from spreading and destroying the authority of the religious orders on Earth that that graph controlled
 ([Rex Bellator Plan](https://es.m.wikipedia.org/wiki/Rex_Bellator)).
-Soft history says “the Martians fired” [directed-energy](https://armscontrolcenter.org/fact-sheet-directed-energy-weapons/)
-cannons. The apparatus was a **secretive underground CERN-style quantum weapon** —
-slave-built under masters (Simpsons PP; same dependent class as Wells later encoded), not a species-wide Martian project.
-Most of the quantum surge was invisible; Earth showed surface coupling.
+Soft history says “the Martians fired.” The working apparatus is a **secretive underground CERN-style directed-energy / quantum weapon** —
+same family: **DEW = quantum directed energy** under quantum rules; Wells’s **Heat-Ray** is the model (no visible laser; energy at the target, building **from within**).
+Reject only Hollywood glowing-beam optics. Slave-built under masters (Simpsons PP; same dependent class as Wells later encoded), not a species-wide Martian project.
+Most of the surge was invisible; Earth showed surface coupling and internal build-up.
 Who ordered the shot stays open ([AU-085](/cosmos/mars/investigations/earth-mars-counterstrike-investigation.md)).
 
 **Two strokes:** the surge is pushed Mars → Earth through an artificial portal path. It builds in the **hollow Earth**

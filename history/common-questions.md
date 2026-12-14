@@ -283,7 +283,7 @@ Treat March 23 as a **Saturnian / Ackerman / Cook-lane encounter end-date** for 
 
 The **nine consecutive close encounters** (~806–687 BCE band) are framed as **interplanetary electrical / natural catastrophe** — Jupiter/Zeus thunderbolts tearing Mars’s (Prometheus’s) inner shell, watched from Earth as flesh torn and sewn. Lightning scars on Mars are the physical rhyme. That is **not** a modern directed-energy strike and not the 1774 MFEE quantum-weapon story.
 
-Later eras **do** use man-made discharge: a secretive underground **CERN-style quantum weapon** into Pugachev / Tartaria (~1774), with hollow-Earth charge and **reverse quantum portal** dump that devastated the Mars biosphere; then the late-19th-century Secret War. FAQ answer: **nine Prometheus encounters = natural planetary electricity**; **MFEE / Secret War = man-made** in a later neighborhood war. Keep the eras separate. Soft “space laser” / DEW labels for MFEE miss the apparatus.
+Later eras **do** use man-made directed energy (quantum weapon = DEW family): a secretive underground **CERN-style** portal-class discharge into Pugachev / Tartaria (~1774), with hollow-Earth charge and **reverse quantum portal** dump that devastated the Mars biosphere; then the late-19th-century Secret War (Wells **Heat-Ray** = invisible energy at the target, building from within). FAQ answer: **nine Prometheus encounters = natural planetary electricity**; **MFEE / Secret War = man-made** in a later neighborhood war. Keep the eras separate. Reject only the **visible movie laser**; do not treat “quantum” and “DEW” as opposite labels.
 
 **Citations:**
 - *Prometheus punished / nine scars* — paradigm-threat-files/history/chronology/page.md
@@ -315,7 +315,7 @@ People were not ethereal travelers swapping hemispheres by thought. They stood o
 
 **Response:**
 
-Our position does not use the phrase “salvage Mars failed → wipe Tartaria” as a sealed slogan. The linked event is sharper: during the **Pugachev war (~1774)**, a Mars-hosted underground **CERN-style quantum weapon** (slave-built under masters; tip agency open) pushed a quantum surge at Horde-loyal / Tartarian targets on Earth. Cities melted or buried; Siberia was left a wasteland; the **Mud Flood Energetic Event (MFEE)** is the Earth-side reset. The surge built in the **hollow Earth** like a planet-sized CERN, opened a **reverse quantum portal**, and dumped largely the **same effect** back to Mars during **opposition** — melted ruins rhyme with that reverse stroke, not with a separate “natural” Mars-only storm. Broader Martian life did not build the gun and did not foresee the biosphere kill.
+Our position does not use the phrase “salvage Mars failed → wipe Tartaria” as a sealed slogan. The linked event is sharper: during the **Pugachev war (~1774)**, a Mars-hosted underground **CERN-style DEW / quantum weapon** (same directed-energy family; slave-built under masters; tip agency open) pushed a surge at Horde-loyal / Tartarian targets on Earth. Cities melted or buried; Siberia was left a wasteland; the **Mud Flood Energetic Event (MFEE)** is the Earth-side reset. The surge built in the **hollow Earth** like a planet-sized CERN, opened a **reverse quantum portal**, and dumped largely the **same effect** back to Mars during **opposition** — melted ruins rhyme with that reverse stroke, not with a separate “natural” Mars-only storm. Broader Martian life did not build the gun and did not foresee the biosphere kill.
 
 So Tartaria’s destruction and Mars’s further biosphere collapse are **one linked energetic war**, not two unrelated catastrophes. Later “Dead Planet” optics and canal kill are still later chapters (Secret War / Mariner). Public CERN is a later transit cousin of the same *class* of machine — not the 1774 gun. Read MFEE first, then Secret War — do not reverse them.
 
@@ -385,11 +385,11 @@ The right door is knowing the corrected order while operating under shared-ficti
 
 ## Q15: What device exactly caused the MFEE? Was it a space laser?
 
-**The argument:** Soft talk says Mars fired a death ray or DEW. What does this project say the machine was?
+**The argument:** Soft talk says Mars fired a glowing death-ray laser. Is “DEW” different from a “quantum weapon”? What does this project say the machine was?
 
 **Response:**
 
-Same lock as [Mudflood Q4](/history/mudflood/qa/page.md#q4-what-device-caused-the-mfee): **we do not know** a sealed device name. Hollywood space laser / DEW optics are rejected. **PP + deduction** lean heavily toward a **single max-magnitude portal ferry** (CERN-style underground accelerator / artificial Bifrost-class discharge) — one full-power shot able to drive **regional** and **planet-wide** instability (mountains, canyons, Tartaria burial) with a reverse dump that ruins Mars. Tip agency open; public CERN ≠ named 1774 gun. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars).
+Same lock as [Mudflood Q4](/history/mudflood/qa/page.md#q4-what-device-caused-the-mfee): **we do not know** a sealed device name. **Quantum weapon** and **DEW** are the same directed-energy family; only the **visible Hollywood laser** is rejected. Wells’s **Heat-Ray** is the model — no visible beam; energy at the target, building **from within**. **PP + deduction** lean heavily toward a **single max-magnitude portal ferry** (CERN-style underground accelerator / artificial Bifrost-class discharge) — one full-power shot able to drive **regional** and **planet-wide** instability (mountains, canyons, Tartaria burial) with a reverse dump that ruins Mars. Tip agency open; public CERN ≠ named 1774 gun; Judy Wood 9/11 DEW stays a separate rejected lane. Pair with [Q11](#q11-did-a-failed-mars-salvage-lead-to-destroying-tartaria-how-does-that-hit-mars).
 
 **Citations:**
 - [Mudflood Q4 — device](/history/mudflood/qa/page.md#q4-what-device-caused-the-mfee)

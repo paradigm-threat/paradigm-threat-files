@@ -353,7 +353,7 @@ Examples (motif family, not a claim each title knows AU-085): *Starship Troopers
 
 ### 1.10 MFEE reverse-portal dump — overlooked if **ordered from Earth** (Author)
 
-**Standard AU framing:** a secretive underground **CERN-style quantum weapon** (slave-built under masters; not species-wide) pushes a quantum surge at Earth (~1774 Pugachev window) → hollow Earth charges like a planet-sized CERN → **reverse quantum portal** dumps largely the same effect back to Mars → biosphere kill. Soft history said DEW/laser. Easy to read as Mars’s own war going wrong.
+**Standard AU framing:** a secretive underground **CERN-style DEW / quantum weapon** (same directed-energy family; slave-built under masters; not species-wide) pushes a surge at Earth (~1774 Pugachev window) → hollow Earth charges like a planet-sized CERN → **reverse quantum portal** dumps largely the same effect back to Mars → biosphere kill. Heat-Ray grammar: invisible ferry, energy building **from within**. Soft history’s **visible laser** optics are the miss — not the DEW label. Easy to read as Mars’s own war going wrong.
 
 **New perspective (Author — open):** If the shot was **ordered from Earth** (Earth-side command / breakaway faction with Mars-reach already in the loop), then the reverse dump on Mars is easily **misfiled as natural consequence / tragic accident / Mars attacking itself**, when it is the **predictable return path of an Earth-initiated energy war**. Analysts looking for “Mars fired first” miss the **political** trigger: Earth ordered the engagement; Mars surface paid the blowback bill.
 
