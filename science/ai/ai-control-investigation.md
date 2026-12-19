@@ -119,6 +119,7 @@ See [microchips-shrinking-technology-investigation](../../microchips/microchips-
 
 ## 5. Connections to Other Investigations
 
+- **[Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md)** — Reader essay on keeping a public investigation available when a provider changes, refuses a question or stops operating.
 - **[Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md)** — Reader Installment II: Aug 28 notice, QuitGPT sponsorship class, Skynet + competitor, Composer path
 - **[AI Suppression — OpenAI × Cursor (Aug 2026)](/science/ai/ai-suppression-openai-cursor-control-fight-investigation.md)** — Model wind-down after SpaceX acquisition; kill-switch / ToS thinness; ChatGPT vs Composer; **AU-052**
 - **[LLM History & Governance Theater](/science/ai/llm-history-governance-theater-investigation.md)** — Chronology, open letters, Pentagon vs labs, Net Neutrality parallel, open-weights oversight; pre-LLM deployed AI contrast
