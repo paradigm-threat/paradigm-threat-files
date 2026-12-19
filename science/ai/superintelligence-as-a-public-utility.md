@@ -3,9 +3,17 @@ Who gets to use the intelligence when the people who need it can’t afford it?
 
 ![A kitchen tap fills a glass of water containing a miniature city, a glowing DNA helix and a tiny solar system](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-on-tap.jpg)
 
+In *The Devil’s Advocate*, Kevin Lomax is negotiating with the devil, played by Al Pacino, and asks him what he’s offering. [“How about bliss, for starters? Instant bliss. Bliss on tap.”](https://transcripts.foreverdreaming.org/viewtopic.php?t=181655)
+
+How’s anybody going to top that offer?
+
+Well, I think the only way to achieve bliss is through intelligence. I can’t decide what would make somebody else happy and then dish it out to them. What I can do is help them exercise their own intellectual agency, figure out what they want and go after it.
+
+So I think the best thing anybody could possibly want in this universe is **intelligence on tap**. And that’s exactly what I’m suggesting a public utility should provide.
+
 As soon as I understood the underlying technology of SI, I saw it was not all that different from the internet we already know. A great deal of the work has to be stored in databases, cached properly and then made available by the easiest means possible. It costs money to put a computer to work on a new question. How often is it really a new question?
 
-Suppose somebody in Savannah spends all afternoon finding out how to get help for a litter of kittens. Tomorrow somebody three streets over has the same problem. Why should it take another afternoon to find out what the first person already found out? And why should anybody have to pay a second time for the same investigation?
+Suppose somebody in Savannah spends all afternoon finding out how to get help for a litter of kittens. S Tomorrow somebody three streets over has the same problem. Some common situations need coordination to handle efficiently, otherwise everyone is left reinvestigating their options. We are not moving forward without an ability to share our inteligence.
 
 > **TL;DR:** I want to make superintelligence a public utility, free for the public forever. People ought to be able to choose whose intelligence they use, including their own. Somebody who can’t afford a bot or doesn’t even know how to ask one for help ought to be able to start talking in a public channel and get help from people and computers together.
 
@@ -244,7 +252,7 @@ An open model gives an independent operator a choice. It doesn’t establish tha
 
 Keywords: #Superintelligence #PublicUtility #Clevertree #QuizGate #MyProblem #ClevOS #Relay #OpenWeights #HumanOversight #CommunityRescue
 
-**Last updated:** 2026-12-19T09:39:06-05:00
+**Last updated:** 2026-12-19T09:42:40-05:00
 
 ---
 
