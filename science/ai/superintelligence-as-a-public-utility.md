@@ -43,13 +43,9 @@ In April 2025 [Washington told Nvidia it would need a license](https://nvidianew
 
 The tip said China. The invoice on a pallet of 100 H200s said Australia. On May 12, according to the [criminal complaint](https://www.justice.gov/usao-sdtx/media/1420066/dl?inline=#page=9), agents walked into a New Jersey warehouse and watched people relabeling Nvidia processors with the name of a fictitious company. They hauled more than $30 million worth of equipment out of that warehouse.
 
-That July [Huang met with Trump in Washington and with officials in Beijing](https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/). Nvidia said Washington had promised licenses for the H20. What interested me was how Huang made his case for running the world’s civilian AI on American technology. He put AI in the same category as energy, water and the internet.
+That July [Huang met with Trump in Washington and with officials in Beijing](https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/). What interested me was how Huang made his case for running the world’s civilian AI on American technology. He put AI in the same category as energy, water and the internet.
 
 Some unlicensed shipments got through. Alan Hsu and his Houston company, Hao Global, pleaded guilty in October. On December 8, 2025, the Justice Department [announced that Operation Gatekeeper had seized more than $50 million worth of processors](https://www.justice.gov/usao-sdtx/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network) bound for China and other restricted destinations.
-
-That very same day, [Trump announced he would let Nvidia sell H200s to approved customers in China](https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china). The Commerce Department’s [rule allowing case-by-case review took effect on January 15, 2026](https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm). With a license, the very same model the agents had hauled out of New Jersey could go to China legally.
-
-![Two H200 timelines meet on December 8, 2025: the Justice Department announced seizures of unlicensed shipments and Trump backed separate sales to approved buyers in China](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-h200.jpg)
 
 ### How Trump got Huang his job back
 
@@ -59,11 +55,13 @@ On November 12, [Huang resigned and Nvidia began looking for a permanent replace
 
 On December 1, a congressman asked Huang under oath whether he believed Nvidia chips were being smuggled to China. [“I see reports of it. And I’m not denying it.”](https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf#page=17) Huang said Nvidia hadn’t sold restricted chips to anyone it believed would divert them to China.
 
-After Huang’s Senate appearance two days later, [Trump explained why he wanted Huang running Nvidia](https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/). “I personally don’t want to lose Babe Ruth. I want Babe Ruth on my team.”
+Two days later, [before the Senate Banking Committee](https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026), Senator Kevin Cramer challenged Huang on whether letting China dominate pharmaceuticals and rare earth minerals had been a good idea. Huang flipped the argument: “The fact that the United States relies on Chinese or other countries’ rare earth is precisely advantageous for them and disadvantageous for us. The opposite is equally true, sir. It is advantageous for the United States that the world builds their economy upon American technology. So long as United States have the best and the most at all times.”
+
+After that Senate appearance, [Trump explained why he wanted Huang running Nvidia](https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/). “I personally don’t want to lose Babe Ruth. I want Babe Ruth on my team.”
 
 On December 8, 2026, [New York prosecutors announced new charges in a separate case involving roughly $2.5 billion worth of servers](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china). They alleged that the defendants put nonworking replicas out for inspection after the real servers went to China. Neither Huang nor Nvidia was charged.
 
-And what happened to the 127,000 H200s sold with Washington’s permission? On December 17, [Commerce Secretary Howard Lutnick told the Senate](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/) he thought China had stopped most of them at its own border. He was still checking.
+Put the Operation Gatekeeper seizures and Trump’s intervention for Huang side by side and it reads as a double-connected power move to keep the chips—and the executive leading the company that designs them—anchored in America rather than losing either one to China.
 
 ### How American technology comes back to us as a dependency
 
@@ -73,7 +71,9 @@ American companies were [sending transistors to Hong Kong for assembly in the ea
 
 Take Nvidia’s Blackwell processor. Taiwan Semiconductor Manufacturing Company makes the silicon wafers in Phoenix, Arizona. Then [the wafers go to Taiwan for what the industry calls packaging](https://www.tomshardware.com/tech-industry/nvidia-and-intel-tout-chips-built-in-america-but-every-arizona-made-blackwell-die-is-still-packaged-in-taiwan). That sounds like putting the thing in a box. It’s where they connect the processors to the stacks of high-speed memory they need to work.
 
-Looking back nearly a century to those farms, I think we’ve repeatedly favored foreign interests over our own. We’ve let whole parts of an industry we helped invent wither here at home while the ability to do that work flourished in a handful of places abroad. Then our own technology comes back to us as a dependency we might even fight a war over.
+Looking back nearly a century to those farms, I see a longer pattern that runs through the Civil War, the Great Depression, the Holodomor and the Holocaust: crises that hollowed out other nations ended up benefiting England geopolitically—even without a neat paper trail back to London—extending its influence long after it should have been over and drawing America into wars it had to rescue others from. You don’t have to buy every piece of that history to see the same mistake in semiconductors. We let whole parts of an industry we helped invent wither at home while the capacity flourished abroad, until our own technology came back to us as a dependency we might even fight a war over.
+
+> **Further reading (optional):** If you want the longer historical case behind that pattern without making this essay hinge on it, see [The Great Depression Was Planned](https://paradigmthreat.net/governance/war/the-great-depression-was-planned), [TONA, Not War — Liberty’s Rebrand](https://paradigmthreat.net/governance/constitution/tona-not-war-liberty-rebrand), [Earth History Timeline Reconstruction](https://paradigmthreat.net/history/chronology) (on 1666 and the Great Fire of London), and [The Big Surprise](https://paradigmthreat.net/governance/constitution/the-big-surprise) along with the [*Children of Men* 2027 investigation](https://paradigmthreat.net/influence/predictive_programming/investigations/children-of-men-nsa-warning-predictive-programming-investigation) (on the 2027 British fortress and Bexhill uprising).
 
 ### Who gets the kill switch?
 
@@ -222,8 +222,6 @@ How much of the work actually has to be done the instant somebody asks a questio
 I believe SI should happen more or less in arrears of a conversation. It takes time to spell out everything that’s wanted, and the chatbot can continue to gather requirements in real time, which is great. But at some point almost every issue needs a serious investigation.
 
 A parent can spot the two right answers in a minute. How many other questions in that curriculum have the same problem? A computer could spend the night going through them and have the examples ready for the parents to look at in the morning.
-
-![A parent spots two right answers in the evening, AI checks the remaining questions overnight, and the parent reviews the flagged questions in the morning](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-overnight.jpg)
 
 A quick investigation can leave out the tiniest detail. Suppose that only happens one time in a hundred. What if that’s the one time that detail changes the answer?
 
