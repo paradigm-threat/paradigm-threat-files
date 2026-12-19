@@ -47,7 +47,9 @@ That July [Huang met with Trump in Washington and with officials in Beijing](htt
 
 Some unlicensed shipments got through. Alan Hsu and his Houston company, Hao Global, pleaded guilty in October. On December 8, 2025, the Justice Department [announced that Operation Gatekeeper had seized more than $50 million worth of processors](https://www.justice.gov/usao-sdtx/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network) bound for China and other restricted destinations.
 
-That very same day, [Trump announced he would let Nvidia sell H200s to approved customers in China](https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china). In January 2026 the Commerce Department began reviewing applications case by case. With a license, the very same model the agents had hauled out of New Jersey could go to China legally.
+That very same day, [Trump announced he would let Nvidia sell H200s to approved customers in China](https://media.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china). The Commerce Department’s [rule allowing case-by-case review took effect on January 15, 2026](https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm). With a license, the very same model the agents had hauled out of New Jersey could go to China legally.
+
+![Two H200 timelines meet on December 8, 2025: the Justice Department announced seizures of unlicensed shipments and Trump backed separate sales to approved buyers in China](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-h200.jpg)
 
 ### How Trump got Huang his job back
 
@@ -63,7 +65,27 @@ On December 8, 2026, [New York prosecutors announced new charges in a separate c
 
 And what happened to the 127,000 H200s sold with Washington’s permission? On December 17, [Commerce Secretary Howard Lutnick told the Senate](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/) he thought China had stopped most of them at its own border. He was still checking.
 
-Those chips can do scientific work, run language models and serve military purposes. What worries me about a war between two countries with enormous stockpiles of missiles is how much could depend on the difference in their ability to process information. Which army can make sense of what’s happening first? And what happens when the computer comes up with the most strategically advantageous and absolutely nightmarish way to use those missiles?
+### How American technology comes back to us as a dependency
+
+The chips certainly existed. When I compare this to what happened to the farmers, I don’t mean we had a surplus of H200s the way we had a surplus of hogs. What we’ve had in abundance in this country is the ingenuity to invent the technology. How did we get to the point where we have to go halfway around the world to finish making it?
+
+American companies were [sending transistors to Hong Kong for assembly in the early 1960s](https://isapapers.pitt.edu/58/1/2005-02_Brown.pdf). Labor was cheaper there, and when the finished product came back, Washington charged duty only on the value added overseas. By 1990 the United States had 37 percent of the world’s chip manufacturing capacity. In 2023 [Commerce Secretary Gina Raimondo put our share at 12 percent](https://www.commerce.gov/news/speeches/2023/02/remarks-us-secretary-commerce-gina-raimondo-chips-act-and-long-term-vision).
+
+Take Nvidia’s Blackwell processor. Taiwan Semiconductor Manufacturing Company makes the silicon wafers in Phoenix, Arizona. Then [the wafers go to Taiwan for what the industry calls packaging](https://www.tomshardware.com/tech-industry/nvidia-and-intel-tout-chips-built-in-america-but-every-arizona-made-blackwell-die-is-still-packaged-in-taiwan). That sounds like putting the thing in a box. It’s where they connect the processors to the stacks of high-speed memory they need to work.
+
+Looking back nearly a century to those farms, I think we’ve repeatedly favored foreign interests over our own. We’ve let whole parts of an industry we helped invent wither here at home while the ability to do that work flourished in a handful of places abroad. Then our own technology comes back to us as a dependency we might even fight a war over.
+
+### Who gets the kill switch?
+
+Meanwhile, members of Congress have proposed regulating AI all the way down to what our own military can do with it. In June, [Senators Chris Coons and Jack Reed proposed requiring military operators to be able to shut down autonomous systems manually](https://www.coons.senate.gov/news/press-releases/ranking-members-coons-reed-introduce-bill-to-require-human-safeguards-around-use-of-artificial-intelligence-in-defense/). They also wanted the Pentagon to speed up its use of AI and keep it out of decisions about nuclear weapons.
+
+In July, Representatives Ted Lieu and Nathaniel Moran introduced a separate bill called the [AI Kill Switch Act](https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can). It would let the secretary of Homeland Security order companies to slow down or shut off certain AI systems capable of causing catastrophic harm.
+
+There’s a world of difference between giving a soldier a way to stop a machine and giving somebody else a way to shut it off on him because they don’t like what he’s doing with it.
+
+That second possibility was what [the Pentagon raised in court in its fight with Anthropic](https://www.wired.com/story/anthropic-denies-sabotage-ai-tools-war-claude/). The military was already using Claude. [Anthropic wanted to keep mass domestic surveillance and fully autonomous weapons out of its contract](https://www.anthropic.com/news/statement-department-of-war). The company told the court it had no way to reach into the military’s classified systems and turn Claude off.
+
+Here’s what worries me. If China gets enough of our most advanced chips and puts them to work while we keep our own Army from using the same technology and let our manufacturing fall behind, that difference could win China a war with us. Both countries already have enormous stockpiles of missiles. Which army can make sense of what’s happening first? And what happens when the computer comes up with the most strategically advantageous and absolutely nightmarish way to use those missiles?
 
 In [*Ender’s Game*](https://www.gradesaver.com/enders-game/study-guide/summary-chapter-14) the boy thinks he’s taking his final examination. He destroys a planet to end what he understands to be a simulation. The adults who knew it was a real battle are delighted with the result. A decision can be technically correct for the purpose somebody assigned it and still be devastating.
 
@@ -201,6 +223,8 @@ I believe SI should happen more or less in arrears of a conversation. It takes t
 
 A parent can spot the two right answers in a minute. How many other questions in that curriculum have the same problem? A computer could spend the night going through them and have the examples ready for the parents to look at in the morning.
 
+![A parent spots two right answers in the evening, AI checks the remaining questions overnight, and the parent reviews the flagged questions in the morning](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-overnight.jpg)
+
 A quick investigation can leave out the tiniest detail. Suppose that only happens one time in a hundred. What if that’s the one time that detail changes the answer?
 
 There should be a gauge between “Instant” and “Think harder.” What I want to be able to tell it is very simple: “Take as much time as you need. Solve the problem as much as you possibly can. And when you’re totally done, let me know.”
@@ -224,6 +248,8 @@ The same idea that worked for QuizGate applies here. A parent can bring an agent
 The volunteer would go through the groups they already belong to, under the rules of those groups. In the admin screen they could see what’s changed since the last time they looked, where a reply might actually do some good and what the bot has drafted. MyProblem would be read-only on those networks. Even the drafts stay on our side. A human being decides whether to reply, what to say and whether to send it back to the original thread.
 
 Take the litter of kittens in Savannah. Suppose the person who found them is on Nextdoor. The person who knows who can lend a trap is in a Facebook rescue group. The volunteer who actually does the trapping needs to know whether anybody has arranged to take the mother cat to a clinic. Those three people may never see one another’s posts.
+
+![The guy in the chair connects the neighbor who found the kittens, a rescue volunteer with a humane trap and the veterinary clinic from his desk at home](https://paradigmthreat.net/science/ai/superintelligence-as-a-public-utility-guy-in-the-chair.jpg)
 
 The guy in the chair can put them in touch, with their permission. There’s no reason to put anybody’s home address in a public channel. And the job isn’t finished because somebody posted a phone number. Did anybody get through? Did somebody show up? What happened to the cats?
 
@@ -252,7 +278,7 @@ An open model gives an independent operator a choice. It doesn’t establish tha
 
 Keywords: #Superintelligence #PublicUtility #Clevertree #QuizGate #MyProblem #ClevOS #Relay #OpenWeights #HumanOversight #CommunityRescue
 
-**Last updated:** 2026-12-19T09:42:40-05:00
+**Last updated:** 2026-12-19T10:19:20-05:00
 
 ---
 
