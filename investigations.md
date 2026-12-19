@@ -243,6 +243,7 @@ Master list of dossiers and reader essays on this park. Browse by folder in the 
 #### Science
 
 * [Artificial Intelligence](/science/ai/ai-control-investigation.md) - Control, PP, and "ghost in the machine" governance.
+* [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) - Ari’s case for competing providers, free public investigations and human oversight, from QuizGate to MyProblem.
 * [Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md) - **AI Installment II:** Aug 28 Cursor cut as moral theater; Anthropic torn; QuitGPT sponsorship class; Skynet + competitor; Composer path. Links [AU-052 dossier](/science/ai/ai-suppression-openai-cursor-control-fight-investigation.md).
 * [AI Suppression — OpenAI × Cursor control fight (open)](/science/ai/ai-suppression-openai-cursor-control-fight-investigation.md) - Aug 28, 2026 model wind-down; thin ToS reasoning; kill switch vs Composer free-inquiry; **AU-052**.
 * [LLM History & Governance Theater](/science/ai/llm-history-governance-theater-investigation.md) - Chronology, open letters, Pentagon vs labs, Net Neutrality parallel, open-weights oversight.

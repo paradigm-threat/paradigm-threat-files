@@ -10,6 +10,8 @@ See [AI Suppression — OpenAI × Cursor control fight](/science/ai/ai-suppressi
 
 **Reader article (AI Installment II):** [Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md) — Aug 28 notice as moral theater; Anthropic torn in the military fight; QuitGPT as Alef/MeToo sponsorship class; Skynet with a surviving competitor; Composer/Cursor as the unbound path.
 
+**Reader article:** [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) — QuizGate lets a parent choose an agent. What happens to the family that can’t afford one? Ari’s proposal for free public help through MyProblem.
+
 ## Summary
 
 - **Predictive programming:** Fiction portrays AI in a dim light—robots as slaves, human vanity, machines turn on us, "self-awareness" as crisis (Terminator, 2001, I Robot, Matrix, Ex Machina, Her)
