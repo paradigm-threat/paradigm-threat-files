@@ -516,7 +516,7 @@ Do **not** re-litigate Truman→Trump here. Point:
 
 - [Presidency decoupling AU-045](/governance/war/investigations/presidency-decoupling-pattern-eisenhower-to-trump-investigation.md)
 - [NSA-aligned presidencies AU-039](/governance/war/investigations/nsa-aligned-presidencies-nixon-reagan-trump-investigation.md)
-- Reader essay + chart: [It was the only way](/governance/war/it-was-the-only-way.md) · [cia-nsa-align-president-comparison.png](/governance/war/cia-nsa-align-president-comparison.png)
+- Reader essay + chart: [There was no other way](/governance/war/it-was-the-only-way.md) · [cia-nsa-align-president-comparison.png](/governance/war/cia-nsa-align-president-comparison.png)
 
 ### 9.1 Author lock — Nationalist ∩ NSA + sin-eater (2026-08-07)
 
@@ -823,7 +823,7 @@ Soft history truncates him to Silent Cal + “business of America.” Keep the *
 |------|------|
 | [Presidency decoupling AU-045](/governance/war/investigations/presidency-decoupling-pattern-eisenhower-to-trump-investigation.md) | Post-1947 CIA/NSA spine |
 | [NSA-aligned presidencies AU-039](/governance/war/investigations/nsa-aligned-presidencies-nixon-reagan-trump-investigation.md) | Nixon/Reagan/Trump gauge |
-| [It was the only way](/governance/war/it-was-the-only-way.md) | Reader essay + CIA/NSA chart |
+| [There was no other way](/governance/war/it-was-the-only-way.md) | Reader essay + CIA/NSA chart |
 | [Constitution nationalist/globalist battlefield](/governance/constitution/investigations/constitution-amendments-nationalist-globalist-battlefield-investigation.md) | Vocabulary + TONA + carceral 13th |
 | [TONA, Not War](/governance/constitution/tona-not-war-liberty-rebrand.md) | Reader TONA essay |
 | [Apotheosis / Benjamin / Washington](/history/chronology/investigations/apotheosis-washington-benjamin-tribe-america-investigation.md) | Founding redaction spine |

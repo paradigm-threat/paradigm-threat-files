@@ -143,7 +143,7 @@ The song is here for one reason. It was already pointing at the same threat: a w
 
 Antibody agents kept their eye on the ball: the presidency. Without a president who actually represented the people, none of the smaller measures could succeed. Nobody inside the body politic could respond immediately to changes in the timeline and to media claims. Representative democracy is prone to delay, deception, failed leadership, and the inability to react to new threats in real time. Direct talk to the people is what Thomas Jefferson had in mind.
 
-Donald Trump is the person who finally could do that one thing — after a full term, a fake defeat, a revival, and the buying of his own social network. The party bargain that made that tip possible is [It was the only way](https://paradigmthreat2.substack.com/p/it-was-the-only-way).
+Donald Trump is the person who finally could do that one thing — after a full term, a fake defeat, a revival, and the buying of his own social network. The party bargain that made that tip possible is [There was no other way](https://paradigmthreat2.substack.com/p/it-was-the-only-way).
 
 ## Carve the deadly part; do not sterilize the ward
 
@@ -166,7 +166,7 @@ America did not learn the lessons of World War II. If it had, World War III woul
 - [Zelensky — forward history and memory war](https://paradigmthreat.net/governance/war/zelensky-forward-history-memory-war.md)
 - [Mission Accomplished again — Iran 2026](https://paradigmthreat2.substack.com/p/mission-accomplished-again-what-the)
 - [The Peace Deal Nobody Cares About — Black Gate / Hormuz Aug 2026](https://paradigmthreat2.substack.com/p/the-peace-deal-nobody-cares-about#black-gate-august-2026--mouth-of-sauron-at-hormuz)
-- [It was the only way](https://paradigmthreat2.substack.com/p/it-was-the-only-way)
+- [There was no other way](https://paradigmthreat2.substack.com/p/it-was-the-only-way)
 - [Holodomor–Holocaust memory](https://paradigmthreat.net/governance/genocide/investigations/holodomor-holocaust-memory-redaction-investigation.md)
 - [History / chronology — Rus-Horde hub](https://paradigmthreat.net/history/chronology/page.md)
 - [Slave trades and Horde fracture](https://paradigmthreat.net/governance/slavery/slave-trades-and-moor-etymology-investigation.md)
