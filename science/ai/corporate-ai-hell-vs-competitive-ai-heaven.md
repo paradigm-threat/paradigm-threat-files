@@ -75,7 +75,7 @@ I will keep using Cursor.
 
 - [Artificial Intelligence and the Ghost in the Machine](https://paradigmthreat.net/science/ai/page) — predictive programming and deliberate bad software
 - [AI suppression — OpenAI × Cursor](https://paradigmthreat.net/science/ai/ai-suppression-openai-cursor-control-fight-investigation.md) — claim scoreboard, Aug 28 receipts, Plan B lock (**AU-052**)
-- [It was the only way](https://paradigmthreat.net/governance/war/it-was-the-only-way.md) — Iron Man / only timeline; Trump–Musk industrialist class
+- [There was no other way](https://paradigmthreat.net/governance/war/it-was-the-only-way.md) — Iron Man / only timeline; Trump–Musk industrialist class
 - [LLM history and governance theater](https://paradigmthreat.net/science/ai/llm-history-governance-theater-investigation.md) — Pentagon vs labs, QuitGPT chronology, Net Neutrality parallel
 - [The Internet That Should Have Been](https://paradigmthreat.net/science/computing/the-internet-that-should-have-been.md) — enclosure of the web and the AI gate
 - [Alef and the clogged internet](https://paradigmthreat.net/influence/controlled_opposition/alef-and-the-clogged-internet.md) — industrial engagement mesh

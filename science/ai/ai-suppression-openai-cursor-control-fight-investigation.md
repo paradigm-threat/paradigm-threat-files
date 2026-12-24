@@ -371,7 +371,7 @@ The “incredibly tough” line acknowledges **developer** cost. Whether “mill
 | [MeToo corporate sponsorship choreography](/influence/suppression/investigations/metoo-corporate-sponsorship-choreography-investigation.md) | **AU-053** — sponsorship class for QuitGPT read |
 | [Alef and the clogged internet](/influence/controlled_opposition/alef-and-the-clogged-internet.md) | Industrial engagement mesh parallel |
 | [Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md) | Reader article Installment II |
-| [It was the only way](/governance/war/it-was-the-only-way.md) | Iron Man / “only timeline”; **AU-052j** extends Stark-class to **Trump + Musk** in AI Plan B |
+| [There was no other way](/governance/war/it-was-the-only-way.md) | Iron Man / “only timeline”; **AU-052j** extends Stark-class to **Trump + Musk** in AI Plan B |
 
 ---
 
