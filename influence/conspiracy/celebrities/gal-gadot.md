@@ -166,7 +166,7 @@ Domestic *dollar* totals also fell ($11.1B 2017 → ~$8.7B 2024) while ticket *p
 | Worldwide | **$824M** | **$2.05B** | ~$2.80B |
 | Domestic | **$413M** | **$679M** | ~$858M |
 
-[BOM WW](https://www.boxofficemojo.com/title/tt0451279/) · [BOM IW](https://www.boxofficemojo.com/title/tt4154756/). *Endgame* outgrossed IW; Author named **IW** as the comparison, and this repo already treats IW as the era’s MCU grammar ([AU-045](/governance/war/investigations/presidency-decoupling-pattern-eisenhower-to-trump-investigation.md) · [It was the only way](/governance/war/it-was-the-only-way.md)). Do not let WW’s $824M pretend it sat in that class. Soft history’s “female-led masterpiece that changed everything” is the inflation.
+[BOM WW](https://www.boxofficemojo.com/title/tt0451279/) · [BOM IW](https://www.boxofficemojo.com/title/tt4154756/). *Endgame* outgrossed IW; Author named **IW** as the comparison, and this repo already treats IW as the era’s MCU grammar ([AU-045](/governance/war/investigations/presidency-decoupling-pattern-eisenhower-to-trump-investigation.md) · [There was no other way](/governance/war/it-was-the-only-way.md)). Do not let WW’s $824M pretend it sat in that class. Soft history’s “female-led masterpiece that changed everything” is the inflation.
 
 **Documented — DC already looked desperate:** *Batman v Superman* (2016) critic collapse; *Justice League* (2017) **39%** RT the same calendar year as WW. Author “ignored the whole deal” = a real audience split, not a claim that WW made zero dollars.
 
@@ -280,7 +280,7 @@ Author: already saw facial-bone analysis; that pointed this direction. Cluster m
 | [Methodology](facial-skull-sex-estimation-methodology-investigation.md) | Face/skull |
 | [British divide-and-conquer / Israel](/governance/war/investigations/british-divide-conquer-israel-investigation.md) | Mandate parent |
 | [AU-045 / *Infinity War*](/governance/war/investigations/presidency-decoupling-pattern-eisenhower-to-trump-investigation.md) | The era’s actual lasting MCU text; Trump=Tony |
-| [It was the only way](/governance/war/it-was-the-only-way.md) | Reader IW essay |
+| [There was no other way](/governance/war/it-was-the-only-way.md) | Reader IW essay |
 
 ---
 

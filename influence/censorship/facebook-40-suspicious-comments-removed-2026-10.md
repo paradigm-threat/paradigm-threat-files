@@ -127,7 +127,7 @@ Same **opacity grammar** as [GitHub ban](/influence/censorship/github-ban.md), [
 
 ## Cross-reads (thesis weight from forbid signal)
 
-- [It was the only way](/governance/war/it-was-the-only-way.md) — *Infinity War* bargain **and** Iraqi / gold-dinar money war (both lanes in the purge sample)
+- [There was no other way](/governance/war/it-was-the-only-way.md) — *Infinity War* bargain **and** Iraqi / gold-dinar money war (both lanes in the purge sample)
 - [Dubious stand-down — Libya / Benghazi / gold dinar](/governance/war/investigations/dubious-stand-down-orders-libya-benghazi-investigation.md#6-libya-under-gaddafi-threat-to-the-west-gold-and-african-currency)
 - [Great Awakening / dinar–GCR cluster](/influence/controlled_opposition/investigations/great-awakening-alien-savior-rv-nwo-cluster-investigation.md) §3.3
 - [Satan and Saturn — one creator, later split (AU-064)](/influence/religion/investigations/satan-saturn-same-creator-good-evil-split-investigation.md)
