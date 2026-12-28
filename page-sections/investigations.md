@@ -102,7 +102,7 @@ These familiar terms of conquest are named after the planet of conquest: Mars.
 * [CIA](/governance/war/investigations/cia-investigation.md) — OSS rebrand, Nazi gold, Iran pipeline, antibody thesis.
 * [The Hidden History of Words](/history/chronology/the-hidden-history-of-words.md) — Lexical reset and curated word glossary (**AU-028**).
 * [Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md) — Cursor cut as moral theater (**AU-052**).
-* [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) — Free education lock, parent-chosen intelligence, and a call for curators and tablet testers.
+* [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) — Access to intelligence as a public utility, QuizGate early access, and a call for curators and tablet testers.
 * [The Flat Earth trance](/cosmos/flat_earth/the-flat-earth-trance.md) / [The Q trance](/influence/controlled_opposition/the-q-trance.md) — Arizona protest poison pills.
 * [Prisca sapientia (timeline)](https://timeline.paradigmthreat.net/timeline/evt-prisca-sapientia) — Epistemic foundation for the alternate timeline.
 

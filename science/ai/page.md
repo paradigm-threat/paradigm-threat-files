@@ -10,7 +10,7 @@ See [AI Suppression — OpenAI × Cursor control fight](/science/ai/ai-suppressi
 
 **Reader article (AI Installment II):** [Corporate AI hell vs competitive AI heaven](/science/ai/corporate-ai-hell-vs-competitive-ai-heaven.md) — Aug 28 notice as moral theater; Anthropic torn in the military fight; QuitGPT as Alef/MeToo sponsorship class; Skynet with a surviving competitor; Composer/Cursor as the unbound path.
 
-**Reader article:** [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) — Education and knowledge as a free public utility. QuizGate is the free tablet lock in early access. The model cannot finish the curriculum: the piece asks for a curator or a family tester.
+**Reader article:** [Superintelligence as a Public Utility](/science/ai/superintelligence-as-a-public-utility.md) — Access to intelligence as a public utility. QuizGate is a free tablet lock in early access. The piece asks for Android testers and curriculum curators.
 
 ## Summary
 
